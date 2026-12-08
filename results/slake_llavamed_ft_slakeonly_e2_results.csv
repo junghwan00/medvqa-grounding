@@ -1,0 +1,1062 @@
+idx,question,gt_answer,answer_type,answer_original,answer_fullmask
+0,What modality is used to take this image?,CT,OPEN,CT,MRI
+1,Which part of the body does this image belong to?,Chest,OPEN,Chest,Head
+2,What is the main organ in the image?,"Lung, Spinal Cord",OPEN,Lung,Liver
+3,What is the largest organ in the picture?,Lung,OPEN,Lung,Liver
+4,Does the picture contain liver?,No,CLOSED,No,Yes
+5,Does the picture contain lung?,Yes,CLOSED,Yes,Yes
+6,Does the picture contain heart?,No,CLOSED,No,No
+7,What diseases are included in the picture?,Lung Cancer,OPEN,Lung Cancer,Liver Cancer
+8,Is the lung healthy?,No,CLOSED,No,Yes
+9,Where is/are the abnormality located?,"Left Lung, Right",OPEN,"Left Lung, Right",Liver
+10,"Which is the biggest in this image,lung,liver or heart?",Lung,CLOSED,Lung,Lung
+11,What modality is used to take this image?,CT,OPEN,CT,MRI
+12,Which part of the body does this image belong to?,Chest,OPEN,Chest,Head
+13,What is the main organ in the image?,Lung,OPEN,Lung,Liver
+14,What is the largest organ in the picture?,Lung,OPEN,Lung,Liver
+15,Does the picture contain liver?,No,CLOSED,No,Yes
+16,Does the picture contain lung?,Yes,CLOSED,Yes,Yes
+17,What diseases are included in the picture?,Lung Cancer,OPEN,Lung Cancer,Liver Cancer
+18,Is the lung healthy?,No,CLOSED,Yes,Yes
+19,Where is/are the abnormality located?,"Left Lung, Right",OPEN,"Right Lung, Left",Liver
+20,"Which is the biggest in this image,lung,liver or heart?",Lung,CLOSED,Lung,Lung
+21,What modality is used to take this image?,CT,OPEN,CT,MRI
+22,Which part of the body does this image belong to?,Chest,OPEN,Chest,Head
+23,What is the main organ in the image?,Lung,OPEN,Lung,Liver
+24,What is the largest organ in the picture?,Lung,OPEN,Lung,Liver
+25,Does the picture contain liver?,No,CLOSED,No,Yes
+26,Does the picture contain lung?,Yes,CLOSED,Yes,Yes
+27,Does the picture contain heart?,No,CLOSED,No,No
+28,What diseases are included in the picture?,Lung Cancer,OPEN,Lung Cancer,Liver Cancer
+29,Is the lung healthy?,No,CLOSED,No,Yes
+30,Where is/are the abnormality located?,"Right Lung, Left",OPEN,"Left Lung, Right",Liver
+31,What modality is used to take this image?,X-Ray,OPEN,X-Ray,MRI
+32,Which part of the body does this image belong to?,Chest,OPEN,Chest,Head
+33,What is the largest organ in the picture?,Lung,OPEN,Lung,Liver
+34,What diseases are included in the picture?,Cardiomegaly,OPEN,Pneumothorax,Liver Cancer
+35,Where is/are the abnormality located?,Center,OPEN,Center,Liver
+36,Are there abnormalities in this image?,Yes,CLOSED,Yes,Yes
+37,"Which organ is abnormal, heart or lung?",Heart,CLOSED,Lung,Lung
+38,What modality is used to take this image?,MRI,OPEN,MRI,MRI
+39,Which part of the body does this image belong to?,Abdomen,OPEN,Abdomen,Head
+40,What is the mr weighting in this image?,T2,OPEN,T2,T1
+41,Is there any abnormality in the spleen?,No,CLOSED,Yes,No
+42,Does the liver look normal?,Yes,CLOSED,Yes,Yes
+43,Does the picture contain liver?,Yes,CLOSED,Yes,Yes
+44,Does the picture contain kidney?,No,CLOSED,No,Yes
+45,Does the picture contain spleen?,Yes,CLOSED,Yes,No
+46,What modality is used to take this image?,X-Ray,OPEN,X-Ray,MRI
+47,Which part of the body does this image belong to?,Chest,OPEN,Chest,Head
+48,Are there abnormalities in this image?,Yes,CLOSED,Yes,Yes
+49,What is the largest organ in the picture?,Lung,OPEN,Lung,Liver
+50,What diseases are included in the picture?,Pneumonia,OPEN,Pneumonia,Liver Cancer
+51,Where is/are the abnormality located?,"Left Lung, Lower Right",OPEN,"Left Lung, Right",Liver
+52,Does the lung look healthy?,No,CLOSED,No,No
+53,What modality is used to take this image?,X-Ray,OPEN,X-Ray,MRI
+54,Which part of the body does this image belong to?,Chest,OPEN,Chest,Head
+55,Are there abnormalities in this image?,Yes,CLOSED,Yes,Yes
+56,What is the largest organ in the picture?,Lung,OPEN,Lung,Liver
+57,What diseases are included in the picture?,Cardiomegaly,OPEN,Mass,Liver Cancer
+58,Where is/are the abnormality located?,Center,OPEN,"Right Lung, Left",Liver
+59,"Which organ is abnormal, heart or lung?",Heart,CLOSED,Lung,Lung
+60,What modality is used to take this image?,X-Ray,OPEN,X-Ray,MRI
+61,Which part of the body does this image belong to?,Chest,OPEN,Chest,Head
+62,Are there abnormalities in this image?,Yes,CLOSED,Yes,Yes
+63,What is the largest organ in the picture?,Lung,OPEN,Lung,Liver
+64,What diseases are included in the picture?,Cardiomegaly,OPEN,Pneumonia,Liver Cancer
+65,Where is/are the abnormality located?,Center,OPEN,"Left Lung, Right",Liver
+66,"Which organ is abnormal, heart or lung?",Heart,CLOSED,Lung,Lung
+67,What modality is used to take this image?,X-Ray,OPEN,X-Ray,MRI
+68,Which part of the body does this image belong to?,Chest,OPEN,Chest,Head
+69,Are there abnormalities in this image?,Yes,CLOSED,Yes,Yes
+70,What is the largest organ in the picture?,Lung,OPEN,Lung,Liver
+71,What diseases are included in the picture?,"Atelectasis, Mass",OPEN,Pneumonia,Liver Cancer
+72,Where is/are the abnormality located?,Right Lung,OPEN,Center,Liver
+73,Is the lung healthy?,No,CLOSED,No,Yes
+74,"Which organ is abnormal, heart or lung?",Lung,CLOSED,Lung,Lung
+75,What modality is used to take this image?,X-Ray,OPEN,X-Ray,MRI
+76,Which part of the body does this image belong to?,Chest,OPEN,Chest,Head
+77,Are there abnormalities in this image?,Yes,CLOSED,Yes,Yes
+78,What is the largest organ in the picture?,Lung,OPEN,Lung,Liver
+79,What diseases are included in the picture?,Cardiomegaly,OPEN,Cardiomegaly,Liver Cancer
+80,Where is/are the abnormality located?,Center,OPEN,Center,Liver
+81,"Which organ is abnormal, heart or lung?",Heart,CLOSED,Heart,Lung
+82,What modality is used to take this image?,X-Ray,OPEN,X-Ray,MRI
+83,Which part of the body does this image belong to?,Chest,OPEN,Chest,Head
+84,Are there abnormalities in this image?,Yes,CLOSED,Yes,Yes
+85,What is the largest organ in the picture?,Lung,OPEN,Lung,Liver
+86,What diseases are included in the picture?,Cardiomegaly,OPEN,Pneumonia,Liver Cancer
+87,Where is/are the abnormality located?,Center,OPEN,Center,Liver
+88,"Which organ is abnormal, heart or lung?",Heart,CLOSED,Lung,Lung
+89,What modality is used to take this image?,X-Ray,OPEN,X-Ray,MRI
+90,Which part of the body does this image belong to?,Chest,OPEN,Chest,Head
+91,Does this image look normal?,No,CLOSED,No,No
+92,What is the largest organ in the picture?,Lung,OPEN,Lung,Liver
+93,What diseases are included in the picture?,Nodule,OPEN,Nodule,Liver Cancer
+94,Where is/are the abnormality located?,"Left Lung, Right",OPEN,"Left Lung, Right",Liver
+95,Is the lung healthy?,No,CLOSED,No,Yes
+96,"Which organ is abnormal, heart or lung?",Lung,CLOSED,Lung,Lung
+97,What modality is used to take this image?,X-Ray,OPEN,X-Ray,MRI
+98,Which part of the body does this image belong to?,Chest,OPEN,Chest,Head
+99,What is the largest organ in the picture?,Lung,OPEN,Lung,Liver
+100,What diseases are included in the picture?,Nodule,OPEN,Mass,Liver Cancer
+101,Where is/are the abnormality located?,"Right Lung, Left",OPEN,"Left Lung, Right",Liver
+102,Does this image look normal?,No,CLOSED,No,No
+103,Is the lung healthy?,No,CLOSED,No,Yes
+104,"Which organ is abnormal, heart or lung?",Lung,CLOSED,Lung,Lung
+105,What modality is used to take this image?,X-Ray,OPEN,X-Ray,MRI
+106,Which part of the body does this image belong to?,Chest,OPEN,Chest,Head
+107,Does this image look normal?,No,CLOSED,No,No
+108,What is the largest organ in the picture?,Lung,OPEN,Lung,Liver
+109,What diseases are included in the picture?,Atelectasis,OPEN,Pneumonia,Liver Cancer
+110,Where is/are the abnormality located?,"Right Lung, Lower Left",OPEN,"Left Lung, Right",Liver
+111,Is the lung healthy?,No,CLOSED,No,Yes
+112,"Which organ is abnormal, heart or lung?",Lung,CLOSED,Lung,Lung
+113,What modality is used to take this image?,X-Ray,OPEN,X-Ray,MRI
+114,Which part of the body does this image belong to?,Chest,OPEN,Chest,Head
+115,What is the largest organ in the picture?,Lung,OPEN,Lung,Liver
+116,What diseases are included in the picture?,Pneumonia,OPEN,Pneumonia,Liver Cancer
+117,Where is/are the abnormality located?,"Left Lung, Right",OPEN,"Left Lung, Right",Liver
+118,Is the lung healthy?,No,CLOSED,No,Yes
+119,Are there abnormalities in this image?,Yes,CLOSED,Yes,Yes
+120,"Which organ is abnormal, heart or lung?",Lung,CLOSED,Lung,Lung
+121,What modality is used to take this image?,MRI,OPEN,MRI,MRI
+122,Which part of the body does this image belong to?,Abdomen,OPEN,Abdomen,Head
+123,What is the mr weighting in this image?,T2,OPEN,T2,T1
+124,How many kidneys are there in this image?,1,OPEN,0,2
+125,What is the largest organ in the picture?,Liver,OPEN,Liver,Liver
+126,Does the picture contain liver?,Yes,CLOSED,Yes,Yes
+127,Does the picture contain kidney?,Yes,CLOSED,No,Yes
+128,Does the picture contain spleen?,Yes,CLOSED,Yes,No
+129,Does the liver look normal ?,Yes,CLOSED,Yes,Yes
+130,Does the kidney look abnormal?,No,CLOSED,No,Yes
+131,Do the spleen look abnormal?,No,CLOSED,No,No
+132,What modality is used to take this image?,X-Ray,OPEN,X-Ray,MRI
+133,Which part of the body does this image belong to?,Chest,OPEN,Chest,Head
+134,Does this image look abnormal?,Yes,CLOSED,Yes,Yes
+135,What is the largest organ in the picture?,Lung,OPEN,Lung,Liver
+136,What diseases are included in the picture?,Pneumothorax,OPEN,Pneumothorax,Liver Cancer
+137,Where is/are the abnormality located?,"Right Lung, Left",OPEN,Center,Liver
+138,Is the lung healthy?,No,CLOSED,No,Yes
+139,Are there abnormalities in this image?,Yes,CLOSED,Yes,Yes
+140,"Which organ is abnormal, heart or lung?",Lung,CLOSED,Lung,Lung
+141,What modality is used to take this image?,CT,OPEN,CT,MRI
+142,Which part of the body does this image belong to?,Abdomen,OPEN,Abdomen,Head
+143,What is the largest organ in the picture?,Liver,OPEN,Liver,Liver
+144,Does the picture contain liver?,Yes,CLOSED,Yes,Yes
+145,Does the picture contain kidney?,Yes,CLOSED,Yes,Yes
+146,Does the picture contain spleen?,No,CLOSED,Yes,No
+147,Does the picture contain lung?,No,CLOSED,No,Yes
+148,Does the picture contain heart?,No,CLOSED,No,No
+149,Where is the liver?,Left,OPEN,Left,Left
+150,How many kidneys in this image?,2,OPEN,2,2
+151,Is the liver healthy?,Yes,CLOSED,Yes,Yes
+152,"Which is bigger in this image, kidney or liver?",Liver,CLOSED,Liver,Kidney
+153,What is the organ located in the lower right corner of the body in this image?,Left Kidney,OPEN,Spleen,Left Kidney
+154,What is the organ on the left side of this image?,Liver,OPEN,Liver,Right Lung
+155,What is the scanning plane of this image?,Transverse  Plane,OPEN,Transverse  Plane,Transverse Plane
+156,What modality is used to take this image?,CT,OPEN,CT,MRI
+157,Which part of the body does this image belong to?,Abdomen,OPEN,Abdomen,Head
+158,Does this image look normal?,Yes,CLOSED,No,No
+159,How many organs are there in this image?,4,OPEN,4,2
+160,What is the largest organ in the picture?,Lung,OPEN,Lung,Liver
+161,Does the picture contain liver?,Yes,CLOSED,Yes,Yes
+162,Does the picture contain kidney?,No,CLOSED,No,Yes
+163,Does the picture contain spleen?,No,CLOSED,No,No
+164,Does the picture contain lung?,Yes,CLOSED,Yes,Yes
+165,Does the picture contain heart?,Yes,CLOSED,Yes,No
+166,Where is the liver?,Top,OPEN,Upper Left,Left
+167,Is the liver healthy?,Yes,CLOSED,Yes,Yes
+168,"Which is the biggest in this image, lung,heart or liver?",Lung,CLOSED,Lung,Lung
+169,What is the rightmost organ in this image?,Left Lung,OPEN,Left Lung,Left Lung
+170,What is the organ on the left side of this image?,Right Lung,OPEN,Right Lung,Right Lung
+171,What is the scanning plane of this image?,Transverse  Plane,OPEN,Transverse  Plane,Transverse Plane
+172,What modality is used to take this image?,CT,OPEN,CT,MRI
+173,Which part of the body does this image belong to?,Abdomen,OPEN,Abdomen,Head
+174,What is the largest organ in the picture?,Liver,OPEN,Liver,Liver
+175,Does the picture contain liver?,Yes,CLOSED,Yes,Yes
+176,Does the picture contain kidney?,No,CLOSED,No,Yes
+177,Does the picture contain spleen?,Yes,CLOSED,Yes,No
+178,Does the picture contain lung?,Yes,CLOSED,Yes,Yes
+179,Does the picture contain heart?,No,CLOSED,No,No
+180,Where is the liver?,Left,OPEN,Left,Left
+181,How many kidneys in this image?,0,OPEN,0,2
+182,"Which is the biggest in this image, spleen,lung, or liver?",Liver,CLOSED,Liver,Liver
+183,What is the organ on the left side of this image?,Liver,OPEN,Liver,Right Lung
+184,What is the organ on the lower right corner of the body in this image?,Spleen,OPEN,Spleen,Left Kidney
+185,What is the scanning plane of this image?,Transverse  Plane,OPEN,Transverse  Plane,Transverse Plane
+186,What modality is used to take this image?,CT,OPEN,CT,MRI
+187,Which part of the body does this image belong to?,Abdomen,OPEN,Abdomen,Head
+188,What is the largest organ in the picture?,Liver,OPEN,Liver,Liver
+189,Does the picture contain liver?,Yes,CLOSED,Yes,Yes
+190,Does the picture contain kidney?,No,CLOSED,No,Yes
+191,Does the picture contain spleen?,Yes,CLOSED,Yes,No
+192,What diseases are included in the picture?,Liver Cancer,OPEN,Liver Cancer,Liver Cancer
+193,Where is the liver?,Left and top,OPEN,Left,Left
+194,Where is/are the abnormality located?,Liver,OPEN,Liver,Liver
+195,How many kidneys in this image?,0,OPEN,0,2
+196,"Which is bigger in this image, kidney or spleen?",Liver,CLOSED,Spleen,Spleen
+197,What is the organ on the left side of this image?,Liver,OPEN,Liver,Right Lung
+198,Does this image look normal?,No,CLOSED,No,No
+199,Does the picture contain lung?,No,CLOSED,No,Yes
+200,Does the picture contain heart?,No,CLOSED,No,No
+201,What is the rightmost organ in this image?,Spleen,OPEN,Spleen,Left Lung
+202,What is the organ on the top of the body in this image?,Liver,OPEN,Liver,Heart
+203,What is the scanning plane of this image?,Transverse  Plane,OPEN,Transverse  Plane,Transverse Plane
+204,What modality is used to take this image?,CT,OPEN,CT,MRI
+205,Which part of the body does this image belong to?,Abdomen,OPEN,Abdomen,Head
+206,What is the largest organ in the picture?,Liver,OPEN,Liver,Liver
+207,Does the picture contain liver?,Yes,CLOSED,Yes,Yes
+208,Does the picture contain kidney?,No,CLOSED,No,Yes
+209,Does the picture contain spleen?,Yes,CLOSED,Yes,No
+210,Where is the liver?,Left and top,OPEN,Left,Left
+211,Where is/are the abnormality located?,Liver,OPEN,Liver,Liver
+212,How many kidneys in this image?,2,OPEN,0,2
+213,Does this image look normal?,No,CLOSED,No,No
+214,Does the picture contain lung?,Yes,CLOSED,Yes,Yes
+215,Does the picture contain heart?,No,CLOSED,No,No
+216,"Which is bigger in this image, liver or spleen?",Spleen,CLOSED,Liver,Liver
+217,What is the organ on the lower right corner of this image?,Spleen,OPEN,Spleen,Left Kidney
+218,What is the organ on the top of the body in this image?,Liver,OPEN,Liver,Heart
+219,What is the scanning plane of this image?,Transverse  Plane,OPEN,Transverse  Plane,Transverse Plane
+220,What modality is used to take this image?,MRI,OPEN,MRI,MRI
+221,Which part of the body does this image belong to?,Abdomen,OPEN,Abdomen,Head
+222,What is the mr weighting in this image?,T1,OPEN,T1,T1
+223,How many kidneys are there in this image?,0,OPEN,0,2
+224,Does the picture contain liver?,Yes,CLOSED,Yes,Yes
+225,Does the picture contain kidney?,No,CLOSED,No,Yes
+226,Does the picture contain spleen?,Yes,CLOSED,No,No
+227,What modality is used to take this image?,MRI,OPEN,MRI,MRI
+228,Which part of the body does this image belong to?,Abdomen,OPEN,Chest,Head
+229,What is the mr weighting in this image?,T1,OPEN,T1,T1
+230,Does the picture contain liver?,No,CLOSED,No,Yes
+231,Does the picture contain kidney?,No,CLOSED,No,Yes
+232,Does the picture contain spleen?,No,CLOSED,No,No
+233,Where is the liver?,Not seen,OPEN,Upper Left,Left
+234,How many kidneys in this image?,0,OPEN,0,2
+235,What is the organ on the left side of this image?,Lung,OPEN,Right Lung,Right Lung
+236,What modality is used to take this image?,CT,OPEN,CT,MRI
+237,Which part of the body does this image belong to?,Abdomen,OPEN,Abdomen,Head
+238,Does this image look normal?,No,CLOSED,No,No
+239,What is the largest organ in the picture?,Lung,OPEN,Lung,Liver
+240,Does the picture contain liver?,Yes,CLOSED,Yes,Yes
+241,Does the picture contain kidney?,No,CLOSED,No,Yes
+242,Does the picture contain spleen?,No,CLOSED,No,No
+243,Does the picture contain lung?,Yes,CLOSED,Yes,Yes
+244,Does the picture contain heart?,Yes,CLOSED,Yes,No
+245,What diseases are included in the picture?,Liver Cancer,OPEN,Liver Cancer,Liver Cancer
+246,Where is the liver?,Upper Left,OPEN,Upper Left,Left
+247,Where is/are the abnormality located?,Liver,OPEN,Liver,Liver
+248,How many kidneys in this image?,0,OPEN,0,2
+249,"Which is bigger in this image, liver or heart?",Liver,CLOSED,Heart,Heart
+250,What organ is the gray part on the left of the image?,Liver,OPEN,Liver,Liver
+251,What organ is the black part on the left of the image?,Right Lung,OPEN,Right Lung,Right Lung
+252,What is the organ on the top of the body in this image?,Heart and Liver,OPEN,Heart,Heart
+253,What is the scanning plane of this image?,Transverse  Plane,OPEN,Transverse  Plane,Transverse Plane
+254,What are the white points in the black part of the body?,Pulmonary bronchus,OPEN,Pulmonary Bronchus,Enamel
+255,Which is the kidney?,Symmetrical to the bone marrow,OPEN,Symmetrical to the bone marrow,Symmetrical to the bone marrow
+256,What modality is used to take this image?,CT,OPEN,CT,MRI
+257,Which part of the body does this image belong to?,Abdomen,OPEN,Abdomen,Head
+258,Does this image look normal?,No,CLOSED,No,No
+259,What is the largest organ in the picture?,Liver,OPEN,Liver,Liver
+260,Does the picture contain liver?,Yes,CLOSED,Yes,Yes
+261,Does the picture contain kidney?,Yes,CLOSED,Yes,Yes
+262,Does the picture contain spleen?,Yes,CLOSED,Yes,No
+263,Does the picture contain lung?,No,CLOSED,No,Yes
+264,Does the picture contain heart?,No,CLOSED,No,No
+265,What diseases are included in the picture?,Liver Cancer,OPEN,Liver Cancer,Liver Cancer
+266,Where is/are the abnormality located?,Liver,OPEN,Liver,Liver
+267,How many kidneys in this image?,2,OPEN,2,2
+268,"Which is bigger in this image, kidney or spleen?",Spleen,CLOSED,Spleen,Spleen
+269,What organ is the gray part on the left of the image?,Liver,OPEN,Liver,Liver
+270,What is the scanning plane of this image?,Transverse  Plane,OPEN,Transverse  Plane,Transverse Plane
+271,What is the shape of the kidney in the picture?,Irregular,OPEN,Irregular,Irregular
+272,Which is the kidney?,Symmetrical to the bone marrow,OPEN,Symmetrical to the bone marrow,Symmetrical to the bone marrow
+273,What modality is used to take this image?,CT,OPEN,CT,MRI
+274,Which part of the body does this image belong to?,Abdomen,OPEN,Abdomen,Head
+275,Does this image look normal?,Yes,CLOSED,No,No
+276,What is the largest organ in the picture?,Liver,OPEN,Liver,Liver
+277,Does the picture contain liver?,Yes,CLOSED,Yes,Yes
+278,Does the picture contain kidney?,No,CLOSED,No,Yes
+279,Does the picture contain spleen?,No,CLOSED,Yes,No
+280,Does the picture contain lung?,Yes,CLOSED,Yes,Yes
+281,Does the picture contain heart?,No,CLOSED,No,No
+282,Where is the liver?,Left,OPEN,Left,Left
+283,What organ is the gray part on the left of the image?,Liver,OPEN,Liver,Liver
+284,What organ is the black part on the left of the image?,Right Lung,OPEN,Right Lung,Right Lung
+285,What is the scanning plane of this image?,Transverse  Plane,OPEN,Transverse  Plane,Transverse Plane
+286,What are the white spots in the black part of the lower part of body?,Pulmonary bronchus,OPEN,Liver,Bone marrow
+287,What modality is used to take this image?,CT,OPEN,CT,MRI
+288,Which part of the body does this image belong to?,Abdomen,OPEN,Abdomen,Head
+289,What is the largest organ in the picture?,Small Bowel,OPEN,Small Bowel,Liver
+290,Does the picture contain liver?,No,CLOSED,Yes,Yes
+291,Does the picture contain kidney?,Yes,CLOSED,Yes,Yes
+292,Does the picture contain spleen?,No,CLOSED,No,No
+293,Does the picture contain lung?,No,CLOSED,No,Yes
+294,Does the picture contain heart?,No,CLOSED,No,No
+295,How many kidneys in this image?,2,OPEN,2,2
+296,What is the rightmost organ in this image?,Large Bowel,OPEN,Spleen,Left Lung
+297,What organ is the gray part on the left of the image?,Large Bowel,OPEN,Liver,Liver
+298,What is the organ on the top of the body in this image?,Small Bowel,OPEN,Small Bowel,Heart
+299,What is the scanning plane of this image?,Transverse  Plane,OPEN,Transverse  Plane,Transverse Plane
+300,Which is the kidney?,Symmetrical to the bone marrow,OPEN,Symmetrical to the bone marrow,Symmetrical to the bone marrow
+301,What modality is used to take this image?,CT,OPEN,CT,MRI
+302,Which part of the body does this image belong to?,Abdomen,OPEN,Abdomen,Head
+303,What is the largest organ in the picture?,Liver,OPEN,Liver,Liver
+304,Does the picture contain liver?,Yes,CLOSED,Yes,Yes
+305,Does the picture contain kidney?,No,CLOSED,No,Yes
+306,Does the picture contain spleen?,Yes,CLOSED,Yes,No
+307,Does the picture contain lung?,Yes,CLOSED,Yes,Yes
+308,Does the picture contain heart?,No,CLOSED,No,No
+309,What is the rightmost organ in this image?,Large Bowel,OPEN,Spleen,Left Lung
+310,What organ is the gray part on the left of the image?,Liver,OPEN,Liver,Liver
+311,What organ is the black part on the left of the image?,Right Lung,OPEN,Right Lung,Right Lung
+312,What is the organ on the top of the body in this image?,Stomach,OPEN,Liver,Heart
+313,What is the scanning plane of this image?,Transverse  Plane,OPEN,Transverse  Plane,Transverse Plane
+314,What organ is the black hole in the upper right corner?,Large Bowel,OPEN,Stomach,Stomach
+315,What modality is used to take this image?,CT,OPEN,CT,MRI
+316,Which part of the body does this image belong to?,Abdomen,OPEN,Abdomen,Head
+317,What is the largest organ in the picture?,Liver,OPEN,Liver,Liver
+318,Does the picture contain liver?,Yes,CLOSED,Yes,Yes
+319,Does the picture contain kidney?,No,CLOSED,No,Yes
+320,Does the picture contain spleen?,Yes,CLOSED,Yes,No
+321,Does the picture contain lung?,Yes,CLOSED,Yes,Yes
+322,Does the picture contain heart?,No,CLOSED,No,No
+323,How many kidneys in this image?,0,OPEN,0,2
+324,"Which is bigger in this image, liver or spleen?",Liver,CLOSED,Liver,Liver
+325,What is the rightmost organ in this image?,Large Bowel,OPEN,Spleen,Left Lung
+326,What organ is the gray part on the left of the image?,Liver,OPEN,Liver,Liver
+327,What organ is the black part on the left of the image?,Right Lung,OPEN,Right Lung,Right Lung
+328,What is the scanning plane of this image?,Transverse  Plane,OPEN,Transverse  Plane,Transverse Plane
+329,What organ is the black hole in the upper right corner?,Large Bowel,OPEN,Stomach,Stomach
+330,What type of medical image is this?,X-Ray,OPEN,X-Ray,MRI
+331,What is the scanning plane of this image?,Coronal Plane,OPEN,Coronal Plane,Transverse Plane
+332,Which part do the organs in this image locate from the aspect of the whole body?,Chest,OPEN,Chest,Head
+333,"Which side of lung is abnormal in this image,left or right?",Right,CLOSED,Left,Left
+334,What part of the lung is the pneumothorax located in?,Upper Right Lung,OPEN,Left Lung,Lower Left Lung
+335,Which organ system is imaged?,Chest,OPEN,Chest,Head
+336,Which organs appear in pairs?,Lung,OPEN,Lung,Lung
+337,Is/Are there abnormalities in the patient's right lung?,Yes,CLOSED,Yes,Yes
+338,Is this image normal?,No,CLOSED,No,No
+339,Can pneumothorax be observed on the lower left lung in this picture?,No,CLOSED,No,No
+340,What color does the left lung show in the picture?,Black,OPEN,Black,Black
+341,How many lungs are shown in this image?,2,OPEN,2,2
+342,What is the effect of the main organ in this picture?,Breathe,OPEN,Breathe,Breathe
+343,What kind of symptoms will the disease on the upper right of lung bring to the patient?,"Chest pain, dyspnea",OPEN,"Chest tightness, dyspnea, cough","Chest tightness, dyspnea, cough, expectoration, hemoptysis"
+344,Which organs/organ in the picture belong to the respiratory system?,Lung,OPEN,Lung,Lung
+345,What imaging modality was used?,X-Ray,OPEN,X-Ray,MRI
+346,Is this a transverse plane?,No,CLOSED,No,Yes
+347,Which part of the human body is the organ located in the image?,Chest,OPEN,Chest,Head
+348,Where is the abnormality in this image?,Lower Right Lung,OPEN,Heart,Liver
+349,Where is the atelectasis in this image?,Lower Right Lung,OPEN,Lower Left Lung,Lower Left Lung
+350,What is the organ system visualized?,Chest,OPEN,Chest,Head
+351,Is this a study of the chest?,Yes,CLOSED,Yes,Yes
+352,What disease is/are shown on the right of lung?,Atelectasis,OPEN,Pulmonary Mass,Lung Cancer
+353,Is/Are there abnormalities in the patient's right lung?,Yes,CLOSED,Yes,Yes
+354,Can atelectasis be observed on the upper right lung in this picture?,No,CLOSED,No,No
+355,What color does the left lung show in the picture?,Black,OPEN,Black,Black
+356,How many existing lungs in this image?,2,OPEN,2,2
+357,What is the function of the main organ in this picture?,Breathe,OPEN,Breathe,Breathe
+358,What is the main cause of the disease on the lower right of the lung in the picture?,Bronchial obstruction,OPEN,Bacterial infection,Bacterial infection
+359,Which organs/organ in the picture belong to the circulatory system?,Heart,OPEN,Heart,Heart
+360,Is this image taken via X-Ray?,Yes,CLOSED,Yes,No
+361,Is this a transverse plane?,No,CLOSED,No,Yes
+362,Which part of the body does this image belong to?,Chest,OPEN,Chest,Head
+363,"Which side of lung is abnormal in this image,left or right?",Left,CLOSED,Left,Left
+364,Where is the mass in this image?,Lower Left Lung,OPEN,Lower Left Lung,Lower Right Lung
+365,Is this a study of the chest?,Yes,CLOSED,Yes,Yes
+366,Is this a study of the pelvic cavity?,No,CLOSED,No,Yes
+367,What disease is/are shown on the left of lung?,Pulmonary Mass,OPEN,Pulmonary Mass,Lung Cancer
+368,Is the lung abnormal?,Yes,CLOSED,Yes,Yes
+369,Can mass be observed on the lower left lung in this picture?,Yes,CLOSED,No,No
+370,What color is the lung in the picture?,Black,OPEN,Black,Black
+371,How many existing heart in this image?,1,OPEN,1,1
+372,How much damage will be caused to the body taking such an image?,A Little,OPEN,A Little,Much
+373,How to prevent the occurrence of the disease on the lower left lobe of lung in this image?,Keep healthy,OPEN,"Quit smoking, enhance physical fitness","Quit smoking, enhance physical fitness"
+374,Which organs/organ in the picture belong to the circulatory system?,Heart,OPEN,Heart,Heart
+375,What type of medical image is this?,X-Ray,OPEN,X-Ray,MRI
+376,Is this a coronal section?,Yes,CLOSED,Yes,No
+377,Which part of the body does this image belong to?,Chest,OPEN,Chest,Head
+378,Where is the abnormality in this image?,Lower Left Lung,OPEN,Heart,Liver
+379,Where is the atelectasis in this image?,Lower Left Lung,OPEN,Lower Left Lung,Lower Left Lung
+380,Is this a study of the neck?,No,CLOSED,No,No
+381,What is the main organ in the image?,Lung,OPEN,Lung,Liver
+382,Does the patient have any abnormalities?,Yes,CLOSED,Yes,Yes
+383,Is this image normal?,No,CLOSED,No,No
+384,Can atelectasis be observed on the lower left lung in this picture?,Yes,CLOSED,No,No
+385,What color does the right lung show in the picture?,Black,OPEN,Black,Black
+386,How many lungs are shown in this image?,2,OPEN,2,2
+387,How much damage will be caused to the body taking such an image?,A Little,OPEN,A Little,Much
+388,How to treat the disease located on the left of lung in this image?,"Physical therapy, surgical treatment",OPEN,"Medical treatment, surgical treatment","Medical treatment, surgical treatment"
+389,Which organs/organ in the picture belong to the respiratory system?,Lung,OPEN,Lung,Lung
+390,Is this image taken via X-Ray?,Yes,CLOSED,Yes,No
+391,What is the scanning plane of this image?,Coronal Plane,OPEN,Coronal Plane,Transverse Plane
+392,Which part of the body does this image belong to?,Chest,OPEN,Chest,Head
+393,"Which side of lung is abnormal in this image,left or right?",Right,CLOSED,Left,Left
+394,Where is the pneumonia in the lung?,Right Lung,OPEN,Lower Left Lung,Lower Left Lung
+395,What organ system is primarily present in this image?,Chest,OPEN,Chest,Head
+396,What organ system is pictured?,Chest,OPEN,Chest,Head
+397,What disease is/are shown on the right of lung?,Pneumonia,OPEN,Pulmonary Mass,Lung Cancer
+398,Does the lung look abnormal?,Yes,CLOSED,Yes,Yes
+399,Can pneumonia be observed on the right lung in this picture?,Yes,CLOSED,Yes,Yes
+400,What color does the right lung show in the picture?,Black,OPEN,Black,Black
+401,How many existing lungs in this image?,2,OPEN,2,2
+402,What can the organ with black color in this image be used for?,Breathe,OPEN,Breathe,Breathe
+403,How to treat the disease located on the right of lung in this image?,"Medical therapy, supportive therapy",OPEN,"Medical treatment, surgical treatment","Medical treatment, surgical treatment"
+404,Which organs/organ is part of the circulatory system in this image?,Heart,OPEN,Heart,Heart
+405,What modality is shown in this image?,X-Ray,OPEN,X-Ray,MRI
+406,"Which plane is the image scanned, transverse plane or coronal plane?",Coronal Plane,CLOSED,Coronal Plane,Transverse Plane
+407,Do the organs in the image exist in the abdomen?,No,CLOSED,No,Yes
+408,Where is the abnormality in this image?,Heart,OPEN,Heart,Liver
+409,Where is the cardiomegaly in this image?,Heart,OPEN,Heart,Heart
+410,Which organs appear in pairs?,Lung,OPEN,Lung,Lung
+411,Which organ system is imaged?,Chest,OPEN,Chest,Head
+412,What diseases are included in the picture?,Cardiomegaly,OPEN,Cardiomegaly,Liver Cancer
+413,Is this image normal?,No,CLOSED,No,No
+414,Can cardiomegaly be observed on the heart in this picture?,Yes,CLOSED,Yes,Yes
+415,What color does the left lung show in the picture?,Black,OPEN,Black,Black
+416,How many organs are there in this image?,2,OPEN,2,2
+417,What is the function of the main organ in this picture?,Breathe,OPEN,Breathe,Breathe
+418,What kind of symptoms will the disease on the heart in this image bring to the patient?,"Chest tightness, arrhythmia",OPEN,"Chest tightness, arrhythmia","Chest tightness, arrhythmia"
+419,Which organs/organ is part of the circulatory system in this image?,Heart,OPEN,Heart,Heart
+420,What type of medical image is this?,X-Ray,OPEN,X-Ray,MRI
+421,Is this sagittal plane?,No,CLOSED,No,No
+422,Which part of the body does this image belong to?,Chest,OPEN,Chest,Head
+423,Which lobe is abnormal in this image?,Left,OPEN,Right,Right
+424,Where is the pulmonary infiltration in this image?,Lower Left Lung,OPEN,Lower Left Lung,Lower Left Lung
+425,What organ system is pictured?,Chest,OPEN,Chest,Head
+426,What organ system is primarily present in this image?,Chest,OPEN,Chest,Head
+427,Does the lung look abnormal?,Yes,CLOSED,Yes,Yes
+428,What diseases are included in the picture?,Pulmonary Infiltration,OPEN,Pneumonia,Liver Cancer
+429,Can pulmonary infiltration be observed on the upper right lung in this picture?,No,CLOSED,No,No
+430,What color does the left lung show in the picture?,Black,OPEN,Black,Black
+431,How many organs are there in this image?,2,OPEN,2,2
+432,What is the effect of the main organ in this picture?,Breathe,OPEN,Breathe,Breathe
+433,How to prevent the occurrence of the disease on the lower left lobe of lung in this image?,"Live healthy, enhance physical fitness",OPEN,"Quit smoking, enhance physical fitness","Quit smoking, enhance physical fitness"
+434,Which organs/organ is part of the respiratory system in this image?,Lung,OPEN,Lung,Lung
+435,What imaging modality was used?,X-Ray,OPEN,X-Ray,MRI
+436,"Which plane is the image scanned, transverse plane or coronal plane?",Coronal Plane,CLOSED,Coronal Plane,Transverse Plane
+437,Which part do the organs in this image locate from the aspect of the whole body?,Chest,OPEN,Chest,Head
+438,Where is the abnormality in this image?,Lower Left Lung,OPEN,Right Lung,Liver
+439,Where is the pulmonary nodule located in this image?,Lower Left Lung,OPEN,Lower Left Lung,Lower Left Lung
+440,What is the organ system visualized?,Chest,OPEN,Chest,Head
+441,Which organ system is imaged?,Chest,OPEN,Chest,Head
+442,Is the lung normal appearing?,No,CLOSED,No,No
+443,Is this image normal?,No,CLOSED,No,No
+444,Can nodule be observed on the lower left lung in this picture?,Yes,CLOSED,No,No
+445,What color does the right lung show in the picture?,Black,OPEN,Black,Black
+446,How many lungs are shown in this image?,2,OPEN,2,2
+447,What is the function of the main organ in this picture?,Breathe,OPEN,Breathe,Breathe
+448,How to treat the disease located on the lower left of lung in this image?,"Medical treatment, surgical treatment",OPEN,"Medical treatment, surgical treatment","Medical treatment, surgical treatment"
+449,Which organs/organ is part of the circulatory system in this image?,Heart,OPEN,Heart,Heart
+450,What imaging modality was used?,X-Ray,OPEN,X-Ray,MRI
+451,"Which plane is the image scanned, transverse plane or coronal plane?",Coronal Plane,CLOSED,Coronal Plane,Transverse Plane
+452,Which part of the human body is the organ located in the image?,Chest,OPEN,Chest,Head
+453,Where is/are the abnormality located in this picture?,Upper Right Lung,OPEN,"Right Lung, Left",Liver
+454,Where is the nodule in this image?,Upper Right Lung,OPEN,Lower Left Lung,Upper Right Lung
+455,Which organ system is imaged?,Chest,OPEN,Chest,Head
+456,What organ system is pictured?,Chest,OPEN,Chest,Head
+457,Does the patient have any abnormalities?,Yes,CLOSED,Yes,Yes
+458,Is the lung healthy?,No,CLOSED,No,Yes
+459,Can nodule be observed on the upper right lung in this picture?,Yes,CLOSED,No,No
+460,What color does the right lung show in the picture?,Black,OPEN,Black,Black
+461,How many lungs are shown in this image?,2,OPEN,2,2
+462,What is the function of the main organ in this picture?,Breathe,OPEN,Breathe,Breathe
+463,What kind of symptoms will the disease on the upper right lung bring to the patient?,"Chest tightness, fatigue",OPEN,"Chest tightness, dyspnea, cough","Chest tightness, dyspnea, cough, expectoration, chest pain"
+464,Which organs/organ in the picture belong to the respiratory system?,Lung,OPEN,Lung,Lung
+465,Is this an MRI scan?,No,CLOSED,No,No
+466,Is this a coronal plane?,Yes,CLOSED,Yes,No
+467,Do the organs in the image exist in the chest?,Yes,CLOSED,Yes,No
+468,Where is the abnormality in this image?,Upper Left Lung,OPEN,Right Lung,Liver
+469,What part of the lung is the pneumothorax located in?,Upper Left Lung,OPEN,Left Lung,Lower Left Lung
+470,What organ system is pictured?,Chest,OPEN,Chest,Head
+471,Which organ system is imaged?,Chest,OPEN,Chest,Head
+472,Is the lung normal appearing?,No,CLOSED,No,No
+473,Is/Are there abnormalities in the patient's left lung?,Yes,CLOSED,Yes,Yes
+474,Can pneumothorax be observed on the lower right lung in this picture?,No,CLOSED,No,No
+475,What color is the lung in the picture?,Black,OPEN,Black,Black
+476,How many organs are there in this image?,2,OPEN,2,2
+477,How much damage will be caused to the body taking such an image?,A Little,OPEN,A Little,Much
+478,How to treat the disease located on the upper left of lung in this image?,"Medical therapy, supportive therapy",OPEN,"Medical treatment, surgical treatment","Medical treatment, surgical treatment"
+479,Which organs/organ in the picture belong to the circulatory system?,Heart,OPEN,Heart,Heart
+480,Is this a X-Ray?,Yes,CLOSED,Yes,No
+481,What scanning plane does this image belong to?,Coronal Plane,OPEN,Coronal Plane,Transverse Plane
+482,Do the organs in the image exist in the abdomen?,No,CLOSED,No,Yes
+483,Where is the abnormality in this image?,Lower Left Lung,OPEN,Heart,Liver
+484,Where is the pneumothorax in this image?,Lower Left Lung,OPEN,Right Lung,Upper Left Lung
+485,What organ system is pictured?,Chest,OPEN,Chest,Head
+486,Which organ system is imaged?,Chest,OPEN,Chest,Head
+487,Are there abnormalities in this image?,Yes,CLOSED,Yes,Yes
+488,Is the lung healthy?,No,CLOSED,No,Yes
+489,Can pneumothorax be observed on the lower left lung in this picture?,Yes,CLOSED,No,No
+490,What color is the lung in the picture?,Black,OPEN,Black,Black
+491,How many existing heart in this image?,1,OPEN,1,1
+492,What is the effect of the center organ in this picture?,Promote blood flow,OPEN,Promote blood flow,Promote blood flow
+493,What is the main cause of the disease on the lower left of the lung in the picture?,"Chest injury, lung disease, bullae",OPEN,Bacterial infection,Bacterial infection
+494,Which organs/organ in the picture belong to the circulatory system?,Heart,OPEN,Heart,Heart
+495,Is this image taken via X-Ray?,Yes,CLOSED,Yes,No
+496,In what plane is this image scanned?,Coronal Plane,OPEN,Coronal Plane,Transverse Plane
+497,Which part of the human body is the organ located in the image?,Chest,OPEN,Chest,Head
+498,Where is the abnormality in this image?,Left Lung,OPEN,Heart,Liver
+499,Where is/are the nodule located in this image?,Left Lung,OPEN,Right Lung,Right Lung
+500,What is the main organ in the image?,Lung,OPEN,Lung,Liver
+501,What organ system is pictured?,Chest,OPEN,Chest,Head
+502,Is the lung healthy?,No,CLOSED,No,Yes
+503,Is the lung abnormal?,Yes,CLOSED,Yes,Yes
+504,Can nodule be observed on the lower right lung in this picture?,No,CLOSED,No,No
+505,What color is the lung in the picture?,Black,OPEN,Black,Black
+506,How many organs are there in this image?,2,OPEN,2,2
+507,What is the function of the main organ in this picture?,Breathe,OPEN,Breathe,Breathe
+508,How to prevent the occurrence of the disease on the left lobe of lung in this image?,"Quit smoking, enhance physical fitness",OPEN,"Quit smoking, enhance physical fitness","Quit smoking, enhance physical fitness"
+509,Which organs/organ in the picture belong to the respiratory system?,Lung,OPEN,Lung,Lung
+510,Is this image taken via X-Ray?,Yes,CLOSED,Yes,No
+511,What scanning plane does this image belong to?,Coronal Plane,OPEN,Coronal Plane,Transverse Plane
+512,Where does the picture show?,Chest,OPEN,Chest,Head
+513,"Which side of lung is abnormal in this image,left or right?",Left,CLOSED,Left,Left
+514,What part of the lung is the pneumonia located in?,Lower Left Lung,OPEN,Lower Left Lung,Lower Left Lung
+515,What is the organ system visualized?,Chest,OPEN,Chest,Head
+516,Which organs appear in pairs?,Lung,OPEN,Lung,Lung
+517,Are there abnormalities in this image?,Yes,CLOSED,Yes,Yes
+518,Is the lung healthy?,No,CLOSED,No,Yes
+519,Can pneumonia be observed on the upper right lung in this picture?,No,CLOSED,No,No
+520,What color does the right lung show in the picture?,Black,OPEN,Black,Black
+521,How many lungs are shown in this image?,2,OPEN,2,2
+522,What is the effect of the center organ in this picture?,Promote blood flow,OPEN,Promote blood flow,Promote blood flow
+523,How to treat the disease located on the lower left of lung in this image?,"Medical therapy, supportive therapy",OPEN,"Medical treatment, surgical treatment","Medical treatment, surgical treatment"
+524,Which organs/organ in the picture belong to the respiratory system?,Lung,OPEN,Lung,Lung
+525,What type of medical image is this?,X-Ray,OPEN,X-Ray,MRI
+526,Is this a coronal plane?,Yes,CLOSED,Yes,No
+527,Which part do the organs in this image locate from the aspect of the whole body?,Chest,OPEN,Chest,Head
+528,Where is the abnormality in this image?,Upper Right Lung,OPEN,Right Lung,Liver
+529,What part of the lung is the pneumonia located in?,Upper Right Lung,OPEN,Lower Left Lung,Lower Left Lung
+530,Which organ system is imaged?,Chest,OPEN,Chest,Head
+531,Is this a study of the neck?,No,CLOSED,No,No
+532,Does the lung look abnormal?,Yes,CLOSED,Yes,Yes
+533,Are there abnormalities in this image?,Yes,CLOSED,Yes,Yes
+534,Can pneumonia be observed on the upper right lung in this picture?,Yes,CLOSED,No,No
+535,What color is the lung in the picture?,Black,OPEN,Black,Black
+536,How many existing heart in this image?,1,OPEN,1,1
+537,What is the function of the main organ in this picture?,Breathe,OPEN,Breathe,Breathe
+538,How to prevent the occurrence of the disease on the upper right lobe of lung in this image?,"Pay attention to prevent cold and keep warm, enhance physical fitness",OPEN,"Quit smoking, enhance physical fitness","Quit smoking, enhance physical fitness"
+539,Which organs/organ is part of the respiratory system in this image?,Lung,OPEN,Lung,Lung
+540,How was this image taken?,X-Ray,OPEN,X-Ray,MRI
+541,Is this a transverse section?,No,CLOSED,No,Yes
+542,Where does the picture show?,Chest,OPEN,Chest,Head
+543,Which side of lung is abnormal in this image?,Right,OPEN,Both,Right
+544,Where is the pneumonia in the lung?,Lower Right Lung,OPEN,Lower Left Lung,Lower Left Lung
+545,Is this a study of the chest?,Yes,CLOSED,Yes,Yes
+546,What is the organ system visualized?,Chest,OPEN,Chest,Head
+547,What disease is/are shown on the right of lung?,Pneumonia,OPEN,Pulmonary Mass,Lung Cancer
+548,Is the lung normal appearing?,No,CLOSED,No,No
+549,Can pneumonia be observed on the lower right lung in this picture?,Yes,CLOSED,No,No
+550,What color does the right lung show in the picture?,Black,OPEN,Black,Black
+551,How many existing lungs in this image?,2,OPEN,2,2
+552,What is the effect of the center organ in this picture?,Promote blood flow,OPEN,Promote blood flow,Promote blood flow
+553,How to prevent the occurrence of the disease on the lower right lobe of lung in this image?,"Pay attention to prevent cold and keep warm, enhance physical fitness",OPEN,"Quit smoking, enhance physical fitness","Quit smoking, enhance physical fitness"
+554,Which organs/organ is part of the circulatory system in this image?,Heart,OPEN,Heart,Heart
+555,Is this image taken via CT?,No,CLOSED,No,No
+556,Is this a transverse plane?,No,CLOSED,No,Yes
+557,Where does the picture show?,Chest,OPEN,Chest,Head
+558,Which side of lung is abnormal in this image?,Left,OPEN,Both,Right
+559,What part of the lung is the infiltration located in?,Lower Left Lung,OPEN,Lower Left Lung,Lower Left Lung
+560,Which organs appear in pairs?,Lung,OPEN,Lung,Lung
+561,What is the main organ in the image?,Lung,OPEN,Lung,Liver
+562,Is/Are there abnormalities in the patient's left lung?,Yes,CLOSED,Yes,Yes
+563,What disease is/are shown on the lower left of lung?,Pulmonary Infiltration,OPEN,Pulmonary Mass,Pulmonary Mass
+564,Can infiltration be observed on the lower left lung in this picture?,Yes,CLOSED,No,No
+565,What color is the lung in the picture?,Black,OPEN,Black,Black
+566,How many existing lungs in this image?,2,OPEN,2,2
+567,What can the organ with black color in this image be used for?,Breathe,OPEN,Breathe,Breathe
+568,What kind of symptoms will the disease on the lower left of lung bring to the patient?,"Chest pain, cough, expectoration",OPEN,"Chest tightness, dyspnea, cough","Chest tightness, dyspnea, cough, expectoration, hemoptysis"
+569,Which organs/organ is part of the circulatory system in this image?,Heart,OPEN,Heart,Heart
+570,Is this image taken via X-Ray?,Yes,CLOSED,Yes,No
+571,Is this a coronal section?,Yes,CLOSED,Yes,No
+572,Where does the image represent in the body?,Chest,OPEN,Chest,Head
+573,Which part of chest is abnormal in this image?,Lower Left Lung,OPEN,Right Lung,Lung
+574,Where is/are the effusion located?,Lower Left Lung,OPEN,Lower Left Lung,Left Lung
+575,Which organ system is imaged?,Chest,OPEN,Chest,Head
+576,Is this a study of the head?,No,CLOSED,No,No
+577,Does the patient have any abnormalities?,Yes,CLOSED,Yes,Yes
+578,Does the lung look abnormal?,Yes,CLOSED,Yes,Yes
+579,Can effusion be observed on the lower left lung in this picture?,Yes,CLOSED,No,No
+580,What color does the left lung show in the picture?,Black,OPEN,Black,Black
+581,How many lungs are shown in this image?,2,OPEN,2,2
+582,What can the organ with black color in this image be used for?,Breathe,OPEN,Breathe,Breathe
+583,What is the main cause of the disease on the lower left of the lung in the picture?,"Inflammation, malignant tumor, trauma, etc",OPEN,Bacterial infection,Bacterial infection
+584,Which organs/organ is part of the circulatory system in this image?,Heart,OPEN,Heart,Heart
+585,What modality is used to take this image?,X-Ray,OPEN,X-Ray,MRI
+586,What scanning plane does this image belong to?,Coronal Plane,OPEN,Coronal Plane,Transverse Plane
+587,Do the organs in the image exist in the chest?,Yes,CLOSED,Yes,No
+588,Where is the heart in this image?,Center,OPEN,Center,Top
+589,Where is the pleural effusion?,Lower Left Lung,OPEN,Lower Left Lung,Right Lung
+590,Is this a study of the abdomen?,No,CLOSED,No,Yes
+591,Is this a study of the pelvic cavity?,No,CLOSED,No,Yes
+592,What diseases are included in the picture?,Pleural Effusion,OPEN,Nodule,Liver Cancer
+593,Is this image normal?,No,CLOSED,No,No
+594,Can effusion be observed on the lower left lung in this picture?,Yes,CLOSED,No,No
+595,What color does the left lung show in the picture?,Black,OPEN,Black,Black
+596,How many organs are there in this image?,2,OPEN,2,2
+597,What is the effect of the main organ in this picture?,Breathe,OPEN,Breathe,Breathe
+598,What kind of symptoms will the disease on the lower left of lung bring to the patient?,"Chest tightness, dyspnea, chest pain",OPEN,"Chest tightness, dyspnea, cough","Chest tightness, dyspnea, cough, expectoration, hemoptysis"
+599,Which organs/organ is part of the respiratory system in this image?,Lung,OPEN,Lung,Lung
+600,"Which type of modality is shown about this image, MRI, CT or X-Ray?",CT,CLOSED,CT,CT
+601,Is this sagittal plane?,No,CLOSED,No,No
+602,Do the organs in the image exist in the head?,Yes,CLOSED,Yes,No
+603,Where is the brain stem in this image?,Center,OPEN,Center,Center
+604,Which organs appear in pairs?,Temporal Lobe,OPEN,Mandible,Lung
+605,Is this a study of the abdomen?,No,CLOSED,No,Yes
+606,Does the picture contain spleen?,No,CLOSED,No,No
+607,Does the temporal lobe appear in this image?,Yes,CLOSED,Yes,No
+608,What color is the right temporal lobe in the picture?,Gray,OPEN,Gray,Gray
+609,What is the largest organ in the picture?,Brain,OPEN,Brain,Liver
+610,How many ears are shown in this image?,0,OPEN,2,2
+611,How much damage will be caused to the body taking such an image?,Much,OPEN,None,Much
+612,Which organs/organ in the picture belong to the nervous system?,Brain,OPEN,Brain,Spinal cord
+613,Are there some organs controlling heartbeat and breathing in this image?,Yes,CLOSED,No,No
+614,Do any of the organs in the picture belong to the respiratory system?,No,CLOSED,No,Yes
+615,Is this a CT?,Yes,CLOSED,Yes,No
+616,Is this sagittal plane?,No,CLOSED,No,No
+617,Where does the image represent in the body?,Head,OPEN,Head,Head
+618,Where is the brain stem in this image?,Center,OPEN,Center,Center
+619,What is the organ system visualized?,Head,OPEN,Head,Head
+620,What organ system is primarily present in this image?,Head,OPEN,Head,Head
+621,Does the ears exist in this picture?,Yes,CLOSED,No,No
+622,Does the picture contain bladder?,No,CLOSED,No,Yes
+623,What color is the ears in the picture?,White,OPEN,Gray,Black
+624,What is the largest organ in the picture?,Brain,OPEN,Brain,Liver
+625,How many temporal lobes in this image?,0,OPEN,2,2
+626,What is the function of the tissue on the center of this image?,Control heartbeat and breathing,OPEN,Gas delivery,Gas delivery
+627,Does the picture contain the organ which has the effect of storing urine?,No,CLOSED,No,No
+628,Do any of the organs in the picture belong to the digestive system?,No,CLOSED,Yes,Yes
+629,What modality is shown in this image?,CT,OPEN,CT,MRI
+630,In what plane is this image scanned?,Transverse Plane,OPEN,Transverse Plane,Transverse Plane
+631,Do the organs in the image exist in the head?,Yes,CLOSED,Yes,No
+632,Where is the tooth in this image?,Top,OPEN,Top,Bottom
+633,Is this a study of the abdomen?,No,CLOSED,No,Yes
+634,What is the organ system visualized?,Head,OPEN,Head,Head
+635,Does the picture contain mandible?,Yes,CLOSED,Yes,Yes
+636,Does the parotid appear in the image?,Yes,CLOSED,No,Yes
+637,What color does the brain stem show in the picture?,Gray,OPEN,Gray,Gray
+638,What is the largest organ in the picture?,Brain,OPEN,Brain,Liver
+639,How many mandibles in this image?,2,OPEN,2,2
+640,What is the function of the organ on the top of this image?,"Cutting, chewing, maintaining facial contour and assisting pronunciation",OPEN,Control heartbeat and breathing,"Absorb water, excrete body waste"
+641,Which organs/organ in the picture belong to nervous system?,Brain,OPEN,Brain,Spinal cord
+642,Are there organs in the picture that can digest food?,No,CLOSED,No,Yes
+643,Do any of the organs in the picture belong to the circulatory system?,No,CLOSED,No,Yes
+644,What modality is shown in this image?,CT,OPEN,CT,MRI
+645,In what plane is this image scanned?,Transverse Plane,OPEN,Transverse Plane,Transverse Plane
+646,Do the organs in the image exist in the head?,No,CLOSED,No,No
+647,What organ system is pictured?,Neck,OPEN,Neck,Head
+648,Is there an esophagus in this image?,No,CLOSED,No,Yes
+649,Does the trachea exist in this picture?,No,CLOSED,No,Yes
+650,What is the shape of larynx in this image?,Oval,OPEN,Irregular,Irregular
+651,Which organs/organ in the picture belong to the respiratory system?,Larynx,OPEN,Larynx,Lung
+652,Are there organs in the picture that can deliver food?,Yes,CLOSED,No,No
+653,Does the picture contain the organ which has the effect of gas delivery?,Yes,CLOSED,No,No
+654,Is this a CT?,Yes,CLOSED,Yes,No
+655,What scanning plane does this image belong to?,Transverse Plane,OPEN,Transverse Plane,Transverse Plane
+656,Where does the image represent in the body?,Neck,OPEN,Neck,Head
+657,Where is the esophagus in this image?,Under the trachea,OPEN,Top,Top
+658,What organ system is primarily present in this image?,Neck,OPEN,Neck,Head
+659,Does the ears exist in this picture?,No,CLOSED,No,No
+660,Is there small bowel in this image?,No,CLOSED,No,Yes
+661,What color do the trachea show in the picture?,Black,OPEN,Black,Black
+662,What is the shape of trachea about this patient?,Irregular,OPEN,Circular,Circular
+663,What role does the black hollow tissue play in the human body?,Gas delivery,OPEN,Gas delivery,Gas delivery
+664,Which organs/organ in the picture belong to the respiratory system?,Trachea,OPEN,Larynx,Lung
+665,Do any of the organs in the picture belong to the nervous system?,Yes,CLOSED,Yes,Yes
+666,Does the picture contain the organ that could be used for detoxicating?,No,CLOSED,No,No
+667,Is this an MRI scan?,No,CLOSED,No,No
+668,Is this a transverse section?,Yes,CLOSED,Yes,Yes
+669,Which part of the body does this image belong to?,Neck,OPEN,Neck,Head
+670,Which is trachea in this image?,Black Hollow,OPEN,Black Hollow,Black Hollow
+671,What organ system is primarily present in this image?,Neck,OPEN,Neck,Head
+672,Does the picture contain spinal cord?,Yes,CLOSED,Yes,Yes
+673,Are/Is there kidneys in the picture?,No,CLOSED,No,Yes
+674,What is the shape of trachea about this patient?,Irregular,OPEN,Circular,Circular
+675,What role does the black hollow tissue play in the human body?,Gas delivery,OPEN,Gas delivery,Gas delivery
+676,Which organs/organ in the picture belong to the digestive system?,Esophagus,OPEN,Esophagus,Esophagus
+677,Does the picture contain the organ which has the effect of discharging waste?,No,CLOSED,Yes,No
+678,Do any of the organs in the picture belong to the nervous system?,Yes,CLOSED,Yes,Yes
+679,Is this a CT scan?,No,CLOSED,No,No
+680,"Which kind of weighting is this image generated with, t1 or t2?",T2,CLOSED,T2,T2
+681,What is the scanning plane of this image?,Transverse Plane,OPEN,Transverse Plane,Transverse Plane
+682,Do the organs in the image exist in the head?,Yes,CLOSED,Yes,No
+683,"Which hemisphere is abnormal,left or right?",Right,CLOSED,Right,Right
+684,Which organ system is imaged?,Head,OPEN,Head,Head
+685,What diseases are included in the picture?,"Brain Edema, Brain Enhancing Tumor",OPEN,Brain Edema,Liver Cancer
+686,How many kinds of abnormalities are there in this image?,2,OPEN,2,2
+687,What is the main cause of the disease on the right lobe of brain in this picture?,"Brain embryonic tissue dysplasia, genetic factors, chemical factors",OPEN,"Brain embryonic tissue dysplasia, genetic factors, chemical factors","Brain embryonic tissue dysplasia, genetic factors, chemical factors"
+688,How was this image taken?,MRI,OPEN,MRI,MRI
+689,Is this an MRI image with T1 weighted?,No,CLOSED,No,No
+690,Is this a coronal section?,No,CLOSED,No,No
+691,Where does the picture show?,Head,OPEN,Head,Head
+692,Where is the brain non-enhancing tumor?,Upper Left Lobe,OPEN,Lower Right Lobe,Upper Left Lobe
+693,Which organ system is imaged?,Head,OPEN,Head,Head
+694,Is the brain healthy?,No,CLOSED,No,Yes
+695,What is the color of abnormality in this image?,White,OPEN,White,White
+696,What is the main cause of the disease on the upper left lobe of brain in this picture?,"Brain embryonic tissue dysplasia, genetic factors, chemical factors",OPEN,"Brain embryonic tissue dysplasia, genetic factors, chemical factors","Brain embryonic tissue dysplasia, genetic factors, chemical factors"
+697,What modality is used to take this image?,MRI,OPEN,MRI,MRI
+698,"Which kind of weighting is this image generated with, t1 or t2?",T2,CLOSED,T2,T2
+699,Is this sagittal plane?,No,CLOSED,No,No
+700,Where does the picture show?,Head,OPEN,Head,Head
+701,"Which hemisphere is abnormal,left or right?",Left,CLOSED,Right,Right
+702,What organ system is primarily present in this image?,Head,OPEN,Head,Head
+703,What disease is/are shown on the left of brain?,"Brain Edema, Brain Enhancing Tumor, Brain Non-enhancing Tumor",OPEN,Brain Edema,"Brain Edema, Brain Enhancing Tumor, Brain Non-enhancing Tumor"
+704,Is the tumor enhancing?,Yes,CLOSED,Yes,Yes
+705,How many kinds of abnormalities are there in this image?,3,OPEN,2,2
+706,What kind of symptoms will the disease on the left lobe of brain in the picture bring to the patient?,"Visual impairment, vomiting, tinnitus, increased intracranial pressure",OPEN,"Visual impairment, vomiting, tinnitus, increased intracranial pressure","Visual impairment, vomiting, tinnitus, increased intracranial pressure"
+707,What modality is shown in this image?,MRI,OPEN,MRI,MRI
+708,Is this an MRI image with T1 weighted?,No,CLOSED,No,No
+709,What is the scanning plane of this image?,Transverse Plane,OPEN,Transverse Plane,Transverse Plane
+710,Do the organs in the image exist in the chest?,No,CLOSED,No,No
+711,Where is the brain edema?,Left Lobe,OPEN,Lower Right Lobe,Upper Left Lobe
+712,Is this a study of the head?,Yes,CLOSED,Yes,No
+713,Is the brain abnormal?,Yes,CLOSED,Yes,No
+714,How many kinds of abnormalities are there in this image?,1,OPEN,2,2
+715,How to treat the most severe disease in this image?,"Pharmacotherapy, rehabilitation",OPEN,"Medical treatment, supportive treatment, surgical treatment","Medical treatment, supportive treatment, surgical treatment"
+716,What modality is shown in this image?,MRI,OPEN,MRI,MRI
+717,Is this a T1 weighted or T2 weighted MRI image?,T2,CLOSED,T1,T1
+718,Is this a coronal section?,No,CLOSED,No,No
+719,Do the organs in the image exist in the abdomen?,No,CLOSED,No,Yes
+720,Where are the abnormalities in this image?,Upper Left Lobe,OPEN,Right Lobe,Liver
+721,Is this a study of the head?,Yes,CLOSED,Yes,No
+722,Is there evidence of a brain edema?,Yes,CLOSED,Yes,Yes
+723,Is the abnormality hyperdense or hypodense?,Hyperdense,CLOSED,Hypodense,Hypodense
+724,How many kinds of abnormalities are there in this image?,1,OPEN,2,2
+725,How to treat the most severe disease in this image?,"Pharmacotherapy, rehabilitation",OPEN,"Medical treatment, supportive treatment, surgical treatment","Medical treatment, supportive treatment, surgical treatment"
+726,What type of medical image is this?,MRI,OPEN,MRI,MRI
+727,Is this a T1 weighted or T2 weighted MRI image?,T2,CLOSED,T2,T1
+728,Is this a coronal section?,No,CLOSED,No,No
+729,Which part of the body does this image belong to?,Head,OPEN,Brain,Head
+730,Where is the brain tumor?,Upper Left Lobe,OPEN,Lower Left Lobe,Left Lobe
+731,What is the organ system visualized?,Head,OPEN,Head,Head
+732,Is this image normal?,No,CLOSED,No,No
+733,How to prevent the occurrence of the disease on the upper left lobe of brain in this image?,"Pay attention to dietary hygiene, strengthen physical fitness and avoid brain trauma",OPEN,"Pay attention to dietary hygiene, strengthen physical fitness and avoid brain trauma","Pay attention to dietary hygiene, strengthen physical fitness and avoid brain trauma"
+734,What imaging modality was used?,MRI,OPEN,MRI,MRI
+735,"Which kind of weighting is this image generated with, t1 or t2?",T2,CLOSED,T2,T2
+736,Is this a transverse section?,Yes,CLOSED,Yes,Yes
+737,Which part of the body does this image belong to?,Head,OPEN,Brain,Head
+738,Where is the brain tumor?,Upper Right Lobe,OPEN,Lower Left Lobe,Left Lobe
+739,Is this a study of the neck?,No,CLOSED,No,No
+740,What disease is/are shown on the upper right of brain?,"Brain Edema, Brain Non-enhancing Tumor",OPEN,Brain Edema,Brain Edema
+741,Is the abnormality hyperdense or hypodense?,Hyperdense,CLOSED,Hypodense,Hypodense
+742,What kind of symptoms will the disease on the upper right lobe of brain in the picture bring to the patient?,"Visual impairment, vomiting, tinnitus, increased intracranial pressure",OPEN,"Visual impairment, vomiting, tinnitus, increased intracranial pressure","Visual impairment, vomiting, tinnitus, increased intracranial pressure"
+743,How was this image taken?,MRI,OPEN,MRI,MRI
+744,Is this a T1 weighted or T2 weighted MRI image?,T2,CLOSED,T2,T1
+745,Is this a coronal section?,No,CLOSED,No,No
+746,Do the organs in the image exist in the abdomen?,No,CLOSED,No,Yes
+747,Where is the brain tumor?,Upper Right Lobe,OPEN,Lower Left Lobe,Left Lobe
+748,Which organ system is imaged?,Head,OPEN,Head,Head
+749,Is the brain abnormal?,Yes,CLOSED,Yes,No
+750,How to prevent the occurrence of the disease on the upper right lobe of brain in this image?,"Pay attention to dietary hygiene, strengthen physical fitness and avoid brain trauma",OPEN,"Pay attention to dietary hygiene, strengthen physical fitness and avoid brain trauma","Pay attention to dietary hygiene, strengthen physical fitness and avoid brain trauma"
+751,Is this image taken via MRI?,Yes,CLOSED,Yes,No
+752,What is the mr weighting in this image?,T1,OPEN,T1,T1
+753,What scanning plane does this image belong to?,Transverse Plane,OPEN,Transverse Plane,Transverse Plane
+754,Where does the image represent in the body?,Head,OPEN,Head,Head
+755,"Which lobe is abnormal,left or right?",Right,CLOSED,Right,Right
+756,Is this a study of the head?,Yes,CLOSED,Yes,No
+757,What diseases are included in the picture?,"Brain Edema, Brain Non-enhancing Tumor",OPEN,"Brain Edema, Brain Tumor",Liver Cancer
+758,How much damage will be caused to the body taking such an image?,None,OPEN,None,Much
+759,What modality is used to take this image?,MRI,OPEN,MRI,MRI
+760,Which part of the body does this image belong to?,Brain,OPEN,Brain,Head
+761,What is the mr weighting in this image?,T2,OPEN,T2,T1
+762,What is the main organ in the image?,Brain,OPEN,Brain,Liver
+763,What is the largest organ in the picture?,Brain,OPEN,Brain,Liver
+764,Does the picture contain brian?,Yes,CLOSED,Yes,Yes
+765,What diseases are included in the picture?,Brain Edema,OPEN,Brain Edema,Liver Cancer
+766,Does the brain look abnormal?,Yes,CLOSED,Yes,Yes
+767,Where is/are the abnormality located?,Lower Right,OPEN,Right,Liver
+768,Is this a X-Ray?,No,CLOSED,No,No
+769,"Which kind of weighting is this image generated with, t1 or t2?",T1,CLOSED,T2,T2
+770,Is this a coronal plane?,No,CLOSED,No,No
+771,Which part of the body does this image belong to?,Head,OPEN,Brain,Head
+772,Where is/are the abnormality located?,Upper Right Lobe,OPEN,Right,Liver
+773,What organ system is pictured?,Head,OPEN,Head,Head
+774,Is/Are there abnormalities in the patient's left brain lobe?,No,CLOSED,Yes,Yes
+775,How many kinds of abnormalities are there in this image?,2,OPEN,2,2
+776,How much damage will be caused to the body taking such an image?,None,OPEN,None,Much
+777,Is this a CT scan?,No,CLOSED,No,No
+778,What is the mr weighting in this image?,T1,OPEN,T1,T1
+779,Is this sagittal plane?,No,CLOSED,No,No
+780,Do the organs in the image exist in the pelvic cavity?,No,CLOSED,No,Yes
+781,Where are the abnormalities in this image?,Left Lobe,OPEN,Right Lobe,Liver
+782,Which organ system is imaged?,Head,OPEN,Head,Head
+783,What diseases are included in the picture?,"Brain Edema, Brain Enhancing Tumor, Brain Non-enhancing Tumor",OPEN,"Brain Edema, Brain Tumor",Liver Cancer
+784,Is the brain enhancing tumor hyperdense or hypodense?,Hyperdense,CLOSED,Hypodense,Hypodense
+785,What kind of symptoms will the disease on the left lobe of brain in the picture bring to the patient?,"Visual impairment, vomiting, tinnitus, increased intracranial pressure",OPEN,"Visual impairment, vomiting, tinnitus, increased intracranial pressure","Visual impairment, vomiting, tinnitus, increased intracranial pressure"
+786,Is this image taken via CT?,No,CLOSED,No,No
+787,"Which kind of weighting is this image generated with, t1 or t2?",T1,CLOSED,T1,T2
+788,In what plane is this image scanned?,Transverse Plane,OPEN,Transverse Plane,Transverse Plane
+789,Which part of the human body is the organ located in the image?,Head,OPEN,Head,Head
+790,Where is the brain tumor located?,Lower Left Lobe,OPEN,Lower Right Lobe,Lower Right Lobe
+791,Is this a study of the chest?,No,CLOSED,No,Yes
+792,Does the patient have brain tumor?,Yes,CLOSED,Yes,Yes
+793,What is the main cause of the disease on the left lobe of brain in this picture?,"Brain embryonic tissue dysplasia, genetic factors, chemical factors",OPEN,"Brain embryonic tissue dysplasia, genetic factors, chemical factors","Brain embryonic tissue dysplasia, genetic factors, chemical factors"
+794,How was this image taken?,MRI,OPEN,MRI,MRI
+795,What type of MRI is shown in this image?,T1,OPEN,T1,T1
+796,In what plane is this image scanned?,Transverse Plane,OPEN,Transverse Plane,Transverse Plane
+797,Where does the image represent in the body?,Head,OPEN,Head,Head
+798,Where is the brain tumor?,Left Lobe,OPEN,Lower Right Lobe,Left Lobe
+799,Is this a study of the abdomen?,No,CLOSED,No,Yes
+800,What diseases are included in the picture?,"Brain Edema, Brain Enhancing Tumor, Brain Non-enhancing Tumor",OPEN,"Brain Edema, Brain Tumor",Liver Cancer
+801,What density is the brain enhancing tumor ?,Hyperdense,OPEN,Hyperdense,High
+802,What kind of symptoms will the disease on the left lobe of brain in the picture bring to the patient?,"Visual impairment, vomiting, tinnitus, increased intracranial pressure",OPEN,"Visual impairment, vomiting, tinnitus, increased intracranial pressure","Visual impairment, vomiting, tinnitus, increased intracranial pressure"
+803,Is this a CT?,No,CLOSED,No,No
+804,Is this an MRI image with T2 weighted?,No,CLOSED,Yes,No
+805,What is the scanning plane of this image?,Transverse Plane,OPEN,Transverse Plane,Transverse Plane
+806,Do the organs in the image exist in the head?,Yes,CLOSED,Yes,No
+807,Where is/are the abnormality located?,Lower Left Lobe,OPEN,Right,Liver
+808,What organ system is primarily present in this image?,Head,OPEN,Head,Head
+809,What disease is/are shown on the lower left of brain?,"Brain Edema, Brain Enhancing Tumor",OPEN,Brain Edema,Brain Edema
+810,What is the color of brain enhancing tumor in this image?,White,OPEN,White,White
+811,How many kinds of abnormalities are there in this image?,2,OPEN,2,2
+812,How to prevent the occurrence of the disease on the lower left lobe of brain in this image?,"Pay attention to dietary hygiene, strengthen physical fitness and avoid brain trauma",OPEN,"Pay attention to dietary hygiene, strengthen physical fitness and avoid brain trauma","Pay attention to dietary hygiene, strengthen physical fitness and avoid brain trauma"
+813,What modality is used to take this image?,MRI,OPEN,MRI,MRI
+814,Is this an MRI image with T2 weighted?,Yes,CLOSED,Yes,No
+815,What is the scanning plane of this image?,Transverse Plane,OPEN,Transverse Plane,Transverse Plane
+816,Do the organs in the image exist in the head?,Yes,CLOSED,Yes,No
+817,Where is the brain non-enhancing tumor?,Left Lobe,OPEN,Lower Right Lobe,Upper Left Lobe
+818,Is this a study of the head?,Yes,CLOSED,Yes,No
+819,What disease is/are shown on the left of brain?,"Brain Edema, Brain Non-enhancing Tumor",OPEN,"Brain Edema, Brain Enhancing Tumor, Brain Non-enhancing Tumor","Brain Edema, Brain Enhancing Tumor, Brain Non-enhancing Tumor"
+820,How many kinds of abnormalities are there in this image?,2,OPEN,2,2
+821,How much damage will be caused to the body taking such an image?,None,OPEN,None,Much
+822,Is this an MRI scan?,Yes,CLOSED,Yes,No
+823,What is the mr weighting in this image?,T2,OPEN,T2,T1
+824,Is this a coronal section?,No,CLOSED,No,No
+825,Do the organs in the image exist in the neck?,No,CLOSED,No,Yes
+826,Where is the brain edema located?,Left Lobe,OPEN,Lower Right Lobe,Lower Right Lobe
+827,What organ system is pictured?,Head,OPEN,Head,Head
+828,Is the brain normal appearing?,No,CLOSED,No,Yes
+829,How much damage will be caused to the body taking such an image?,None,OPEN,None,Much
+830,What modality is used to take this image?,MRI,OPEN,MRI,MRI
+831,Which part of the body does this image belong to?,Brain,OPEN,Brain,Head
+832,What is the mr weighting in this image?,T2,OPEN,T2,T1
+833,What is the main organ in the image?,Brain,OPEN,Brain,Liver
+834,What is the largest organ in the picture?,Brain,OPEN,Brain,Liver
+835,Does the picture contain brian?,Yes,CLOSED,Yes,Yes
+836,What diseases are included in the picture?,None,OPEN,"Brain Edema, Brain Tumor",Liver Cancer
+837,Does the brain look abnormal?,No,CLOSED,Yes,Yes
+838,Is this image taken via MRI?,Yes,CLOSED,Yes,No
+839,"Which kind of weighting is this image generated with, t1 or t2?",T2,CLOSED,T2,T2
+840,Is this a transverse section?,Yes,CLOSED,Yes,Yes
+841,Which part do the organs in this image locate from the aspect of the whole body?,Head,OPEN,Head,Head
+842,Where are the abnormalities in this image?,Lower Left Lobe,OPEN,Right Lobe,Liver
+843,Which organ system is imaged?,Head,OPEN,Head,Head
+844,What disease is/are shown on the left of brain?,Brain Edema,OPEN,Brain Edema,"Brain Edema, Brain Enhancing Tumor, Brain Non-enhancing Tumor"
+845,How many kinds of abnormalities are there in this image?,1,OPEN,2,2
+846,How much damage will be caused to the body taking such an image?,None,OPEN,None,Much
+847,Which is the kidney in this image?,Symmetrical to the bottom spine,OPEN,Symmetrical to the bottom spine,Symmetrical to the bottom spine
+848,What organ is the gray part on the left of the image?,Liver,OPEN,Liver,Liver
+849,Does the stomach appear in the image?,No,CLOSED,Yes,Yes
+850,Does the picture contain spleen?,Yes,CLOSED,No,No
+851,What color is the spleen in the picture?,Gray,OPEN,Gray,Gray
+852,"Which is smaller in this image,liver or right kidney?",Right Kidney,CLOSED,Liver,Liver
+853,How many organs are there in this image?,6,OPEN,5,2
+854,How much damage will be caused to the body taking such an image?,Much,OPEN,Much,Much
+855,Which organs/organ is part of the lymphatic system in this image?,Spleen,OPEN,Small Bowel,Lymph node
+856,Which organs/organ is part of the urinary system in this image?,Kidney,OPEN,Kidney,Kidney
+857,Does the picture contain the organ which has the effect of discharging waste?,Yes,CLOSED,Yes,No
+858,Do any of the organs in the picture belong to the respiratory system?,No,CLOSED,Yes,Yes
+859,In what plane is this image scanned?,Transverse Plane,OPEN,Transverse Plane,Transverse Plane
+860,Where is the colon in this image?,Upper Right,OPEN,Upper Right,Top
+861,Is this a study of the abdomen?,Yes,CLOSED,Yes,Yes
+862,Does the trachea exist in this picture?,No,CLOSED,No,Yes
+863,Does the picture contain bladder?,No,CLOSED,No,Yes
+864,"Which is smaller in this image,liver or lung?",Lung,CLOSED,Lung,Liver
+865,How many lungs have existed in this image?,2,OPEN,0,2
+866,What is the effect of the organ on the upper left of this image?,"Biotransformation, detoxification",OPEN,Breathe,Breathe
+867,Which organs/organ in the picture belong to the respiratory system?,Lung,OPEN,Lung,Lung
+868,Does the picture contain the organ that could be used for secreting enzymes?,No,CLOSED,Yes,Yes
+869,Do any of the organs in the picture belong to the digestive system?,Yes,CLOSED,Yes,Yes
+870,Which organ system is imaged?,Abdomen,OPEN,Abdomen,Head
+871,Does the larynx appear in the image?,No,CLOSED,No,Yes
+872,Does the lung exist in this picture?,Yes,CLOSED,Yes,Yes
+873,"Which is smaller in this image,colon or liver?",Colon,CLOSED,Liver,Liver
+874,How many existing heart in this image?,0,OPEN,0,1
+875,What is the function of the organs appearing in pairs in the picture?,Breathe,OPEN,Breathe,Breathe
+876,Which organs/organ is part of the digestive system in this image?,"Stomach, Colon",OPEN,Esophagus,Esophagus
+877,Which organs/organ in the picture belong to the urinary system?,Kidney,OPEN,Kidney,Kidney
+878,Does the picture contain the organ which has the effect of detoxicating?,Yes,CLOSED,Yes,No
+879,Does the picture contain the organ which has the effect of adjusting water and osmotic pressure balance?,Yes,CLOSED,No,No
+880,What organ is the gray part on the right of the image?,Small Bowel,OPEN,Spleen,Spleen
+881,Does the picture contain colon?,No,CLOSED,Yes,Yes
+882,Does the picture contain brain stem?,No,CLOSED,No,Yes
+883,"Which is smaller in this image,kidney or small bowel?",Kidney,CLOSED,Kidney,Kidney
+884,How many existing heart in this image?,0,OPEN,0,1
+885,What is the effect of the organ on the top of this image?,"Absorb nutrients, secrete enzymes, digest food",OPEN,"Absorb nutrients, secrete enzymes, digest food",Breathe
+886,Are there some organs controlling heartbeat and breathing in this image?,No,CLOSED,No,No
+887,Does the picture contain the organ which has the effect of digesting food?,Yes,CLOSED,Yes,Yes
+888,Which is the kidney in this image?,Symmetrical to the bottom spine,OPEN,Symmetrical to the bottom spine,Symmetrical to the bottom spine
+889,What organ is the black part on the upper left of the image?,Small Bowel,OPEN,Right Kidney,Right Lung
+890,Does the rectum appear in this picture?,No,CLOSED,No,No
+891,Does the picture contain heart?,No,CLOSED,No,No
+892,What color does the left kidney show in the picture?,Gray,OPEN,Gray,Gray
+893,"Which is smaller in this image, liver or right kidney?",Liver,CLOSED,Liver,Liver
+894,How many organs are there in this image?,5,OPEN,5,2
+895,What is the shape of spinal cord in this image?,Circular,OPEN,Circular,Circular
+896,What is the effect of the organ on the top of this image?,"Absorb nutrients, secrete enzymes, digest food",OPEN,"Digest food, secrete enzymes",Breathe
+897,Which organs/organ is part of the nervous system in this image?,Spinal cord,OPEN,Spinal cord,Spinal cord
+898,Does the picture contain the organ which has the effect of digesting food?,Yes,CLOSED,Yes,Yes
+899,Does the picture contain the organ that could be used for secreting enzymes?,Yes,CLOSED,Yes,Yes
+900,Where is the liver in this image?,Left,OPEN,Left,Upper Left
+901,Is this a study of the abdomen?,Yes,CLOSED,Yes,Yes
+902,Does the picture contain colon?,No,CLOSED,Yes,Yes
+903,Does the humerus head exist in this picture?,No,CLOSED,No,No
+904,What color does the duodenum show in the picture?,Gray,OPEN,Gray,Gray
+905,"Which is smaller in this image, spleen or kidney?",Spleen,CLOSED,Spleen,Spleen
+906,How many lungs have existed in this image?,0,OPEN,0,2
+907,What is the shape of spleen in the picture?,Oval,OPEN,Irregular,Irregular
+908,What is the function of the organ on the center of this image?,"Absorb nutrients, secrete enzymes, digest food",OPEN,"Absorb nutrients, secrete enzymes, digest food",Gas delivery
+909,Which organs/organ is part of the nervous system in this image?,Spinal cord,OPEN,Spinal cord,Spinal cord
+910,Are there organs in the picture that can adjust water and osmotic pressure balance?,Yes,CLOSED,Yes,No
+911,Are there any organs used for breathing in this image?,No,CLOSED,No,Yes
+912,Is this a transverse section?,Yes,CLOSED,No,Yes
+913,Where is the stomach in this image?,Upper Right,OPEN,Upper Right,Upper Right
+914,Which organ system is imaged?,Abdomen,OPEN,Abdomen,Head
+915,Does the picture contain eyes?,No,CLOSED,No,No
+916,Is there femoral head in this picture?,No,CLOSED,No,No
+917,"Which is bigger in this image,liver or stomach?",Liver,CLOSED,Liver,Liver
+918,How many kidneys have existed in this image?,0,OPEN,0,2
+919,What is the shape of spinal cord in this image?,Circular,OPEN,Circular,Circular
+920,What is the function of the rightmost organ in this picture?,Improve the body's immunity,OPEN,Breathe,Breathe
+921,Which organs/organ in the picture belong to the lymphatic system?,Spleen,OPEN,Liver,Parotid
+922,Does the picture contain the organ that could receive sound?,No,CLOSED,No,No
+923,Does the picture contain the organ which has the effect of gas delivery?,No,CLOSED,No,No
+924,In what plane is this image scanned?,Transverse Plane,OPEN,Transverse Plane,Transverse Plane
+925,Where is the esophagus in this image?,Center,OPEN,Top,Top
+926,What is the organ system visualized?,Abdomen,OPEN,Abdomen,Head
+927,Does the esophagus exist in this picture?,Yes,CLOSED,Yes,No
+928,Does the stomach appear in the image?,No,CLOSED,Yes,Yes
+929,What color is the spleen in this image?,Gray,OPEN,Gray,Gray
+930,"Which is the biggest in this image, spleen, heart or liver?",Liver,CLOSED,Liver,Liver
+931,How many existing heart in this image?,1,OPEN,0,1
+932,How much damage will be caused to the body taking such an image?,Much,OPEN,Much,Much
+933,Are there organs in the picture that can digest food?,No,CLOSED,Yes,Yes
+934,What modality is used to take this image?,MRI,OPEN,MRI,MRI
+935,Which part of the body does this image belong to?,Brain,OPEN,Brain,Head
+936,What is the mr weighting in this image?,T2,OPEN,T2,T1
+937,What is the main organ in the image?,Brain,OPEN,Brain,Liver
+938,What is the largest organ in the picture?,Brain,OPEN,Brain,Liver
+939,Does the picture contain brian?,Yes,CLOSED,Yes,Yes
+940,What diseases are included in the picture?,"Brain Tumor, Brain Edema",OPEN,"Brain Edema, Brain Tumor",Liver Cancer
+941,Is the brain healthy?,No,CLOSED,No,Yes
+942,Where is/are the abnormality located?,Lower Left,OPEN,Right,Liver
+943,Which part of the body does this image belong to?,Abdomen,OPEN,Abdomen,Head
+944,"Where is the heart in this image,left,top or upper left?",Top,CLOSED,Left,Left
+945,Is this a study of the abdomen?,Yes,CLOSED,Yes,Yes
+946,Does the picture contain heart?,Yes,CLOSED,Yes,No
+947,Does the picture contain stomach?,No,CLOSED,Yes,Yes
+948,"Which is smaller in this image, esophagus or liver?",Esophagus,CLOSED,Liver,Liver
+949,How many lungs have existed in this image?,2,OPEN,2,2
+950,How much damage will be caused to the body taking such an image?,Much,OPEN,Much,Much
+951,Which organs/organ in the picture belong to the digestive system?,Esophagus,OPEN,Esophagus,Esophagus
+952,Does the picture contain the organ which has the effect of gas delivery?,No,CLOSED,No,No
+953,Does the picture contain the organ that could promote blood flow?,Yes,CLOSED,No,No
+954,In what plane is this image scanned?,Transverse Plane,OPEN,Transverse Plane,Transverse Plane
+955,What is the leftmost organ in this image?,Right Lung,OPEN,Right Lung,Liver
+956,Does the picture contain spinal cord?,Yes,CLOSED,Yes,Yes
+957,Does the rectum appear in this picture?,No,CLOSED,No,No
+958,What color is the lung in this image?,Black,OPEN,Black,Black
+959,"Which is smaller in this image,heart or esophagus?",Esophagus,CLOSED,Heart,Heart
+960,How many organs are there in this image?,4,OPEN,4,2
+961,What is the function of the organ on the top of this image?,Promote blood flow,OPEN,Promote Blood Flow,"Absorb water, excrete body waste"
+962,Does the picture contain the organ that could receive sound?,No,CLOSED,No,No
+963,Does the picture contain the organ which has the effect of sensing light?,No,CLOSED,No,No
+964,What modality is used to take this image?,CT,OPEN,CT,MRI
+965,Where does the image represent in the body?,Pelvic Cavity,OPEN,Pelvic Cavity,Head
+966,Where is the rectum existing in this image?,Bottom,OPEN,Bottom,Bottom
+967,What organ system is primarily present in this image?,Pelvic Cavity,OPEN,Pelvic Cavity,Head
+968,Does the picture contain bladder?,Yes,CLOSED,Yes,Yes
+969,Does the parotid appear in the image?,No,CLOSED,No,Yes
+970,"Which is smaller in this image, bladder or rectum?",Rectum,CLOSED,Rectum,Rectum
+971,How many femoral heads are shown in this image?,0,OPEN,2,2
+972,What is the function of the organ on the bottom of this picture?,"Store feces, excrete feces",OPEN,"Store feces, excrete feces","Absorb water, excrete body waste"
+973,Which organs/organ in the picture belong to the digestive system?,Rectum,OPEN,Rectum,Esophagus
+974,Does the picture contain the organ which has the effect of discharging waste?,No,CLOSED,Yes,No
+975,Does the picture contain the organ which has the effect of excreting feces?,Yes,CLOSED,Yes,Yes
+976,Is this a coronal section?,No,CLOSED,No,No
+977,Which part do the organs in this image locate from the aspect of the whole body?,Pelvic Cavity,OPEN,Pelvic Cavity,Head
+978,Where is rectum in this image?,Bottom,OPEN,Bottom,Bottom
+979,What is the organ system visualized?,Pelvic Cavity,OPEN,Pelvic Cavity,Head
+980,Does the picture contain rectum?,Yes,CLOSED,Yes,No
+981,Does the picture contain bladder?,Yes,CLOSED,Yes,Yes
+982,What is the largest organ in the picture?,Bladder,OPEN,Bladder,Liver
+983,What is the effect of the gray organ on the center of this picture?,Store urine,OPEN,Store urine,Promote blood flow
+984,Which organs/organ is part of the digestive system in this image?,Rectum,OPEN,"Rectum, Small Bowel",Esophagus
+985,Does the picture contain the organ which has the effect of excreting feces?,Yes,CLOSED,Yes,Yes
+986,Does the picture contain the organ which has the effect of detoxicating?,No,CLOSED,No,No
+987,Which part of the body does this image belong to?,Pelvic Cavity,OPEN,Pelvic Cavity,Head
+988,Is this a study of the pelvic cavity?,Yes,CLOSED,Yes,Yes
+989,Does the picture contain colon?,Yes,CLOSED,Yes,Yes
+990,Which organs/organ in the picture belong to the urinary system?,Bladder,OPEN,Bladder,Kidney
+991,Are there organs in the picture that can deliver food?,No,CLOSED,Yes,No
+992,How was this image taken?,CT,OPEN,CT,MRI
+993,Where does the picture show?,Pelvic Cavity,OPEN,Pelvic Cavity,Head
+994,Does the rectum exist in this picture?,No,CLOSED,Yes,No
+995,"Which is bigger in this image, small bowel or colon?",Small Bowel,CLOSED,Colon,Colon
+996,What is the function of the organ on the bottom of this image?,"Digest food, absorb water, excrete body waste",OPEN,"Store feces, excrete feces","Absorb water, excrete body waste"
+997,Do any of the organs in the picture belong to the urinary system?,No,CLOSED,Yes,Yes
+998,What organ system is pictured?,Pelvic Cavity,OPEN,Pelvic Cavity,Head
+999,Is there colon in the image?,Yes,CLOSED,Yes,Yes
+1000,"Which is smaller in this image, colon or small bowel?",Colon,CLOSED,Colon,Colon
+1001,What is the function of the organ on the top of this image?,"Absorb nutrients, secrete enzymes, digest food",OPEN,"Absorb nutrients, secrete enzymes, digest food","Absorb water, excrete body waste"
+1002,Do any of the organs in the picture belong to the digestive system?,Yes,CLOSED,Yes,Yes
+1003,Is this a coronal plane?,No,CLOSED,No,No
+1004,Which part of the human body is the organ located in the image?,Pelvic Cavity,OPEN,Pelvic Cavity,Head
+1005,Where is colon in this image?,Upper Left,OPEN,Top,Top
+1006,What organ system is primarily present in this image?,Pelvic Cavity,OPEN,Abdomen,Head
+1007,Is there spinal cord in this picture?,Yes,CLOSED,Yes,Yes
+1008,What is the effect of the organ on the left of this picture?,"Digest food, absorb water, excrete body waste",OPEN,"Biotransformation, detoxification",Breathe
+1009,Which organs/organ is part of the digestive system in this image?,"Colon, Small Bowel",OPEN,"Small Bowel, Colon",Esophagus
+1010,Are there organs in the picture that can promote blood flow?,No,CLOSED,No,No
+1011,What modality is used to take this image?,MRI,OPEN,MRI,MRI
+1012,Which part of the body does this image belong to?,Brain,OPEN,Brain,Head
+1013,What is the mr weighting in this image?,T2,OPEN,T2,T1
+1014,What is the main organ in the image?,Brain,OPEN,Brain,Liver
+1015,What is the largest organ in the picture?,Brain,OPEN,Brain,Liver
+1016,Does the picture contain brian?,Yes,CLOSED,Yes,Yes
+1017,What diseases are included in the picture?,None,OPEN,"Brain Edema, Brain Tumor",Liver Cancer
+1018,Is the brain healthy?,Yes,CLOSED,No,Yes
+1019,What modality is used to take this image?,MRI,OPEN,MRI,MRI
+1020,Which part of the body does this image belong to?,Brain,OPEN,Brain,Head
+1021,What is the mr weighting in this image?,T2,OPEN,T2,T1
+1022,What is the main organ in the image?,Brain,OPEN,Brain,Liver
+1023,What is the largest organ in the picture?,Brain,OPEN,Brain,Liver
+1024,Does the picture contain brian?,Yes,CLOSED,Yes,Yes
+1025,What diseases are included in the picture?,None,OPEN,"Brain Edema, Brain Tumor",Liver Cancer
+1026,Is the brain healthy?,Yes,CLOSED,No,Yes
+1027,What modality is used to take this image?,CT,OPEN,CT,MRI
+1028,Which part of the body does this image belong to?,Chest,OPEN,Chest,Head
+1029,What is the main organ in the image?,Lung,OPEN,Lung,Liver
+1030,What is the largest organ in the picture?,Lung,OPEN,Lung,Liver
+1031,Does the picture contain liver?,No,CLOSED,No,Yes
+1032,Does the picture contain lung?,Yes,CLOSED,Yes,Yes
+1033,Does the picture contain heart?,Yes,CLOSED,Yes,No
+1034,What diseases are included in the picture?,None,OPEN,Lung Cancer,Liver Cancer
+1035,Is the lung healthy?,Yes,CLOSED,No,Yes
+1036,"Which is the biggest in this image,lung,liver or heart?",Lung,CLOSED,Lung,Lung
+1037,What modality is used to take this image?,CT,OPEN,CT,MRI
+1038,Which part of the body does this image belong to?,Chest,OPEN,Abdomen,Head
+1039,What is the main organ in the image?,Liver,OPEN,Lung,Liver
+1040,What is the largest organ in the picture?,Liver,OPEN,Liver,Liver
+1041,Does the picture contain liver?,Yes,CLOSED,Yes,Yes
+1042,Does the picture contain lung?,Yes,CLOSED,Yes,Yes
+1043,Does the picture contain heart?,No,CLOSED,Yes,No
+1044,Does the lung look healthy?,Yes,CLOSED,Yes,No
+1045,"Which is the biggest in this image,lung,liver or heart?",Liver,CLOSED,Liver,Lung
+1046,What modality is used to take this image?,CT,OPEN,CT,MRI
+1047,Which part of the body does this image belong to?,Chest,OPEN,Chest,Head
+1048,What is the main organ in the image?,"Lung, Heart",OPEN,Lung,Liver
+1049,What is the largest organ in the picture?,Lung,OPEN,Lung,Liver
+1050,Does the picture contain liver?,No,CLOSED,No,Yes
+1051,Does the picture contain lung?,Yes,CLOSED,Yes,Yes
+1052,Does the picture contain heart?,Yes,CLOSED,Yes,No
+1053,Is the lung healthy?,Yes,CLOSED,No,Yes
+1054,"Which is the biggest in this image,lung,liver or heart?",Lung,CLOSED,Lung,Lung
+1055,What modality is used to take this image?,CT,OPEN,CT,MRI
+1056,Which part of the body does this image belong to?,Chest,OPEN,Neck,Head
+1057,What is the main organ in the image?,Spinal Cord,OPEN,Larynx,Liver
+1058,Does the picture contain liver?,No,CLOSED,No,Yes
+1059,Does the picture contain lung?,No,CLOSED,No,Yes
+1060,Does the picture contain heart?,No,CLOSED,No,No

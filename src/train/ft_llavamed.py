@@ -18,7 +18,8 @@ R = int(os.environ.get('R', '16')); ALPHA = float(os.environ.get('ALPHA', '32'))
 ACCUM = int(os.environ.get('ACCUM', '8'))
 SAVE_EVERY = int(os.environ.get('SAVE_EVERY', '200'))
 CONF_MIN = float(os.environ.get('CONF_MIN', '0.5'))
-TAG = f"llavamed_ft_{SPLIT_MODE}"
+SEED = int(os.environ.get('SEED', '0'))
+TAG = f"llavamed_ft_{SPLIT_MODE}" + (f"_s{SEED}" if SEED else "")
 CKPT = f"{OUTDIR}/{TAG}_lora.pt"
 LABELS = f"{OUTDIR}/vqa_v5b_image_labels.csv"
 BASE_RESULTS = f"{OUTDIR}/vqa_v5b_results.csv"
@@ -106,6 +107,7 @@ def inject(model):
         sys.exit("LoRA를 붙일 곳을 못 찾았습니다. 모듈 이름 예: " + str([n for n, _ in model.named_modules()][:8]))
     print(f"LoRA 붙인 곳: {n}개 | 학습할 숫자 {sum(p.numel() for p in model.parameters() if p.requires_grad)/1e6:.1f}M개")
 
+if SEED: torch.manual_seed(SEED)
 print("\n모델 로딩 중...")
 model = LlavaForConditionalGeneration.from_pretrained(MODEL_PATH, torch_dtype=torch.float16, device_map="auto")
 processor = AutoProcessor.from_pretrained(MODEL_PATH)
@@ -129,7 +131,7 @@ if CMD == 'train':
 
     seq = []
     for e in range(EPOCHS):
-        o = list(train_idx); random.Random(1000 + e).shuffle(o); seq += o
+        o = list(train_idx); random.Random(1000 + e + 100 * SEED).shuffle(o); seq += o
     if LIMIT: seq = seq[:LIMIT]
     total = len(seq); total_steps = max(1, math.ceil(total / ACCUM))
     start_g = 0

@@ -1,0 +1,98 @@
+주관식(정답이 yes/no 아님) 문항 수 N = 706  (두 모델 공통)
+
+[1] 질문만 줬을 때 맞힌 문항: 두 모델이 같은 문항인가
+  [질문만] LLaVA 145개(20.5%), Qwen 133개(18.8%) | 둘 다 83 | LLaVA만 62 | Qwen만 50 | 둘 다 못 맞힘 511
+        겹침 비율(둘 다/합집합) 42.6%  | 서로 무관하게 맞힌다고 가정했을 때 둘 다 맞힐 개수 27.3 (실제 83)
+  [가림] LLaVA 143개(20.3%), Qwen 167개(23.7%) | 둘 다 58 | LLaVA만 85 | Qwen만 109 | 둘 다 못 맞힘 454
+        겹침 비율(둘 다/합집합) 23.0%  | 서로 무관하게 맞힌다고 가정했을 때 둘 다 맞힐 개수 33.8 (실제 58)
+  LLaVA: 질문만으로 맞힌 145개 중 사진이 있을 때도 맞힘 82.8% | 사진 있을 때 맞힌 283개 중 질문만으로도 맞힘 42.4%
+  Qwen: 질문만으로 맞힌 133개 중 사진이 있을 때도 맞힘 70.7% | 사진 있을 때 맞힌 347개 중 질문만으로도 맞힘 27.1%
+
+[2] 어떤 문항인가: 질문 유형별 (content_type)
+               n  LLaVA원본  LLaVA질문만  Qwen원본  Qwen질문만  둘다질문만
+type                                                       
+Position     171     38.6       8.8    55.6     12.3      2
+KG           109     22.0      17.4    26.6     19.3     18
+Organ         99     33.3      10.1    23.2      7.1      6
+Modality      85     85.9      34.1   100.0     34.1      9
+Size          65     61.5      44.6    60.0     29.2     18
+Abnormality   52     21.2      17.3    32.7      3.8      2
+Quantity      52      0.0       0.0    51.9      0.0      0
+Color         33      3.0       3.0    81.8     21.2      1
+Plane         33    100.0      93.9    15.2     81.8     27
+Shape          7     28.6      28.6     0.0      0.0      0
+
+[2b] 질문만으로 맞힌 문항(두 모델 합집합)의 정답 상위 15개 vs 전체 문항에서의 비율
+               정답  질문만으로 맞힌 문항 수  전체 문항 수
+            liver             28       35
+               ct             22       23
+               t2             15       15
+ transverse plane             13       13
+              mri             11       18
+transverse  plane             11       11
+            heart             11       17
+             lung              7       51
+            chest              7       53
+    coronal plane              7        9
+           spleen              5        8
+            right              5        5
+             left              4        9
+       hyperdense              4        4
+ lower right lung              3        3
+
+[3] 질문 문구만으로 짐작 가능한 정도(같은 문구의 다수 정답으로 찍었을 때 정확도, 평가셋 내부 기준이라 상한 추정)
+  같은 질문 문구가 2번 이상 나오는 문항 596개(84.4%) | 그 문구의 다수 정답으로 찍으면 60.7% 맞힘 | 전체 문항 기준 51.3%
+  같은 문항들에서 질문만 정확도: LLaVA 19.3%, Qwen 17.3% (전체 문항 기준 LLaVA 20.5%, Qwen 18.8%)
+  질문 유형(content_type)별 다수 정답으로 찍으면 전체 28.6% 맞힘
+
+[4] 모델이 질문만 받았을 때 실제로 어떻게 답하나: 가장 많이 나온 답(첫 문장 기준)
+  [LLaVA] 서로 다른 답 170종 / 706개 응답, 상위 8개가 34.3%
+       49  the image belongs to the right hand
+       43  the image is taken using magnetic resonance imaging (mri)
+       39  the largest organ in the picture is the liver
+       31  the picture includes a variety of diseases
+       25  in this image
+       23  the abnormality is located in the right atrium of the heart
+       17  the scanning plane of this image is the sagittal plane
+       15  the organ system imaged in this mri image is the brain
+  [Qwen] 서로 다른 답 168종 / 706개 응답, 상위 8개가 38.4%
+       97  i cannot see the picture you are referring to
+       49  the image shows a human hand
+       43  this image was taken using a computed tomography (ct) scan
+       23  the abnormality is located in the provided medical image
+       17  the image displays a sagittal scanning plane
+       15  the main organ in the image is the human heart
+       15  the image displays the skeletal system
+       12  i cannot determine the mri weighting because no image was provided wit
+
+[4b] 질문만으로 맞힌 예시 (무작위 12개씩, 질문 / 정답 / 질문만 응답 / 원본 응답)
+  [LLaVA]
+                                                            question         gt_answer                                                answer_absent                                              answer_original
+                             Which organ is abnormal, heart or lung?              Lung                 The abnormal organ in the image is the lung. The chest X-ray shows an abnormal heart, specifically an enl
+                           What is the largest organ in the picture?             Liver               The largest organ in the picture is the liver.               The largest organ in the picture is the liver.
+                           What modality is used to take this image?               MRI The image is taken using magnetic resonance imaging (MRI), w The image is taken using magnetic resonance imaging (MRI), w
+                                In what plane is this image scanned?     Coronal Plane                   The image is scanned in the coronal plane.                  This image is scanned in the coronal plane.
+ Which organs/organ is part of the circulatory system in this image?             Heart The image shows the heart, which is a vital organ in the cir   The heart is part of the circulatory system in this image.
+                      What scanning plane does this image belong to?  Transverse Plane            This image belongs to the coronal scanning plane.            This image belongs to the coronal scanning plane.
+Which plane is the image scanned, transverse plane or coronal plane?     Coronal Plane                   The image is scanned in the coronal plane.                   The image is scanned in the coronal plane.
+                   What is the organ on the left side of this image?             Liver       The organ on the left side of this image is the liver.      The organ on the left side of this image is the spleen.
+                             What is the mr weighting in this image?                T2               The mr weighting in this image is T2-weighted.               The mr weighting in this image is T2-weighted.
+                           What is the scanning plane of this image? Transverse  Plane      The scanning plane of this image is the sagittal plane. The scanning plane of this image is the transverse plane, wh
+                           What is the largest organ in the picture?             Liver               The largest organ in the picture is the liver.               The largest organ in the picture is the liver.
+                     Which is bigger in this image, liver or spleen?             Liver In this image, the liver appears to be larger than the splee In this image, the liver appears to be larger than the splee
+  [Qwen]
+                                                                              question                        gt_answer                                                answer_absent                                      answer_original
+                                 Is the brain enhancing tumor hyperdense or hypodense?                       Hyperdense Brain enhancing tumors are typically hypodense on non-contra             The brain enhancing tumor is hyperdense.
+                                             What modality is used to take this image?                               CT  This image was taken using a computed tomography (CT) scan.                                                   ct
+                                             What is the scanning plane of this image?                Transverse  Plane The image displays a sagittal scanning plane, showing a side                                                axial
+                                             What modality is used to take this image?                               CT  This image was taken using a computed tomography (CT) scan.                                                   ct
+                                 What organ is the gray part on the left of the image?                            Liver         The gray part on the left of the image is the liver. The gray part on the left of the image is the liver.
+                                       Is this a T1 weighted or T2 weighted MRI image?                               T2 Without seeing the specific image, it is impossible to deter                                          T2 weighted
+                                Which is smaller in this image, liver or right kidney?                            Liver   In this image, the right kidney is smaller than the liver.                                         right kidney
+                                             What is the scanning plane of this image?                 Transverse Plane The image displays a sagittal scanning plane, showing a side                                                axial
+                   Which organs/organ in the picture belong to the circulatory system?                            Heart The heart is the primary organ of the circulatory system sho                                                heart
+                                 What organ is the gray part on the left of the image?                            Liver         The gray part on the left of the image is the liver.                                               spleen
+What kind of symptoms will the disease on the lower left of lung bring to the patient? Chest pain, cough, expectoration Symptoms from a lower lobe lung disease often include cough,       cough, sputum, chest pain, dyspnea, hemoptysis
+                             What is the color of brain enhancing tumor in this image?                            White The brain-enhancing tumor in this image appears bright white    The brain enhancing tumor in this image is white.
+
+저장: /data/USER/slake_blind_analysis.csv

@@ -29,7 +29,7 @@ def ok_cur(df, col):
 def isyn(df): return df['gt_answer'].astype(str).str.strip().str.lower().isin(['yes', 'no'])
 b = rd('vqa_v5b_results.csv'); ex = rd('vqa_cf_extra_results.csv')
 if ex is not None: b = b.merge(ex[['split', 'idx', 'answer_shuffle', 'answer_absent']], on=['split', 'idx'], how='left')
-F = {'일반s0': 'vqa_v5b_llavamed_ft_image_results.csv', '일반s1': 'vqa_v5b_llavamed_ft_image_s1_results.csv', '일반s2': 'vqa_v5b_llavamed_ft_image_s2_results.csv', '방법1': 'vqa_v5b_llavamed_ft_image_debias_results.csv', '방법2': 'vqa_v5b_llavamed_ft_image_rw_results.csv',
+F = {'[CD]a0.5': 'vqa_cd_a0.5_results.csv', '[CD]a1.0': 'vqa_cd_a1.0_results.csv', '[CD]a2.0': 'vqa_cd_a2.0_results.csv', '일반s0': 'vqa_v5b_llavamed_ft_image_results.csv', '일반s1': 'vqa_v5b_llavamed_ft_image_s1_results.csv', '일반s2': 'vqa_v5b_llavamed_ft_image_s2_results.csv', '방법1': 'vqa_v5b_llavamed_ft_image_debias_results.csv', '방법2': 'vqa_v5b_llavamed_ft_image_rw_results.csv',
      '[e5]일반s10': 'vqa_v5b_llavamed_ft_image_s10_results.csv', '[e5]일반s11': 'vqa_v5b_llavamed_ft_image_s11_results.csv', '[e5]일반s12': 'vqa_v5b_llavamed_ft_image_s12_results.csv',
      '[e5]방법1': 'vqa_v5b_llavamed_ft_image_s10_debias_results.csv', '[e5]방법2주관식': 'vqa_v5b_llavamed_ft_image_s10_rwopen_results.csv'}
 t0 = rd(F['일반s0']); keys = set(zip(t0['split'], t0['idx'].astype(int)))

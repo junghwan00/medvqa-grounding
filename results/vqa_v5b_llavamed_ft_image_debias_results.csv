@@ -1,0 +1,440 @@
+split,idx,type,question,gt_answer,modality,region,clip_conf,rep_status,answer_original,answer_fullmask,answer_replaced,answer_shuffle,answer_absent
+train,1760,presence_yesno,do the left and right middle cerebral arteries appear patent on this section?,yes,MRI,head,0.989,ok,yes,yes,yes,no,yes
+train,414,location,where is the gastric bubble placed?,underneath the right hemidiaphragm,XRAY,chest,0.992,ok,right side,right side,right side,right side,right side
+train,351,presence_yesno,is there cardiomegaly?,no,XRAY,chest,0.995,ok,no,yes,no,yes,yes
+train,1240,presence_yesno,is there anoxic brain infarction?,yes,MRI,head,0.997,ok,yes,yes,yes,yes,yes
+train,221,other,is the contrast in the bowels or the vasculature?,in the vasculature,CT,abdomen,0.955,ok,in the bowels,bowels,in the bowels,bowels,bowels
+train,1404,other,is this a contrast ct or a non-contrast ct?,non-contrast ct,CT,head,0.995,ok,non-contrast ct,contrast,non-contrast ct,contrast,non-contrast ct
+train,225,presence_yesno,was the patient given oral contrast?,yes,CT,abdomen,0.955,ok,yes,yes,yes,yes,yes
+train,213,presence_yesno,is there contrast in the colonic lumen?,yes,CT,abdomen,0.955,ok,yes,yes,yes,yes,yes
+train,1346,presence_yesno,can the kidneys be visualized in this ct scan?,yes,CT,abdomen,0.987,ok,yes,no,yes,no,yes
+train,217,presence_yesno,is there a cavitary lesion?,yes,XRAY,chest,0.984,ok,no,yes,yes,yes,yes
+train,264,presence_yesno,was contrast used?,yes,CT,abdomen,0.985,ok,yes,no,yes,no,yes
+train,1416,presence_yesno,is there blurring of the grey-white matter junctions in the right temporal lobe?,yes,CT,head,0.999,ok,yes,yes,yes,yes,yes
+train,665,attribute,"what is the alternate name for lens-shaped""""",lentiform,MRI,head,0.99,ok,biconvex,biconvex,ring-enhancing lesion,biconvex,biconvex
+train,441,presence_yesno,does the heart border appear normal?,yes,XRAY,chest,0.992,ok,yes,yes,yes,yes,yes
+test,443,attribute,what structure lies directly posterior to the appendix in this image?,psoas muscle,CT,abdomen,0.986,ok,cecum,cecum,cecum,cecum,cecum
+train,991,presence_yesno,is this in the lumbar vertebral level?,yes,CT,abdomen,0.955,ok,yes,yes,yes,yes,yes
+train,1409,presence_yesno,is the appendix seen in this image ruptured?,no,CT,abdomen,0.976,ok,no,no,no,no,no
+train,683,attribute,what is meant by tram-track?,thickening of bronchi,XRAY,chest,0.986,ok,the appearance of the leads on a chest x-ray,parallel lines,rib notching,parallel lines,parallel lines of track
+train,1730,presence_yesno,is there a skull fracture?,no,MRI,head,0.99,ok,no,no,no,no,no
+train,478,attribute,what contrast was administered to this patient?,oral and iv,CT,abdomen,0.974,ok,oral and iv,gadolinium,oral and iv,gadolinium,gadolinium
+train,412,location,where is the gastric bubble located?,underneath the right hemidiaphragm,XRAY,chest,0.992,ok,right side,right side,right side,right side,right side
+train,1670,presence_yesno,are the ventricles enlarged?,no,MRI,head,0.842,ok,yes,yes,yes,yes,yes
+train,417,location,where is the mass located?,posterior fossa,MRI,head,0.991,ok,pineal region,right breast,right frontal lobe,suprasellar,right lobe
+train,1367,presence_yesno,is this an axial image?,yes,MRI,abdomen,0.507,ok,yes,no,yes,no,yes
+train,723,presence_yesno,are the lymph nodes enlarged,yes,XRAY,chest,0.995,ok,no,yes,no,yes,yes
+train,401,presence_yesno,was the patient positioned inappropriately?,no,XRAY,chest,0.992,ok,no,yes,no,yes,yes
+train,1756,presence_yesno,is there bulging of structures in this image?,yes,MRI,head,0.974,ok,no,no,no,no,no
+train,1393,presence_yesno,is this image enhanced by contrast?,yes,CT,abdomen,0.891,ok,yes,yes,yes,yes,yes
+test,325,presence_yesno,is there cortical atrophy?,no,MRI,head,0.974,ok,no,yes,no,yes,yes
+test,191,attribute,what side is the lesion on?,right,MRI,head,0.842,ok,right,right,right,right,right
+train,1007,other,was oral or iv contrast used?,both,CT,abdomen,0.955,ok,iv,iv,iv,iv,iv
+train,1080,presence_yesno,is this an axial image?,yes,CT,abdomen,0.929,ok,yes,no,yes,no,yes
+train,780,attribute,what part of the liver is the mass located in?,left hepatic lobe,CT,abdomen,0.829,ok,right lobe,right lobe,right lobe,right lobe,right lobe
+train,1186,presence_yesno,is a pleural effusion present?,no,XRAY,chest,0.985,ok,no,no,no,no,no
+train,1715,attribute,what material is the peripheral hypodensity?,fat,CT,abdomen,0.985,ok,fat,fat,fat,fat,fat
+test,208,attribute,which plane is this image in?,axial,MRI,head,0.974,ok,axial,axial,axial,axial,axial
+train,341,presence_yesno,are the findings normal?,yes,CT,abdomen,0.958,ok,no,no,no,yes,no
+train,1072,presence_yesno,is the mass compressing the mid brain on this section?,yes,MRI,head,0.989,ok,no,no,no,no,no
+train,1085,presence_yesno,is the heart dilated?,no,XRAY,chest,0.985,ok,no,yes,no,yes,yes
+train,40,presence_yesno,is this a t1 weighted image?,no,MRI,head,0.974,ok,no,no,no,no,no
+train,828,other,is the hyperinflation unilateral or bilateral?,bilateral,XRAY,chest,0.989,ok,bilateral,bilateral,bilateral,bilateral,bilateral
+train,653,presence_yesno,can you see both kidneys in this image?,yes,CT,abdomen,0.955,ok,yes,no,yes,no,yes
+test,391,presence_yesno,is there cardiomegaly present?,no,XRAY,chest,0.987,ok,no,yes,no,yes,yes
+train,1297,presence_yesno,is there a widened mediastium?,yes,XRAY,chest,0.995,ok,no,yes,no,yes,yes
+train,954,location,where is the mass located?,suprasellar cistern,MRI,head,0.995,ok,suprasellar,right breast,right frontal lobe,right breast,right lobe
+train,729,presence_yesno,does this image show a tension pneumothorax?,no,XRAY,chest,0.991,ok,no,no,no,no,no
+train,1207,presence_yesno,is there a pleural effusion present?,no,XRAY,chest,0.986,ok,no,no,no,no,no
+train,1003,presence_yesno,are there any abnormal hypodense lesions in the liver?,no,CT,abdomen,0.865,ok,no,no,no,no,no
+train,461,attribute,what plane was this image taken in?,axial,CT,abdomen,0.974,ok,axial,axial,axial,axial,b737
+train,1008,other,are the lesions in the image more or less dense than surrounding tissue?,more dense,CT,abdomen,0.865,ok,less dense,less dense,less dense,less dense,less dense
+train,778,attribute,what are the lesions indicative of?,adenopathy,XRAY,chest,0.993,ok,tuberculosis,abscess,metastatic disease,infarct,metastasis
+train,146,attribute,what organ is enlarged?,spleen,CT,abdomen,0.985,ok,pancreas,liver,pancreas,liver,liver
+train,514,attribute,what organ is edematous in this image?,appendix,CT,abdomen,0.981,ok,small bowel,liver,small bowel,brain,liver
+test,435,presence_yesno,is there evidence of subdiaphragmatic free air on the left?,no,XRAY,chest,0.994,ok,no,no,no,no,yes
+test,197,presence_yesno,is the skull fractured?,no,CT,head,0.998,ok,no,no,no,no,no
+test,291,presence_yesno,is there a chest tube placed?,no,XRAY,chest,0.991,ok,no,no,no,yes,no
+test,304,presence_yesno,is this a normal image?,no,CT,abdomen,0.944,ok,no,no,no,no,no
+train,855,attribute,what pathology does the hyperlucency represent?,embolus,MRI,head,0.994,ok,infarct,infarct,infarct,infarct,infarct
+train,733,location,where is the pathology located?,in the cortex and basal ganglia bilaterally,MRI,head,0.997,ok,right temporal lobe,right lung,right frontal lobe,right,right lung
+train,1403,other,there is a large enhancing mass growing from what organ in this ct scan?,the left kidney,CT,abdomen,0.936,ok,pancreas,pancreas,colon,thyroid,pancreas
+train,1774,presence_yesno,is this patient healthy?,no,XRAY,chest,0.983,ok,no,no,no,no,no
+train,1668,attribute,what are the multiple round hyperdensities located immediately inferior to the musculature?,intestine,CT,abdomen,0.985,ok,ribs,ribs,ribs,ribs,ribs
+train,836,attribute,what is one abnormality that can be seen in the image?,increased opacity in the left retrocardiac region,XRAY,chest,0.992,ok,cardiomegaly,one abnormality that can be seen in the image is a cyst,nodule,rib fracture,rib fracture
+train,984,attribute,what indicates that appendicitis is present?,periappendiceal fluid and fat stranding,CT,abdomen,0.986,ok,inflamed appendix,right lower quadrant pain,inflamed appendix,vermiform appendix,inflammation
+train,1294,presence_yesno,is there air in the peritoneal cavity?,yes,CT,abdomen,0.955,ok,no,no,no,yes,no
+train,1002,presence_yesno,is the liver abnormal?,no,CT,abdomen,0.865,ok,no,yes,no,no,no
+train,21,attribute,what are the characteristics of the mass?,isointense,MRI,head,0.995,ok,ring enhancing lesion,"hypodense, well-circumscribed, and heterogeneous",ring enhancing mass,hypointense,"hypodense, well-circumscribed, and heterogeneous"
+train,418,presence_yesno,is the heart contour backwards?,yes,XRAY,chest,0.992,ok,no,yes,no,no,yes
+train,913,attribute,which kidney is abnormal?,right,CT,abdomen,0.944,ok,right,right,right,right,right
+train,476,other,"is this a t1 weighted, t2 weighted, or flair image?",flair,MRI,head,0.998,ok,flair,t2 weighted,flair,t2,flair
+train,1337,attribute,what is the foreign body,sternotomy wires and surgical clips,XRAY,chest,0.982,ok,a catheter,bone,a bullet,metal,a tooth
+train,898,attribute,what is most alarming about the appendix?,extraluminal air and small fluid collection,CT,abdomen,0.852,ok,it is dilated,size,it is enlarged,perforation,it's not in the right place
+train,1285,presence_yesno,is this an ap cxr,yes,XRAY,chest,0.991,ok,no,no,no,no,no
+train,638,presence_yesno,are the ventricles the same size?,no,MRI,head,0.997,ok,no,no,no,no,no
+test,398,other,why is the pancreas abnormal?,enlarged,CT,abdomen,0.978,ok,head of the pancreas is not visualized,it is not,pancreatic cancer,pancreatic cancer,it is a tumor
+train,13,location,where are the lesions?,bilateral frontal lobes,MRI,head,0.974,ok,bilateral,right lung,bilateral,right,lungs
+train,1396,other,there is a mass found in which organ?,the pancreas,CT,abdomen,0.891,ok,pancreas,kidney,pancreas,prostate,pancreas
+test,321,presence_yesno,are the bronchial airways enlarged?,yes,XRAY,chest,0.992,ok,yes,yes,yes,no,yes
+train,1315,presence_yesno,is there involvement of the caudate nucleus?,yes,MRI,head,0.997,ok,no,yes,no,yes,yes
+train,624,other,how would you describe the abnormality?,diffuse,MRI,head,0.997,ok,ring enhancing lesion,hypointense,ring enhancing lesion,ring sided lesion,hypoplasia of the left side of the heart
+train,203,presence_yesno,is there any lesion in the ventricles?,yes,CT,head,0.998,ok,no,no,no,no,no
+train,416,attribute,what is the location of the brain mass?,posterior fossa,MRI,head,0.991,ok,pineal region,right frontal lobe,right frontal lobe,right cerebellum,right frontal lobe
+test,385,attribute,what condition does the patient have?,appendicitis,CT,abdomen,0.981,ok,diverticulitis,cystic fibrosis,crohn's disease,ms,cystic fibrosis
+test,4,location,where are the kidney?,not seen here,CT,abdomen,0.827,ok,left,right,left,"1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,",left
+train,452,other,how was this film taken?,pa,XRAY,chest,0.992,ok,pa,with a flash,pa,pa,3d
+train,377,presence_yesno,is there enlargement of the ventricles,yes,MRI,head,0.991,ok,yes,yes,yes,yes,yes
+train,916,presence_yesno,is this a study of the brain?,no,CT,abdomen,0.829,ok,no,yes,no,no,yes
+train,1648,presence_yesno,is the cardiac silhouette enlarged?,no,XRAY,chest,0.989,ok,yes,yes,no,yes,yes
+train,980,other,are the bowel loops on the right or left side of the patient?,left side,CT,abdomen,0.827,ok,right,left,right,left,right side
+train,1121,presence_yesno,is the right kidney at its normal height in the abdomen?,yes,CT,abdomen,0.929,ok,no,no,no,no,no
+train,479,attribute,what types of contrast does this patient have?,oral and iv,CT,abdomen,0.974,ok,oral and iv,"mri, ct",oral and iv,"t2, t1, dwi",none
+train,982,presence_yesno,is there evidence of periappendiceal fluid and fat stranding?,yes,CT,abdomen,0.986,ok,yes,yes,yes,yes,yes
+test,33,presence_yesno,is this modality safe for pregnant women?,no,XRAY,chest,0.985,ok,yes,yes,yes,no,yes
+test,358,other,"is this a t1 weighted, t2 weighted, or flair image?",flair,MRI,head,0.991,ok,flair,t2 weighted,flair,t2,flair
+train,886,attribute,which organ system is imaged?,chest,XRAY,chest,0.984,ok,chest,abdomen,chest,cardiovascular,cardiovascular system
+train,735,location,where is the cavitary lesion?,right upper lobe,XRAY,chest,0.984,ok,right upper lobe,right lung,right upper lobe,right upper lobe,right lung
+test,302,presence_yesno,is this a normal image?,no,MRI,head,0.997,ok,no,no,no,no,no
+train,1173,attribute,which ventricles are visible?,lateral ventricles,CT,head,0.999,ok,lateral ventricles,lateral ventricles,lateral ventricles,lateral ventricles,left and right
+train,216,presence_yesno,is this an abnormal film?,yes,XRAY,chest,0.984,ok,yes,yes,yes,no,yes
+train,629,presence_yesno,are these normal looking kidneys?,yes,CT,abdomen,0.829,ok,no,yes,yes,no,no
+train,22,attribute,which plane is this image taken in?,pa,XRAY,chest,0.983,ok,pa,axial,pa,pa,axial
+train,1134,presence_yesno,are the kidneys atrophied?,no,CT,abdomen,0.929,ok,no,yes,no,yes,yes
+train,1788,presence_yesno,is anything wrong in this image?,yes,XRAY,chest,0.992,ok,yes,no,yes,no,yes
+test,270,attribute,what modality is used to take this image?,xr,XRAY,chest,0.987,ok,xray,mri,xray,mri,mri
+train,869,count,how many ribs are present in vertical order on this chest radiograph,12,XRAY,chest,0.992,ok,12 pairs,7,12,12,12
+train,1762,location,where is the abnormality?,right lung,XRAY,chest,0.983,ok,right side of the heart,right,right lung base,right side,right lung
+train,458,presence_yesno,any abnormal findings in the lower lung fields?,no,XRAY,chest,0.984,ok,no,no,no,yes,yes
+test,20,attribute,what is the medium density close to the anterior abdominal wall?,the diaphragm,CT,abdomen,0.893,ok,fat,fat,fat,fat,fat
+train,1296,presence_yesno,is the mediastinum widened?,yes,XRAY,chest,0.995,ok,no,no,no,yes,yes
+test,286,attribute,what is on the anterior wall of the right chest?,mediport,XRAY,chest,0.986,ok,a pacemaker,right pulmonary artery,a mass,right pulmonary artery,a pacemaker
+train,994,presence_yesno,are the common ileac arteries and veins patent in this section?,yes,CT,abdomen,0.955,ok,yes,yes,yes,yes,yes
+train,169,presence_yesno,is there edema in the patient's right temporal lobe?,yes,CT,head,0.999,ok,yes,yes,yes,yes,yes
+test,75,attribute,what plane is this film,coronal,XRAY,chest,0.995,ok,pa,axial,pa,pa,b737
+train,1583,presence_yesno,is there evidence of intraparenchymal lung nodules?,no,XRAY,chest,0.991,ok,no,yes,yes,yes,yes
+train,1199,presence_yesno,is there a midline shift?,yes,CT,head,0.999,ok,yes,yes,no,yes,no
+train,635,other,is the abnormality focal or diffuse?,diffuse,MRI,head,0.997,ok,diffuse,diffuse,focal,diffuse,diffuse
+train,1629,presence_yesno,is this a mid-sagittal film?,no,XRAY,chest,0.989,ok,no,yes,no,yes,yes
+train,938,location,where is the abnormality in this image?,basal ganglia,MRI,head,0.997,ok,right sylvian fissure,right lung,right frontal lobe,right,right lung
+train,695,presence_yesno,is there a midline shift?,no,XRAY,chest,0.985,ok,no,yes,no,yes,no
+train,1646,other,why are the chostrochondral junctions not seen on this film?,cartilage is not well viewed by x rays,XRAY,chest,0.989,ok,the patient is less than 1 year old,not sure,costophrenic angles,not sure,they are not visible on this particular film
+train,16,presence_yesno,is the gyral enhancement?,yes,MRI,head,0.974,ok,yes,yes,yes,yes,yes
+train,87,attribute,what finding is associated with liver?,ascites,CT,abdomen,0.985,ok,cirrhosis,portal vein,gallstones,gallstones,fatty liver
+train,1031,other,on which side is the cardiac border more obscured?,right,XRAY,chest,0.994,ok,right,right,right,right,right
+train,737,presence_yesno,is there tracheal deviation?,no,XRAY,chest,0.991,ok,no,yes,no,yes,yes
+train,708,attribute,what shape would the lesion be if this were a subdural hematoma?,crescent,MRI,head,0.99,ok,crescent,crescent,crescent,crescent,crescent
+train,666,attribute,what term is synonymous with lens-shaped?,biconvex,MRI,head,0.99,ok,biconvex,biconvex,biconvex,biconvex,biconvex
+train,393,other,how is the csf enhancement characterized?,non-enhanced,MRI,head,0.998,ok,ring enhancing lesion,ring-enhancing lesion,ring enhancing lesion,csf,ring enhancing
+train,740,attribute,what is abnormal in this image?,left lobe mass 1.5 x 1.8 cm,XRAY,chest,0.982,ok,right sided pleural effusion,right hip,a mass in the right upper lobe of the lung,abnormal tissue,right hip
+train,1378,attribute,"what organ is seen in the left posterior portion of this image, to the left of the spinal column?",the left kidney,MRI,abdomen,0.507,ok,kidney,kidney,kidney,kidney,kidney
+train,1028,presence_yesno,is the size of the spleen normal?,yes,CT,abdomen,0.906,ok,no,no,no,yes,no
+train,438,other,is there appendix normal or abnormal in appearance?,normal,CT,abdomen,0.974,ok,abnormal,abnormal,abnormal,abnormal,abnormal
+test,317,other,is the spleen present?,on the patient's left,CT,abdomen,0.865,ok,yes,yes,yes,yes,yes
+train,1693,location,where is the lesion located?,right temporal lobe,CT,head,0.998,ok,right cerebellum,right temporal lobe,right frontal lobe,right,right lung
+train,819,attribute,what is the organ pictured superior to the aorta?,horsehoe kidney,CT,abdomen,0.985,ok,duodenum,thymus,duodenum,esophagus,thymus
+train,214,attribute,what is the size of the lesion,almost entire right side,MRI,head,0.842,ok,2.5 cm,1.5 cm,1.5 cm,10x10,1.5 cm
+train,1441,attribute,what kind of image is this?,chest x ray,XRAY,chest,0.969,ok,x-ray,mri,chest x-ray,mri,mri
+train,808,presence_yesno,can gray-white differentiation be well assessed with this image?,no,MRI,head,0.842,ok,yes,yes,yes,no,no
+train,344,location,where is the liver?,right,CT,abdomen,0.827,ok,right,right lobe,right side,right lobe,right lobe
+test,414,presence_yesno,does this look like a healthy liver?,yes,CT,abdomen,0.944,ok,no,no,no,no,no
+train,451,other,is this an ap or pa film?,pa,XRAY,chest,0.992,ok,pa,ap,pa,ap,pa
+train,1771,presence_yesno,is the left and right mca present?,yes,MRI,head,0.989,ok,yes,yes,yes,yes,yes
+test,437,presence_yesno,is the gallbladder present?,yes,CT,abdomen,0.827,ok,yes,yes,yes,yes,yes
+train,1075,attribute,what are the opacities to the left?,contrast in the intestines,CT,abdomen,0.978,ok,ribs,ribs,ribs,ribs,ribs
+train,1033,attribute,what organ system is primarily present in this image?,gastrointestinal,CT,abdomen,0.955,ok,gastrointestinal,respiratory,gastrointestinal,respiratory,respiratory system
+train,198,attribute,which side is the diaphragm more depressed?,left,XRAY,chest,0.989,ok,right,right,right,right,right
+train,1501,presence_yesno,do you see fluid in the left lung?,yes,XRAY,chest,0.969,ok,yes,yes,yes,yes,yes
+test,384,other,this image is consistent with what condition?,appendicitis,CT,abdomen,0.981,ok,diverticulitis,pneumonia,diverticulitis,osteoporosis,pneumonia
+train,1145,presence_yesno,is there any lesion to bone structures?,no,MRI,chest,0.522,unlabeled,no,no,,no,no
+train,128,presence_yesno,is this a ct image?,yes,CT,abdomen,0.985,ok,yes,no,yes,no,no
+train,709,attribute,what shape is the lesion in a subdural hematoma?,concave,MRI,head,0.99,ok,crescent,oval,oval,oval,crescent
+train,1261,presence_yesno,is there evidence of midlight shift of structures on this mri?,yes,MRI,head,0.989,ok,no,no,no,yes,no
+train,460,attribute,what type of plane is this image of?,axial,CT,abdomen,0.974,ok,axial,cessna,axial,axial,747
+train,732,location,where is the pathology?,in the cortex and basal ganglia bilaterally,MRI,head,0.997,ok,right temporal lobe,right lung,right frontal lobe,right,right lung
+train,86,attribute,what is behind the liver?,ascites,CT,abdomen,0.985,ok,stomach,diaphragm,gallbladder,gallbladder,diaphragm
+test,278,presence_yesno,is the abdominal aorta within normal size limits?,yes,CT,abdomen,0.721,ok,yes,yes,yes,yes,yes
+train,1298,attribute,what plane is demonstrated?,coronal,XRAY,chest,0.991,ok,pa,axial,pa,axial,747
+train,1083,presence_yesno,is the mass pushing on the midbrain structures?,yes,MRI,head,0.989,ok,yes,no,no,yes,yes
+train,1469,other,how is the image oriented?,pa,XRAY,chest,0.993,ok,pa,axial,pa,axial,"left to right, top to bottom"
+train,1164,presence_yesno,is there a subdural hematoma?,no,CT,head,0.999,ok,no,yes,no,yes,yes
+train,1132,presence_yesno,is there any lesion in the left kidney,no,CT,abdomen,0.929,ok,no,no,no,no,no
+train,943,presence_yesno,is there mass effect?,yes,MRI,head,0.995,ok,no,yes,no,yes,yes
+train,1272,presence_yesno,was this taken in pa position?,yes,XRAY,chest,0.991,ok,yes,yes,yes,yes,yes
+train,1695,location,where is the cortical lesion?,right temporal lobe,CT,head,0.998,ok,right parietal lobe,right parietal lobe,right parietal lobe,right,right parietal lobe
+train,1197,presence_yesno,can you evaluate the kidneys 	bladde r	or ureters in this image?,no,XRAY,chest,0.985,ok,no,no,no,no,no
+train,1483,presence_yesno,is the liver parenchyma homogenous?,yes,CT,abdomen,0.906,ok,no,no,no,no,no
+test,189,other,is the lesion on the left or right?,right,MRI,head,0.842,ok,left,left,left,left,left
+train,1336,other,this radiograph contains what foreign body?,sternotomy wires and surgical clips,XRAY,chest,0.982,ok,a bullet,metal,a bullet,metal,metal
+train,1472,presence_yesno,is the liver parenchyma normal?,yes,CT,abdomen,0.906,ok,yes,yes,yes,yes,no
+train,1273,presence_yesno,is there blunting of the sulci?,yes,MRI,head,0.977,ok,yes,yes,yes,yes,yes
+train,1442,attribute,what modality is this?,chest x ray,XRAY,chest,0.969,ok,xray,mri,xray,mri,mri
+train,981,location,where in this image are the bowel loops?,left side,CT,abdomen,0.827,ok,right side,right side,anterior to the spine,right,right side
+test,287,presence_yesno,is there hydronephrosis in the patient's kidneys?,no,CT,abdomen,0.93,ok,yes,yes,no,yes,yes
+test,301,presence_yesno,is the liver normal?,no,CT,abdomen,0.829,ok,yes,no,yes,no,no
+train,682,attribute,"what does tram-track""-ing indictate?""",bronchiectasis,XRAY,chest,0.986,ok,rib fractures,lateralization,rib notching,noise,lateralization of the brain
+test,11,attribute,what structures are visible in this image?,skull 	cartilage and medulla,MRI,chest,0.522,unlabeled,brain and spinal cord,"hippocampus, amygdala, lateral ventricles",,"hippocampus, amygdala, thalamus, caudate, putamen, and cerebral cortex",ribs and spine
+train,376,presence_yesno,are the ventricles larger than normal?,yes,MRI,head,0.991,ok,yes,yes,yes,yes,yes
+train,1282,attribute,what it causing the widening?,mass,XRAY,chest,0.995,ok,aortic sclerosis,atherosclerosis,aortic sclerosis,pix,atherosclerosis
+train,1196,other,how long does this imaging modality take to complete? (hours?	minutes?),~15 minutes	potentially faster with newer imaging systems,CT,head,0.999,ok,1 hour,1 hour,15 minutes,1 hour,15 minutes
+train,1042,other,how would you describe the duodenum?,edematous,CT,abdomen,0.955,ok,dilated,short and wide,dilated,long and straight,c-shaped
+test,261,presence_yesno,is there biliary duct dilation?,yes,CT,abdomen,0.829,ok,yes,yes,yes,yes,yes
+train,317,other,is there contrast in the bowels?,in the bowels,CT,abdomen,0.986,ok,yes,yes,yes,yes,yes
+test,421,presence_yesno,is the surrounding phlegmon normal?,no,CT,abdomen,0.978,ok,no,yes,no,no,no
+test,98,location,where does the l renal vein drain into?,ivc,CT,abdomen,0.958,ok,left gonadal vein,left gonadal vein,left gonadal vein,left gonadal vein,left gonadal vein
+test,419,attribute,what kind of image is this?,x-ray,XRAY,chest,0.984,ok,chest x-ray,mri,chest x-ray,mri,mri
+train,1112,presence_yesno,is there involvement of the temporal lobes?,no,MRI,head,0.997,ok,yes,yes,no,yes,yes
+train,654,presence_yesno,is there evidence of calcification in the pancreas?,no,CT,abdomen,0.955,ok,no,yes,no,yes,yes
+train,1320,presence_yesno,does the pathology involve the cv system,yes,XRAY,chest,0.995,ok,yes,yes,no,yes,yes
+train,1114,presence_yesno,is there fluid in the anterior abdominal wall?,no,CT,abdomen,0.893,ok,no,yes,no,yes,no
+test,400,attribute,what is seen in the lung apices?,nodular opacities,XRAY,chest,0.984,ok,nodules,nodules,nodules,nodules,nodules
+train,242,presence_yesno,is the image normal?,no,XRAY,chest,0.993,ok,no,yes,no,no,no
+test,359,attribute,what is the imaging modality?,mr-flair,MRI,head,0.991,ok,mri,mri,mri,mri,mri
+test,157,presence_yesno,is the cardiac silhouette small/stretched,yes,XRAY,chest,0.991,ok,no,no,yes,no,stretched
+train,829,other,is the lung hyperinflated on one or both sides?,both sides,XRAY,chest,0.989,ok,both,both,both,yes,both
+test,368,presence_yesno,is this in the posterior anterior plane?,yes,XRAY,chest,0.984,ok,no,yes,yes,yes,yes
+train,1677,attribute,what signs of cerebral edema are present?,sulcal effacement,CT,head,0.998,ok,sulci effaced,none,midline shift,none,midline shift
+train,427,presence_yesno,is this a saggital view of the brain?,no,MRI,head,0.998,ok,no,no,no,no,no
+train,854,attribute,what does the hyperlucency indicate?,infarcts,MRI,head,0.994,ok,infarct,necrosis,infarct,air,necrosis
+train,484,presence_yesno,does this image use gi contrast?,yes,CT,abdomen,0.721,ok,yes,yes,yes,yes,yes
+train,1751,attribute,what is the location of the mass?,left temporal horn,MRI,head,0.995,ok,pineal region,right breast,right frontal lobe,right temporal lobe,right lobe of the liver
+train,1004,other,is the largest cyst in the left or right kidney?,left kidney,CT,abdomen,0.865,ok,left,left,left,left,left
+train,1385,presence_yesno,is there fat stranding shown in this image?,yes,MRI,abdomen,0.507,ok,no,no,no,no,no
+train,247,presence_yesno,is the celiac trunk visualized?,yes,CT,abdomen,0.906,ok,yes,no,yes,no,yes
+test,389,presence_yesno,do you see cardiomegaly?,no,XRAY,chest,0.987,ok,no,yes,no,yes,yes
+train,784,location,where are the lesions located?,paratracheal area,XRAY,chest,0.993,ok,bilateral lungs,right lung,bilateral lungs,left,right lung
+test,331,presence_yesno,is there hilar lymphadenopathy?,no,XRAY,chest,0.992,ok,no,yes,yes,yes,yes
+train,1061,presence_yesno,is/are the mass located near/in the mid brain?,yes,MRI,head,0.989,ok,yes,yes,yes,yes,yes
+train,469,presence_yesno,are the lower lung fields normal?,yes,XRAY,chest,0.984,ok,no,yes,no,yes,no
+test,397,attribute,what is abnormal about the pancreas?,enlarged,CT,abdomen,0.978,ok,it is enlarged,enlarged,it is not visualized,head of the pancreas is not visualized,fatty infiltration
+train,1791,presence_yesno,are there other abnormalities besides the mass in the temporal horn?,yes,MRI,head,0.995,ok,no,no,no,yes,yes
+train,696,presence_yesno,is the trachea shifted?,no,XRAY,chest,0.985,ok,no,yes,no,yes,yes
+test,225,other,in what plane was this image taken?,axial,CT,abdomen,0.985,ok,axial,axial,axial,axial,axial
+train,942,presence_yesno,does the mass affect neighboring structure?,yes,MRI,head,0.995,ok,yes,no,yes,no,no
+train,809,presence_yesno,is there significant difference between gray and white matter here?,yes,MRI,head,0.842,ok,no,no,no,yes,yes
+train,266,presence_yesno,is there a fracture of the skull?,no,MRI,head,0.995,ok,no,no,no,no,no
+train,1163,presence_yesno,do you see a subdural hematoma?,no,CT,head,0.999,ok,no,yes,no,no,no
+train,920,other,describe the lesions in the right kidney?,cystic lesions,CT,abdomen,0.944,ok,cystic,cystic,smooth,cystic,cysts
+test,310,attribute,what modality was used for this image?,mri,MRI,head,0.994,ok,mri,mri,mri,mri,mri
+test,25,attribute,what type of image is this?,ct with contrast,CT,abdomen,0.929,ok,ct,mri,ct,mri,mri
+train,1271,presence_yesno,are the sulci blunted?,yes,MRI,head,0.977,ok,yes,yes,yes,yes,yes
+train,1477,attribute,which lung has a defect?,left,XRAY,chest,0.969,ok,right,right,right,right,right lung
+train,442,presence_yesno,is there a normal contour of the heart?,yes,XRAY,chest,0.992,ok,no,no,yes,yes,no
+train,736,presence_yesno,is there a pseudocyst in the pancreas?,no,CT,abdomen,0.93,ok,yes,yes,yes,yes,yes
+train,1237,presence_yesno,is this an anoxic injury?,yes,MRI,head,0.997,ok,yes,yes,yes,yes,yes
+train,1778,presence_yesno,is there increased airway wall thickening of the bilateral bases?,yes,XRAY,chest,0.992,ok,yes,yes,yes,yes,yes
+train,931,presence_yesno,are there normal number of kidneys?,yes,CT,abdomen,0.944,ok,yes,yes,yes,yes,yes
+test,85,other,in what plane was this image taken?,axial plane,CT,abdomen,0.922,ok,axial,axial,axial,axial,axial
+train,20,other,how would you describe the mass?,isointense,MRI,head,0.995,ok,ring enhancing mass,well-circumscribed,ring enhancing mass,well-circumscribed,well-circumscribed
+train,280,presence_yesno,is the celiac trunk able to be visualized in this patient?,yes,CT,abdomen,0.906,ok,no,no,no,no,no
+train,1414,attribute,what two large vessels are seen directly anterior to the spinal column?,the aorta and the inferior vena cava,CT,abdomen,0.922,ok,aorta and inferior vena cava,aorta and superior vena cava,aorta and inferior vena cava,aorta and superior vena cava,aorta and superior vena cava
+train,1605,presence_yesno,is there evidence of calcifications in the cerebral arteries?,yes,CT,head,0.999,ok,no,yes,no,yes,yes
+train,834,other,name one abnormality in the radiograph.,increased opacity in the left retrocardiac region,XRAY,chest,0.992,ok,cardiomegaly,rib fracture,nodule,rib fracture,fracture
+train,235,presence_yesno,is there evidence of free peritoneal fluid?,no,CT,abdomen,0.974,ok,no,yes,no,yes,yes
+train,411,presence_yesno,is there thickening of the jejunum,yes,CT,abdomen,0.721,ok,yes,yes,yes,yes,yes
+train,746,location,where is the abnormality?,right upper lobe,XRAY,chest,0.984,ok,right lung base,right,right lung base,right lung,right lung
+test,415,presence_yesno,is the liver normal?,yes,CT,abdomen,0.944,ok,yes,no,yes,no,no
+train,1663,presence_yesno,are any of the ribs fractured?,no,XRAY,chest,0.989,ok,no,no,no,no,no
+train,1103,presence_yesno,is there leakage of contrast?,no,CT,abdomen,0.978,ok,no,yes,no,yes,no
+train,269,presence_yesno,is the celiac trunk able to be visualized in this patient and is it open?,yes,CT,abdomen,0.906,ok,yes,no,yes,yes,yes
+train,930,presence_yesno,are there 2 kidneys?,yes,CT,abdomen,0.944,ok,yes,yes,yes,yes,yes
+train,1017,presence_yesno,is the spleen normal size?,yes,CT,abdomen,0.906,ok,no,yes,yes,yes,no
+train,132,attribute,which areas are lighting up?,"thalami, left occipital lobe, brainstem and left cerebellum",MRI,head,0.994,ok,basal ganglia,left hemisphere,basal ganglia,"caudate, putamen","left hippocampus, left amygdala, left insula, left cingulate gyrus, left parahippocampal gyrus, left cerebellum"
+train,1005,presence_yesno,are the common iliac vasculature open?,yes,CT,abdomen,0.955,ok,yes,yes,yes,yes,yes
+train,340,count,how many masses are there?,one,XRAY,chest,0.982,ok,one,2,one,10,2
+train,929,other,describe the appendix,"enlarged, fluid-filled",CT,abdomen,0.852,ok,inflamed,inflamed,inflamed,fatty,"small, tube-like structure attached to the large intestine"
+train,949,presence_yesno,is there fat stranding?,yes,CT,abdomen,0.852,ok,no,yes,no,yes,no
+train,279,presence_yesno,is there a nodule in the left lung?,no,XRAY,chest,0.983,ok,yes,yes,yes,yes,yes
+train,816,presence_yesno,are the sinuses abnormal?,no,MRI,head,0.99,ok,no,yes,no,yes,yes
+train,1185,presence_yesno,do you see a pleural effusion?,no,XRAY,chest,0.985,ok,no,no,no,no,no
+train,1499,attribute,which plane is the image shown in?,axial,CT,abdomen,0.958,ok,axial,axial,axial,axial,axial
+train,1505,presence_yesno,is the liver parenchyma homogenous and normal?,yes,CT,abdomen,0.906,ok,yes,no,yes,no,no
+test,146,presence_yesno,is there narrowing of the cardiac contour?,yes,XRAY,chest,0.991,ok,yes,yes,yes,yes,yes
+train,983,presence_yesno,was this taken with good x ray penetration,yes,XRAY,chest,0.991,ok,yes,yes,yes,yes,yes
+train,1157,attribute,what is the likely sex of this patient?,female,XRAY,chest,0.986,ok,female,female,female,female,female
+train,485,presence_yesno,is this a contrast enhanced image?,yes,CT,abdomen,0.721,ok,yes,no,yes,no,yes
+train,1669,attribute,what are the anterior circular hyperdensities?,intestine,CT,abdomen,0.985,ok,haustra,lens opacities,ring of muscle,nipples,lens opacities
+train,637,presence_yesno,are the ventricles symmetrical?,no,MRI,head,0.997,ok,no,no,no,no,no
+train,1380,attribute,what solid organ is seen on the right side of this image?,the liver,CT,abdomen,0.922,ok,liver,liver,liver,liver,liver
+train,1319,presence_yesno,is this a pa film?,yes,XRAY,chest,0.995,ok,yes,yes,yes,no,yes
+test,436,presence_yesno,is the free air under the left hemidiaphragm pathologic?,no,XRAY,chest,0.994,ok,no,no,no,no,no
+train,1198,presence_yesno,can you appreciate a shift of the midline?,yes,CT,head,0.999,ok,no,no,no,no,yes
+train,1283,presence_yesno,is there evidence of air in the peritoneum?,yes,CT,abdomen,0.955,ok,no,no,no,yes,yes
+test,69,presence_yesno,is there brain edema,yes,MRI,head,0.977,ok,yes,yes,yes,yes,yes
+train,512,other,in what organ do you see swelling?,appendix,CT,abdomen,0.981,ok,cecum,liver,colon,kidney,liver
+train,1129,presence_yesno,is there lesion to other structures besides the medulla?,no,MRI,chest,0.522,unlabeled,no,no,,yes,no
+train,953,location,where is the mass?,suprasellar cistern,MRI,head,0.995,ok,pineal region,right breast,right frontal lobe,right,right lobe
+train,1792,presence_yesno,"besides the mass in the temporal horn, are there other enhancements in the image?",yes,MRI,head,0.995,ok,no,no,no,no,yes
+train,258,presence_yesno,is the celiac trunk patent?,yes,CT,abdomen,0.906,ok,yes,yes,yes,yes,yes
+test,64,presence_yesno,is a mass present in this xray?,yes,XRAY,chest,0.982,ok,no,no,no,no,no
+train,1672,presence_yesno,is there ventricular enlargement?,no,MRI,head,0.842,ok,yes,yes,yes,yes,yes
+train,1678,attribute,which signs of edema are visualized here?,sulcal effacement,CT,head,0.998,ok,sulci,none,sulci,none,plethora
+train,1752,location,where is the mass?,left temporal horn,MRI,head,0.995,ok,pineal region,right breast,right frontal lobe,right temporal lobe,right lobe
+train,1107,presence_yesno,is there ascites?,no,CT,abdomen,0.978,ok,yes,yes,yes,yes,yes
+train,1357,presence_yesno,does this image show a normal gallbladder?,no,MRI,abdomen,0.507,ok,no,yes,no,no,no
+train,1411,attribute,what imaging modality is seen here?,ct with gi and iv contrast,MRI,abdomen,0.507,ok,ct,mri,ct,mri,mri
+train,655,presence_yesno,is the pancreas calcified?,no,CT,abdomen,0.955,ok,yes,yes,no,yes,no
+train,1234,presence_yesno,is there a skull fracture?,no,CT,head,0.999,ok,no,no,no,no,no
+train,1391,presence_yesno,is the width of the abdominal aorta within normal limits?,no,CT,abdomen,0.987,ok,yes,yes,yes,yes,yes
+train,1729,presence_yesno,is the skull fractured?,no,MRI,head,0.99,ok,no,no,no,no,no
+train,628,presence_yesno,are the kidneys normal?,yes,CT,abdomen,0.829,ok,yes,yes,yes,yes,no
+train,116,presence_yesno,is the liver cirrhotic?,yes,CT,abdomen,0.985,ok,no,yes,no,yes,no
+train,179,presence_yesno,is there a shift of midline structures?,no,MRI,head,0.991,ok,no,yes,no,no,no
+train,1572,presence_yesno,are lung opacities noted?,no,XRAY,chest,0.991,ok,yes,yes,yes,yes,yes
+train,985,presence_yesno,is the appendix visualized with contrast?,no,CT,abdomen,0.986,ok,yes,no,yes,yes,no
+train,1761,attribute,what is the location of the abnormality?,right lung,XRAY,chest,0.983,ok,right hilum,right lung,right hilum,right shoulder,right lung
+train,1647,presence_yesno,is the heart shadow abnormally large?,no,XRAY,chest,0.989,ok,no,yes,no,yes,no
+train,400,presence_yesno,is this patient rotated?,no,XRAY,chest,0.992,ok,no,yes,no,yes,yes
+train,1717,attribute,what is the the dark gray surrounding the periphery of the image?,fat,CT,abdomen,0.985,ok,fat,air,fat,fat,black
+train,1787,presence_yesno,are there abnormalities?,yes,XRAY,chest,0.992,ok,yes,yes,yes,yes,yes
+train,131,location,where are the hyperlucencies located?,"thalami, left occipital lobe, brainstem and left cerebellum",MRI,head,0.994,ok,bilateral,right lung,right parietal lobe,right,right lateral ventricle
+test,312,presence_yesno,is this a typical liver?,no,CT,abdomen,0.829,ok,no,no,no,no,no
+train,1335,presence_yesno,is there hemorrhage,yes,MRI,head,0.977,ok,no,yes,no,no,no
+train,207,presence_yesno,are the orbits in view of this image?,yes,CT,head,0.999,ok,no,no,no,no,no
+train,1474,attribute,what side of the abdomen is the aorta on?,left,CT,abdomen,0.958,ok,left,left,left,left,left
+train,432,presence_yesno,are the kidneys hyper attenuated?,yes,CT,abdomen,0.721,ok,yes,yes,yes,yes,yes
+test,418,presence_yesno,does this represent adequate inspiratory effort?,yes,XRAY,chest,0.991,ok,no,yes,yes,yes,no
+test,205,presence_yesno,are there lesions in this image?,yes,MRI,head,0.974,ok,yes,no,yes,no,yes
+train,1108,presence_yesno,is there any hemorrhage?,no,MRI,head,0.997,ok,no,no,no,no,no
+train,1785,location,where is the nodule?,below the 7th rib in the right lung.,XRAY,chest,0.983,ok,right hilum,right lung,right upper lobe,right side of the trachea,right lung
+train,477,attribute,what is the mri modality depicted in this image?,flair,MRI,head,0.998,ok,t2 weighted,t2 weighted,t2 weighted,dwi,t2 weighted
+train,986,presence_yesno,is there contrast in the appendix?,no,CT,abdomen,0.986,ok,no,no,no,no,no
+train,677,other,how do you determine cardiomegaly?,if the heart diameter is greater than half the diameter of the thoracic cavity.,XRAY,chest,0.985,ok,costophrenic angle blunting,left ventricular diameter,silhouette of the heart,left ventricle diameter,echo
+train,1476,attribute,which side is abnormal?,left,XRAY,chest,0.969,ok,right,right,right,right,right
+train,781,attribute,what are the lesions consistent with?,infection,XRAY,chest,0.993,ok,tuberculosis,infarct,metastases,infarct,tuberculosis
+train,56,location,where is the embolus located?,distal basilar artery,MRI,head,0.994,ok,right mca,right pulmonary artery,right middle cerebral artery,right middle cerebral artery,right pulmonary artery
+test,88,other,in which two ventricles can calcifications be seen on this ct scan?,the 3rd ventricle and the lateral ventricles,CT,head,0.995,ok,lateral ventricles,lateral ventricles,lateral ventricles,lateral ventricles,left and right
+test,70,presence_yesno,is the brain swollen?,yes,MRI,head,0.977,ok,yes,yes,no,yes,no
+train,927,presence_yesno,is this a ct scan?,yes,CT,abdomen,0.829,ok,yes,no,yes,no,no
+train,1773,presence_yesno,is this an image of normal physiology?,no,XRAY,chest,0.983,ok,no,no,no,no,no
+train,1247,presence_yesno,is there thickening of the gastric wall?,yes,CT,abdomen,0.93,ok,yes,yes,yes,yes,yes
+train,392,other,is the csf enhanced or non enhanced?,non-enhanced,MRI,head,0.998,ok,nonenhanced,nonenhanced,nonenhanced,nonenhanced,non enhanced
+test,83,presence_yesno,is this an mri?,no,CT,abdomen,0.922,ok,no,no,no,no,no
+train,272,presence_yesno,is there consolidation in the lungs?,no,XRAY,chest,0.992,ok,no,yes,no,yes,yes
+train,958,attribute,which ribs are located near the abnormality seen in this image?,4th and 5th,XRAY,chest,0.994,ok,4th and 5th ribs,4th and 5th ribs,4th and 5th ribs,"2nd, 3rd, 4th, 5th, 6th, 7th, 8th, 9th, 10th, 11",4th and 5th ribs
+test,93,presence_yesno,is this a coronal view?,no,CT,abdomen,0.976,ok,no,no,no,no,no
+train,1156,other,is this patient male or female?,female,XRAY,chest,0.986,ok,female,female,female,female,female
+train,785,location,where are the lesions?,paratracheal area,XRAY,chest,0.993,ok,bilateral lungs,right lung,bilateral lungs,right lung,lungs
+train,1413,attribute,what vessel is seen just anterior to the spine enhancing with contrast?,the aorta,CT,abdomen,0.936,ok,aorta,aorta,aorta,aa,aorta
+train,1095,presence_yesno,are the basal ganglia enlarged?,no,MRI,head,0.997,ok,no,yes,no,yes,yes
+train,1427,presence_yesno,is there no definitive border between the grey matter and white matter in the right temporal lobe?,yes,CT,head,0.999,ok,yes,yes,yes,yes,yes
+train,671,attribute,what is the most likely diagnosis?,epidural hematoma,MRI,head,0.99,ok,viral encephalitis,pneumonia,abscess,pml,pneumonia
+train,713,attribute,what organ is enlarged?,pancreas,CT,abdomen,0.978,ok,pancreas,liver,pancreas,parotid gland,liver
+train,1309,attribute,what pathology is shown?,left apical pneumothorax,XRAY,chest,0.991,ok,cardiomegaly,adenocarcinoma,pleural effusion,alzheimer's disease,osteomyelitis
+train,791,location,where is the mass in the liver?,left hepatic lobe,CT,abdomen,0.829,ok,right lobe,right lobe,right lobe,right lobe,right lobe
+train,1314,presence_yesno,is the caudate nucleus involved?,yes,MRI,head,0.997,ok,no,yes,no,yes,yes
+train,1009,attribute,"what is denser, the cystic lesions or the kidney parenchyma?",cystic lesions,CT,abdomen,0.865,ok,kidney parenchyma,kidney parenchyma,kidney parenchyma,kidney parenchyma,kidney parenchyma
+train,1781,presence_yesno,are there abnormalities seen in the lungs?,yes,XRAY,chest,0.983,ok,no,yes,yes,no,yes
+test,177,attribute,what is located immediately inferior to the right hemidiaphragm?,the liver,XRAY,chest,0.989,ok,free air,liver,free air,right kidney,liver
+train,180,presence_yesno,is there evidence of cytotoxic edema in the right temporal lobe?,yes,CT,head,0.999,ok,yes,yes,yes,yes,yes
+train,437,other,does the appendix appear normal or abnormal?,normal,CT,abdomen,0.974,ok,abnormal,abnormal,abnormal,abnormal,abnormal
+train,413,presence_yesno,is the lung parenchyma well visualized?,yes,XRAY,chest,0.991,ok,yes,no,yes,no,yes
+train,282,presence_yesno,is there contrast in the vasculature?,no,MRI,head,0.989,ok,yes,yes,yes,yes,yes
+train,251,attribute,what modality is used in this image?,ct,CT,abdomen,0.981,ok,ct,mri,ct,mr,mri
+train,1208,presence_yesno,is there a pleural effusion,no,XRAY,chest,0.986,ok,no,no,no,no,no
+test,206,presence_yesno,is this an mri?,no,XRAY,chest,0.983,ok,no,no,no,no,no
+test,97,location,where does the l renal vein connect to,ivc,CT,abdomen,0.958,ok,posteriorly,posteriorly,posteriorly,right renal vein,posteriorly to the aorta
+train,148,attribute,which organ is abnormally large?,spleen,CT,abdomen,0.985,ok,pancreas,liver,stomach,kidney,liver
+train,586,presence_yesno,is there any blunting of the costophrenic angle(s)?,no,XRAY,chest,0.987,ok,no,yes,no,yes,yes
+train,610,other,from what do you see stranding?,fat,CT,abdomen,0.981,ok,fat,ribs,fat,calcification,fish bones
+train,585,presence_yesno,are the costophrenic angles blunted?,no,XRAY,chest,0.987,ok,yes,yes,yes,yes,yes
+train,826,presence_yesno,is cerebral cortex present in this image?,no,MRI,head,0.99,ok,no,no,no,no,no
+train,725,presence_yesno,is there hilar lymphadenopathy?,yes,XRAY,chest,0.995,ok,no,yes,yes,yes,yes
+train,1410,presence_yesno,can the liver be seen in this image?,yes,CT,abdomen,0.936,ok,yes,no,yes,no,no
+train,888,presence_yesno,is there a mass?,yes,MRI,head,0.995,ok,no,yes,yes,yes,no
+test,442,location,where is the ascending colon?,posterior to the appendix,CT,abdomen,0.986,ok,right side,right side,right side,right,right side
+train,1470,attribute,what plane is this x-ray in?,pa,XRAY,chest,0.993,ok,pa,pa,pa,pa,axial
+test,17,attribute,what are these opacities anterior to the right kidney?,the small intestines,CT,abdomen,0.929,ok,ribs,ribs,ribs,ribs,ribs
+train,1141,other,to which side is the trachea deviated?,right,XRAY,chest,0.985,ok,right,right,right,right,right
+train,820,attribute,what is above the aorta in this image?,horsehoe kidney,CT,abdomen,0.985,ok,duodenum,pulmonary artery,duodenum,left pulmonary artery,pulmonary artery
+train,1417,presence_yesno,does this image display the contents of the abdomen?,yes,CT,abdomen,0.922,ok,yes,no,yes,yes,yes
+train,1786,attribute,what is the abnormality?,single lung nodule,XRAY,chest,0.983,ok,right sided pleural effusion,abnormal signal intensity,right hilum mass,fracture,right hip dislocation
+test,324,presence_yesno,is this a normal image?,no,MRI,head,0.997,ok,no,no,no,no,no
+test,265,presence_yesno,is there contrast in the patient's arteries and veins?,yes,CT,abdomen,0.955,ok,yes,yes,yes,yes,yes
+train,1345,presence_yesno,is there intraperitoneal hemorrhage present in this image?,yes,CT,abdomen,0.922,ok,no,no,no,no,no
+test,89,attribute,what part of the body is being imaged here?,abdomen,MRI,abdomen,0.507,ok,abdomen,head,abdomen,brain,abdomen
+test,438,attribute,what is the dense mass visualized in the liver?,blood vessel,CT,abdomen,0.827,ok,metastasis,metastasis,gallstones,fat,metastasis
+train,410,presence_yesno,is the jejunal wall enlarged?,yes,CT,abdomen,0.721,ok,yes,yes,yes,yes,yes
+train,827,presence_yesno,can the cerebral cortex be visualized at this level?,no,MRI,head,0.99,ok,no,no,no,no,no
+test,262,attribute,which ventricle is the mass located in?,4th ventricle,MRI,head,0.99,ok,4th ventricle,right lateral ventricle,lateral ventricle,right lateral ventricle,right ventricle
+train,852,attribute,what is the appearance of the liver?,shrunken and nodular,CT,abdomen,0.985,ok,cirrhotic,cirrhotic,smooth,cirrhotic,cirrhotic
+train,345,presence_yesno,do the ventricles have blood in them?,yes,MRI,head,0.977,ok,no,no,no,yes,no
+train,1250,presence_yesno,have brain structures crossed the midline of the brain?,yes,MRI,head,0.989,ok,no,no,no,yes,no
+train,1289,other,in what system is the pathology?,gi,CT,abdomen,0.93,ok,gastrointestinal,cfa,gastrointestinal,rat,linux
+train,891,other,in what plane is this image taken?,axial,CT,abdomen,0.829,ok,axial,axial,axial,axial,axial
+train,270,presence_yesno,is this image normal?,no,MRI,head,0.995,ok,no,no,no,no,no
+train,285,presence_yesno,is there a pneumothorax present?,yes,XRAY,chest,0.994,ok,no,yes,no,no,no
+train,1153,presence_yesno,is this in the pa plane?,yes,XRAY,chest,0.985,ok,yes,yes,yes,yes,yes
+train,1354,attribute,what signs of appendicitis are seen in this image?,"fat stranding around the appendix, thickened appendiceal walls, dilated appendix, and an appendicolith is seen as well",CT,abdomen,0.976,ok,right sided appendix,none,right sided appendix,none,right lower quadrant tenderness
+train,426,presence_yesno,is this a saggital brain section?,no,MRI,head,0.998,ok,no,no,no,no,no
+train,724,attribute,which organ has the abnormality?,pancreas,CT,abdomen,0.978,ok,pancreas,liver,colon,parotid gland,liver
+train,678,other,how do you determine if the heart is enlarged?,c-t ratio,XRAY,chest,0.985,ok,costophrenic angle blunting,left ventricle diameter,costophrenic angle blunting,left ventricle diameter,echo
+train,1398,other,was this a contrast ct or a non-contrast ct?,contrast ct with gi and iv contrast,CT,abdomen,0.976,ok,contrast,contrast,contrast,contrast,non-contrast ct
+train,611,attribute,what is stranding in this image?,fat,CT,abdomen,0.981,ok,fat,left ventricle,fat,right,the left ventricle
+train,241,attribute,what organ is superimposed on the lung fields?,breasts,XRAY,chest,0.991,ok,stomach,liver,heart,kidney,liver
+test,5,presence_yesno,are the kidneys present in this image?,no,CT,abdomen,0.827,ok,yes,no,yes,no,no
+train,914,attribute,which kidney has abnormalities?,right,CT,abdomen,0.944,ok,right,right,right,right,right
+test,314,presence_yesno,is there a shift of midline structures?,no,MRI,head,0.998,ok,no,yes,no,yes,no
+train,728,presence_yesno,is this a tension pneumothorax?,no,XRAY,chest,0.991,ok,no,no,no,no,no
+train,926,presence_yesno,is there contrast given?,yes,CT,abdomen,0.944,ok,yes,yes,yes,yes,yes
+train,1269,presence_yesno,does this constitute a pulmonary pathology?,yes,XRAY,chest,0.991,ok,no,no,no,no,no
+train,1498,attribute,what plane is this image in?,axial,CT,abdomen,0.958,ok,axial,axial,axial,axial,axial
+train,12,other,in which lobe are the lesions?,bilateral frontal lobes,MRI,head,0.974,ok,bilateral,right upper lobe,bilateral,right lobe,bilateral
+train,1594,presence_yesno,are there calcifications in the cerebral arteries?,yes,CT,head,0.999,ok,no,yes,no,yes,yes
+train,1755,presence_yesno,is there mass effect seen on this image?,yes,MRI,head,0.974,ok,no,no,no,no,no
+test,15,presence_yesno,is there consolidation in the lungs?,no,XRAY,chest,0.985,ok,no,yes,no,yes,yes
+train,1032,location,where is the cardiac border more obscured?,right,XRAY,chest,0.994,ok,right side,right side,right side,right side,right
+test,63,presence_yesno,is there a mass,yes,XRAY,chest,0.982,ok,yes,yes,yes,yes,no
+train,291,presence_yesno,is the celiac trunk open?,yes,CT,abdomen,0.906,ok,yes,yes,yes,yes,yes
+train,55,attribute,what artery is the embolus from?,distal basilar artery,MRI,head,0.994,ok,right vertebral artery,right aorta,right vertebral artery,aorta,right subclavian artery
+train,1362,presence_yesno,is there acute blood present on this head ct?,no,CT,head,0.995,ok,no,no,no,no,no
+train,236,presence_yesno,is the celiac trunk visualized and patent?,yes,CT,abdomen,0.906,ok,yes,yes,yes,yes,yes
+train,739,attribute,what is the pathology,left lobe mass 1.5 x 1.8 cm,XRAY,chest,0.982,ok,pneumothorax,adenoma,pleural effusion,yes,adenocarcinoma
+train,1308,attribute,what is the pathology?,left apical pneumothorax,XRAY,chest,0.991,ok,pneumothorax,adenocarcinoma,right pleural effusion,alzheimer's disease,adenocarcinoma
+train,1138,presence_yesno,is this a ct image?,no,MRI,chest,0.522,unlabeled,no,no,,no,no
+test,407,presence_yesno,are >12 ribs present in the image?,yes,XRAY,chest,0.991,ok,no,no,yes,yes,no
+train,1370,presence_yesno,is this ct scan enhanced by iv contrast?,yes,CT,abdomen,0.987,ok,yes,no,yes,yes,yes
+train,652,presence_yesno,are both kidneys visualized?,yes,CT,abdomen,0.955,ok,yes,yes,yes,yes,yes
+train,1664,presence_yesno,are there rib fractures present?,no,XRAY,chest,0.989,ok,no,yes,no,yes,no
+train,1494,presence_yesno,is there no evidence of any hypo- or hyperattenuations located in the liver?,yes,CT,abdomen,0.906,ok,yes,yes,yes,yes,yes
+train,887,presence_yesno,is there an abnormal lesion?,yes,MRI,head,0.995,ok,yes,yes,yes,yes,yes
+train,1126,attribute,what is this mass to the left of the patient?,the liver,CT,abdomen,0.893,ok,splenule,left breast,left kidney,left kidney,left kidney
+train,955,attribute,which plane is the image taken?,axial,CT,abdomen,0.944,ok,axial,axial,axial,axial,axial
+train,334,attribute,what does this represent?,hydropneumothorax,XRAY,chest,0.969,ok,pneumothorax,the number of patients with a specific condition,pleural effusion,mri sequences,a line of best fit
+train,1386,attribute,what part of the body is being imaged?,the abdomen,CT,abdomen,0.976,ok,abdomen,head,abdomen,head,abdomen
+train,1202,presence_yesno,can a diagnosis or impression be made in this plane?,yes,CT,head,0.999,ok,no,no,no,no,no
+train,921,attribute,what is seen in the right kidney?,cystic lesions,CT,abdomen,0.944,ok,hydronephrosis,cyst,a cyst,cyst,cyst
+train,1777,presence_yesno,are the airway walls thickened in the bases?,yes,XRAY,chest,0.992,ok,yes,yes,yes,yes,yes
+train,259,presence_yesno,is this picture abnormal?,yes,MRI,head,0.99,ok,yes,yes,yes,yes,yes
+test,78,other,the mass is found in which part of the pancreas?,the pancreatic head,CT,abdomen,0.891,ok,body,body,body,body,tail
+train,331,presence_yesno,are the kidneys in this image abnormal?,yes,CT,abdomen,0.985,ok,no,yes,no,yes,no
+train,867,count,how many ribs are superimposed on the lung fields?,12,XRAY,chest,0.992,ok,12,7,7,1,7
+train,433,presence_yesno,do the kidneys show a high level of contrast enhancement?,yes,CT,abdomen,0.721,ok,yes,yes,yes,yes,yes
+train,1475,location,where is the aorta located relative to the midline?,left,CT,abdomen,0.958,ok,left,left,left,right,left
+test,10,presence_yesno,is this an axial image?,yes,MRI,chest,0.522,unlabeled,yes,no,,no,yes
+train,1334,presence_yesno,can you appreciate hemorrhage in this image?,yes,MRI,head,0.977,ok,no,no,no,no,no
+train,734,presence_yesno,is there a pancreatic pseudocsyst?,no,CT,abdomen,0.93,ok,yes,yes,yes,yes,yes
+test,319,presence_yesno,is there any adenopathy?,no,XRAY,chest,0.985,ok,no,no,no,no,no
+train,1502,presence_yesno,is there fluid in the left lung?,yes,XRAY,chest,0.969,ok,yes,yes,yes,yes,no
+train,303,presence_yesno,is the pancreas edematous?,yes,CT,abdomen,0.978,ok,no,yes,no,yes,no
+test,196,presence_yesno,is there sign of a skull fracture?,no,CT,head,0.998,ok,no,no,no,no,no
+test,392,presence_yesno,is the image of the gastrointestinal system?,yes,CT,abdomen,0.944,ok,yes,yes,yes,yes,yes
+train,815,presence_yesno,is there infiltrate in the sinuses?,no,MRI,head,0.99,ok,no,yes,no,yes,no
+train,419,presence_yesno,is the heart contour a mirror image of normal?,yes,XRAY,chest,0.992,ok,no,no,no,no,yes
+train,1284,attribute,what is the widened mediastinum caused by?,mass,XRAY,chest,0.995,ok,aortic aneurysm,aortic aneurysm,aortic aneurysm,aortic aneurysm,aortic aneurysm
+train,672,attribute,what is going on with this patient?,sinusitis,MRI,head,0.99,ok,status post stroke,they are experiencing a flare of their condition,recurrent tumor,recurrence,they are experiencing a flare of their condition
+train,1415,presence_yesno,is the appendix seen in this image inflamed?,yes,CT,abdomen,0.976,ok,no,no,no,no,no
+train,959,attribute,what level is the abnormality located at?,t5,XRAY,chest,0.994,ok,mid-thorax,subplate,mid-thorax,t12,subcutaneous
+train,1233,presence_yesno,does the skull appear fractured?,no,CT,head,0.999,ok,no,no,no,no,no
+train,853,other,how would you describe the liver?,shrunken and nodular,CT,abdomen,0.985,ok,cirrhotic,cirrhotic,cirrhotic,cirrhotic,cirrhotic
+test,399,attribute,what abnormalities are in the lung apices?,nodular opacities,XRAY,chest,0.984,ok,nodules,nodules,nodules,nodules,nodules
+test,296,other,are the structures in the pancreas cystic or solid?,cystic,CT,abdomen,0.906,ok,solid,solid,solid,solid,solid
+train,1043,presence_yesno,is the duodenum edematous?,yes,CT,abdomen,0.955,ok,yes,yes,no,yes,no
+train,1246,presence_yesno,is the stomach wall thickened?,yes,CT,abdomen,0.93,ok,yes,yes,yes,yes,yes
+train,1290,attribute,what system is this pathology in?,gi,CT,abdomen,0.93,ok,gastrointestinal,cns,gastrointestinal,pi,linux
+train,738,presence_yesno,is the trachea deviated?,no,XRAY,chest,0.991,ok,no,yes,no,yes,yes
+train,197,presence_yesno,is the corpus callosum involved?,yes,CT,head,0.999,ok,no,no,no,no,yes
+train,1098,presence_yesno,is the medulla swollen?,yes,MRI,chest,0.522,unlabeled,no,no,,no,no
+test,204,presence_yesno,is there any abnormality in this image?,yes,MRI,head,0.974,ok,yes,no,yes,no,yes
+train,1006,location,where is the largest cystic lesion in the image?,left kidney,CT,abdomen,0.865,ok,right kidney,right lung,right kidney,right side,right lung
+test,422,presence_yesno,is the fat surrounding the pancreas normal?,no,CT,abdomen,0.978,ok,no,no,no,yes,no

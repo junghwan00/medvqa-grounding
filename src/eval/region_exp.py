@@ -86,6 +86,7 @@ for n, r in enumerate(todo.itertuples()):
             buf.append({'idx': int(r.idx), 'base_score': round(base, 3), 'pointing': pt, 'in_box': ib, 'area': ar, 'lift': lift, 'auc': auc})
     except Exception as e:
         print(f"[{n+1}/{len(todo)}] 실패(건너뜀): {type(e).__name__}: {e}", flush=True)
+        e = None; import gc, torch; gc.collect(); torch.cuda.empty_cache()
     if (n + 1) % 10 == 0 or n == len(todo) - 1:
         flush(); el = time.time() - start; print(f"[{n+1}/{len(todo)}] 경과 {el/60:.1f}분 / 예상 남은시간 {el/(n+1)*(len(todo)-n-1)/60:.1f}분", flush=True)
 flush(); print("끝! 저장:", OUT)

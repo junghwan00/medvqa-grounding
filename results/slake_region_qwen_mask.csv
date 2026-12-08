@@ -1,0 +1,164 @@
+idx,answer_hide_gt,answer_hide_r1,answer_hide_r2,answer_only_gt
+1000,small bowel,small bowel,small bowel,small bowel
+938,brain,brain,brain,The largest organ in the picture is the liver.
+379,right lower lung,left lower lung,left lower lung,right lung
+64,pneumonia,cardiomegaly,pneumonia,cardiomegaly
+711,right parietal lobe,right side,bilateral,right middle
+259,The liver,liver,liver,liver
+819,ischemic stroke,glioblastoma,glioblastoma,brain tumor
+216,liver,liver,liver,liver
+168,lung,liver,liver,liver
+574,left base,left,left,left area
+880,"The image is a CT scan of the pelvis, and the gray part on the right side of the image (which corresponds to the patient's left side) is the **left gluteal muscle",The gray part on the right side of the image is the liver.,The gray part on the right side of the image is the liver.,The gray part on the right side of the image is the spleen.
+594,yes,yes,yes,yes
+864,lung,lung,lung,lung
+414,yes,yes,yes,"Yes, cardiomegaly can be observed on the heart in this picture."
+283,spleen,The liver,The liver,liver
+801,hyperdense,hyperdense,hyperdense,hyperdense
+196,kidney,kidney,kidney,kidney
+948,esophagus,esophagus,esophagus,esophagus
+713,Yes,yes,yes,yes
+905,kidney,kidney,kidney,spleen
+249,heart,liver,liver,liver
+888,The kidney on the left side of the image (which corresponds to the patient's right side).,The two bean-shaped organs located on either side of the spine are the kidneys.,The two bean-shaped organs located on either side of the spine are the kidneys.,right
+189,yes,yes,yes,yes
+218,liver,liver,liver,liver
+930,liver,liver,liver,liver
+71,pneumonia,pneumonia,pneumonia,pneumonia
+940,hydrocephalus,hydrocephalus,edema,pneumonia
+549,yes,yes,yes,yes
+589,left base,left base,left base,right base
+817,right middle,right,right,center
+303,The liver,liver,liver,liver
+260,yes,yes,yes,yes
+592,pneumonia,pneumonia,pneumonia,pneumonia
+166,"The liver is located in the upper right quadrant of the abdomen, just below the diaphragm.","The liver is the large, grey organ occupying the upper right portion of the image (which corresponds to the patient's left side).","The liver is the large, grey organ located in the upper right quadrant of the abdomen, just below the diaphragm.","The liver is the large, grey, textured organ occupying the majority of the rectangular area in the center of the image."
+265,pancreatic pseudocyst,pancreatic pseudocyst,pancreatic pseudocyst,focal nodular hyperplasia
+800,edema,brain tumor,brain tumor,pneumonia
+149,"The liver is located in the upper right quadrant of the abdomen, which corresponds to the left side of the image in this axial CT scan.","The liver is the large, grey organ located on the left side of the image (which corresponds to the patient's right side) and occupies the upper-left quadrant of the abdominal cavity in this axial slice","The liver is the large, grey organ located on the left side of the image (which corresponds to the patient's right side) and superior to the right kidney.","The liver is the large, grey organ occupying the majority of the left side of the image."
+317,liver,liver,liver,liver
+872,no,yes,yes,no
+136,pneumonia,pneumonia,pneumonia,pneumonia
+277,yes,yes,yes,yes
+749,yes,yes,yes,yes
+206,liver,liver,liver,liver
+154,spleen,liver,liver,The organ on the left side of the image is the liver.
+785,right side weakness,"headache, nausea, vomiting, seizures, and focal neurological deficits.",headache,headache
+917,liver,liver,liver,liver
+865,0,0,0,0
+937,brain,brain,brain,liver
+750,Regular medical check-ups and managing risk factors like hypertension and diabetes can help prevent stroke or other neurological conditions affecting the brain.,"There is no known way to prevent the occurrence of this specific disease, as it appears to be a pathological condition (likely a tumor or abscess) rather than a preventable lifestyle-related disease.","There is no known way to prevent the occurrence of this specific disease, as it appears to be a pathological condition (likely a tumor or abscess) rather than a preventable lifestyle-related disease.","prevent the occurrence of the disease on the upper right lobe of brain in this image by maintaining a healthy lifestyle, including a balanced diet, regular exercise, and avoiding risk factors such as smoking and excessive"
+174,liver,The liver,liver,liver
+809,brain tumor,brain tumor,glioblastoma,brain tumor
+519,yes,yes,yes,no
+282,"The liver is located in the upper right quadrant of the abdomen, which corresponds to the right side of the image (patient's right).","The liver is the large, grey organ occupying the majority of the left side of the image (which corresponds to the patient's right side).","The liver is the large, grey organ occupying the majority of the left side of the image (which corresponds to the patient's right side).","The liver is the large, grey, organ-shaped structure occupying the majority of the left side of the image."
+747,left frontal lobe,The brain tumor is located in the right frontal lobe.,left frontal lobe,upper left
+144,yes,yes,yes,yes
+694,no,no,no,no
+182,lung,liver,liver,liver
+921,spleen,None of the organs in the picture belong to the lymphatic system.,None of the organs in the picture belong to the lymphatic system.,spleen
+352,pneumonia,pleural effusion,pneumonia,pneumonia
+774,Yes,Yes,"Yes, there is a large, hyperintense lesion visible in the left cerebral hemisphere, which appears to be an area of abnormality such as edema or a tumor.",yes
+42,yes,yes,yes,yes
+276,liver,liver,liver,liver
+696,stroke,The main cause of the disease on the upper left lobe of the brain in this picture is a tumor.,tumor,"The main cause of the disease on the upper left lobe of the brain in this picture is likely a tumor or mass lesion, which could be due to various factors such as genetic mutations, environmental exposures"
+514,right lower lobe,The left lower lobe,The right lower lobe,The pneumonia is located in the right lower lobe of the lung.
+211,left side,left upper quadrant,left upper quadrant,liver
+86,pneumonia,pneumonia,pneumonia,cardiomegaly
+384,yes,yes,yes,yes
+958,black,black,black,black
+703,multiple sclerosis,glioblastoma,stroke,brain tumor
+812,"There is no disease visible in the lower left lobe of the brain in this image, as that area is completely blacked out or missing.",Early detection and treatment of underlying conditions such as tumors or infections can help prevent the progression of brain diseases.,"Early detection and treatment of the underlying cause, such as a tumor or infection, can help prevent the progression of the disease.","Preventive measures include managing risk factors like hypertension, diabetes, and smoking, along with a healthy lifestyle and regular medical check-ups."
+935,brain,brain,brain,brain
+860,The colon is not visible in this image.,"The colon is located in the upper right quadrant of the abdomen, appearing as a dark, air-filled structure adjacent to the liver.","The colon is located in the upper right quadrant of the abdomen, appearing as a dark, air-filled structure adjacent to the liver.",lower right
+873,colon,colon,colon,colon
+247,left lung,left lung,left lung,left upper quadrant
+784,hypodense,The brain enhancing tumor is hyperdense.,The brain enhancing tumor is hyperdense.,hypodense
+484,left apical,left apical,left apical,right apical area
+304,yes,yes,yes,yes
+757,brain tumor,brain tumor,brain tumor,pneumonia
+783,brain tumor,brain tumor,brain tumor,pneumonia
+326,spleen,liver,liver,The gray part on the left of the image is the liver.
+246,"The liver is not visible in this image, as the scan is taken at the level of the heart and lungs.","The liver is the large, grey organ occupying the majority of the left side of the image (which corresponds to the patient's right side).","The liver is the large, grey organ occupying the upper left portion of the image (which corresponds to the patient's right side).","The liver is the large, grey, organ-shaped structure located in the upper left quadrant of the image."
+245,lung cancer,pneumonia,lung cancer,hepatocellular carcinoma
+125,liver,liver,liver,liver
+802,right side weakness or numbness,right side weakness,headache,headache
+161,no,yes,yes,yes
+810,gray,The brain enhancing tumor in this image is white.,The brain enhancing tumor in this image is white.,gray
+151,yes,yes,yes,no
+129,yes,yes,yes,yes
+409,The heart,The heart,The heart,The heart shadow is enlarged and occupies more than half of the thoracic width on the left side of the image.
+250,heart,liver,liver,liver
+397,pneumothorax,pneumonia,pneumonia,pneumonia
+43,no,yes,yes,yes
+1009,colon,colon,intestines,colon
+692,left side,right,right,center
+57,pneumonia,pneumonia,pneumonia,cardiomegaly
+324,liver,liver,liver,liver
+394,right lung,right lung,right lung,right lower lobe
+489,no,no,no,no
+1005,right,left,left,"[371,360,531,411]"
+116,pneumonia,pneumonia,pneumonia,pneumonia
+826,right parietal lobe,right temporal lobe,left frontal lobe,right
+889,The black part on the upper left of the image is the liver.,stomach,stomach,stomach
+126,yes,yes,yes,yes
+34,pneumonia,pneumonia,pneumonia,cardiomegaly
+579,yes,yes,yes,yes
+944,left,left,left,top
+224,yes,yes,yes,yes
+109,pneumonia,pneumonia,pneumonia,pneumonia
+722,no,"Yes, there is evidence of brain edema, indicated by the hyperintense (bright) area in the right frontal lobe, which suggests increased water content or swelling in that region.","Yes, there is a large area of hyperintensity in the right frontal lobe consistent with vasogenic edema surrounding a mass lesion.",yes
+193,"The liver is the large organ located in the upper right quadrant of the abdomen, which appears on the left side of the image.",The liver is the large organ occupying the majority of the left side of the image (which corresponds to the patient's right side).,The liver is the large organ occupying the majority of the left side of the image (which corresponds to the patient's right side).,"The liver is the large, grey, textured organ occupying the majority of the left side of the image."
+266,left kidney,right upper quadrant,left upper quadrant,left upper quadrant
+207,yes,yes,yes,yes
+995,small bowel,small bowel,small bowel,small bowel
+310,spleen,liver,liver,liver
+41,yes,"Yes, there is a large, hyperintense mass lesion visible in the spleen.","Yes, there is a large, hyperintense mass in the spleen.",yes
+867,lungs,lungs,lungs,lungs
+941,no,no,no,no
+210,The liver is the large organ visible on the right side of the image (which corresponds to the patient's left side).,"The liver is the large, grey, solid organ occupying the majority of the left side of the image (which corresponds to the patient's right side).","The liver is the large, grey, solid organ occupying the majority of the left side of the image (which corresponds to the patient's right side).",The liver is the large organ occupying the majority of the left side of the image.
+742,"The disease in the upper right lobe of the brain, which appears to be a lesion or abnormality, could potentially cause symptoms such as visual field deficits, memory problems, or motor control issues on","seizures, headache, and focal neurological deficits depending on the exact location and size of the lesion.","the disease is located in the right frontal lobe, which may cause symptoms such as personality changes, memory problems, or motor weakness on the left side of the body.",headache
+45,yes,yes,yes,yes
+893,right kidney,right kidney,right kidney,liver
+143,The liver,The liver,The liver,liver
+793,"The image provided is a grayscale MRI scan of a brain, but it does not show any visible pathology, disease, or abnormality on the left lobe or anywhere else. Therefore, no cause of",Glioblastoma,Glioblastoma,"The main cause of the disease on the left lobe of the brain in this picture is likely a tumor or mass lesion, which could be due to various factors such as genetic mutations, environmental exposures,"
+740,stroke,glioblastoma,Glioblastoma,glioblastoma
+197,spleen,liver,spleen,liver
+50,pneumonia,pneumonia,pneumonia,pneumonia
+252,heart,liver,liver,liver
+955,liver,lung,lung,lung
+852,right kidney,right kidney,right kidney,right kidney
+848,spleen,liver,spleen,liver
+192,liver tumor,hepatocellular carcinoma,hepatocellular carcinoma,hepatocellular carcinoma
+175,yes,yes,yes,yes
+790,left temporal lobe,right temporal lobe,right,right
+183,liver,liver,liver,liver
+883,small bowel,small bowel,small bowel,small bowel
+828,no,no,no,no
+913,"The stomach is located in the upper left quadrant of the abdomen, just below the diaphragm and to the left of the liver.","The stomach is located in the upper left quadrant of the abdomen, appearing as a large, air-filled structure with some fluid content, situated anterior to the spleen and lateral to the liver.","The stomach is located in the upper left quadrant of the abdomen, appearing as a large, air-filled structure with some fluid content, situated anterior to the spleen and lateral to the liver.",The stomach is in the center of the image.
+188,liver,liver,liver,liver
+180,"The liver is the large, grey organ located in the right upper quadrant of the abdomen, occupying the space to the right of the stomach and below the diaphragm.","The liver is the large, grey organ occupying the majority of the left side of the image (which corresponds to the patient's right side).","The liver is the large, grey organ occupying the majority of the left side of the image (which corresponds to the patient's right side).","The liver is the large, grey organ occupying the majority of the left side of the image."
+706,speech impairment,"weakness or numbness of the face, arm, and leg, especially on the right side of the body.","weakness or numbness of the face, arm, and leg on the right side of the body.",headache
+474,no,no,no,no
+412,pneumonia,pneumonia,pneumonia,cardiomegaly
+792,yes,Yes,Yes,no
+959,esophagus,esophagus,esophagus,esophagus
+354,yes,yes,yes,"Yes, atelectasis can be observed in the upper right lung in this picture."
+399,yes,yes,yes,yes
+167,yes,yes,yes,no
+469,left lung,left,left,apical
+946,yes,yes,yes,no
+949,0,two,2,two
+202,liver,liver,liver,liver
+269,spleen,The gray part on the left side of the image is the liver.,liver,liver
+892,The left kidney is not visible in this image because it has been obscured by a black box.,The left kidney is gray.,The left kidney is gray.,gray
+547,pneumonia,pneumonia,pneumonia,pneumonia
+349,right lung,right lung base,right lung base,right lung base
+544,right lung,right lung,right lung,right lower lung
+194,left upper quadrant,left upper quadrant,left upper quadrant,left upper quadrant
+152,liver,liver,liver,liver
+79,pneumonia,pneumonia,pneumonia,cardiomegaly
+738,left frontal lobe,The brain tumor is located in the left frontal lobe.,The brain tumor is located in the left frontal lobe.,top left
+318,yes,yes,yes,yes
+798,right-center,right,right,center
+240,no,yes,yes,yes

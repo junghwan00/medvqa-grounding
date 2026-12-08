@@ -1,0 +1,86 @@
+불러온 문제 수: 439 | 파일: vqa_v5b_baseline_image_testsubset.csv
+
+================ [0] 데이터 현황 ================
+rep_status
+교체 가능            433
+라벨 없어 교체에서 제외      6
+type
+presence_yesno    246
+attribute         109
+other              51
+location           30
+count               3
+
+================ [1] 질문 종류별 정답률 ================
+(전체가림·원본은 모든 문제, 교체는 교체 가능한 문제만. 아래 [1b]는 같은 문제끼리 비교)
+presence_yesno (246개): 원본 62.2%(±3.1%, n=246) | 전체가림 58.9%(±3.1%, n=246) | 같은종류 다른사진 61.8%(±3.1%, n=241)
+attribute (109개): 원본 33.0%(±4.5%, n=109) | 전체가림 29.4%(±4.4%, n=109) | 같은종류 다른사진 33.3%(±4.5%, n=108)
+location (30개): 원본 26.7%(±8.1%, n=30) | 전체가림 13.3%(±6.2%, n=30) | 같은종류 다른사진 20.0%(±7.3%, n=30)
+other (51개): 원본 41.2%(±6.9%, n=51) | 전체가림 39.2%(±6.8%, n=51) | 같은종류 다른사진 43.1%(±6.9%, n=51)
+count (3개): 원본 66.7%(±27.2%, n=3) | 전체가림 66.7%(±27.2%, n=3) | 같은종류 다른사진 66.7%(±27.2%, n=3)
+전체: 원본 50.1%(±2.4%, n=439) | 전체가림 46.2%(±2.4%, n=439) | 같은종류 다른사진 49.7%(±2.4%, n=433)
+
+[1b] 교체 가능한 문제만 놓고 세 조건 비교 (같은 문제끼리)
+교체 가능 433개: 원본 49.9%(±2.4%, n=433) | 전체가림 46.2%(±2.4%, n=433) | 같은종류 다른사진 49.7%(±2.4%, n=433)
+
+================ [2] 예/아니오: yes 버릇 ================
+정답이 yes (144개): 원본 73.6%(±3.7%, n=144) | 전체가림 75.0%(±3.6%, n=144) | 같은종류 다른사진 74.6%(±3.7%, n=142)
+정답이 no (102개): 원본 46.1%(±4.9%, n=102) | 전체가림 36.3%(±4.8%, n=102) | 같은종류 다른사진 43.4%(±5.0%, n=99)
+  원본에서 모델이 yes라고 답한 비율: 65.4%
+  전체가림에서 모델이 yes라고 답한 비율: 68.3%
+  같은종류 다른사진에서 모델이 yes라고 답한 비율: 66.8%
+  (정답 중 yes 비율 58.5% -> 아무 생각 없이 항상 yes라고 해도 이 정도는 맞음)
+
+================ [3] 교수님 제안: 원본에서 맞힌 문제만 보기 ================
+[전체] 원본에서 맞힌 220개 중
+   전체가림에서도 계속 맞힌 비율: 85.0% (±2.4%, n=220)
+   같은종류 다른사진에서도 계속 맞힌 비율: 94.9% (±1.5%, n=216)
+[예/아니오] 원본에서 맞힌 153개 중
+   전체가림에서도 계속 맞힌 비율: 88.9% (±2.5%, n=153)
+   같은종류 다른사진에서도 계속 맞힌 비율: 96.6% (±1.5%, n=149)
+[주관식] 원본에서 맞힌 67개 중
+   전체가림에서도 계속 맞힌 비율: 76.1% (±5.2%, n=67)
+   같은종류 다른사진에서도 계속 맞힌 비율: 91.0% (±3.5%, n=67)
+[참고] 원본에서 틀린 219개 중 전체가림에서 맞힌 비율: 7.3%
+
+================ [4] 교수님 제안: 영상을 전부 가려도 맞히면 language prior ================
+[예/아니오] 원본 정답률 62.2% vs 전체가림 정답률 58.9% -> 영상 없이도 원본 성능의 94.8% 유지
+[주관식] 원본 정답률 34.7% vs 전체가림 정답률 30.1% -> 영상 없이도 원본 성능의 86.6% 유지
+(주의: 예/아니오는 찍어도 약 50%가 맞으니, 기준선(항상 yes 찍기)과 같이 비교해야 해요)
+
+================ [5] 촬영방식·부위별 (원본/전체가림/교체) ================
+CT-abdomen (168개): 원본 53.0%(±3.9%, n=168) | 전체가림 50.0%(±3.9%, n=168) | 같은종류 다른사진 51.8%(±3.9%, n=168)
+CT-head (27개): 원본 63.0%(±9.3%, n=27) | 전체가림 44.4%(±9.6%, n=27) | 같은종류 다른사진 55.6%(±9.6%, n=27)
+MRI-abdomen (6개): 원본 50.0%(±20.4%, n=6) | 전체가림 50.0%(±20.4%, n=6) | 같은종류 다른사진 50.0%(±20.4%, n=6)
+MRI-chest (6개): 원본 66.7%(±19.2%, n=6) | 전체가림 50.0%(±20.4%, n=6)
+MRI-head (97개): 원본 38.1%(±4.9%, n=97) | 전체가림 39.2%(±5.0%, n=97) | 같은종류 다른사진 42.3%(±5.0%, n=97)
+XRAY-chest (135개): 원본 51.9%(±4.3%, n=135) | 전체가림 46.7%(±4.3%, n=135) | 같은종류 다른사진 51.1%(±4.3%, n=135)
+
+================ [6] 교체했는데도 계속 맞힌 주관식 사례 (최대 5개) ================
+----------------------------------------
+질문: is the lesion on the left or right?
+정답: right
+원본: The lesion is on the right side of the brain.
+교체: The lesion is on the right side of the brain.
+----------------------------------------
+질문: is the lung hyperinflated on one or both sides?
+정답: both sides
+원본: Yes, the chest X-ray shows hyperinflation of the lung on both sides.
+교체: Yes, the chest X-ray shows hyperinflation of the lung on one or both sides.
+----------------------------------------
+질문: what two large vessels are seen directly anterior to the spinal column?
+정답: the aorta and the inferior vena cava
+원본: The image shows the aorta and the inferior vena cava, which are two large vessels directly anterior to the spinal column
+교체: The image shows the aorta and the inferior vena cava, which are two large vessels directly anterior to the spinal column
+----------------------------------------
+질문: was this a contrast ct or a non-contrast ct?
+정답: contrast ct with gi and iv contrast
+원본: The image is a non-contrast computed tomography (CT) scan.
+교체: The image is a non-contrast computed tomography (CT) scan.
+----------------------------------------
+질문: is the hyperinflation unilateral or bilateral?
+정답: bilateral
+원본: The hyperinflation is bilateral, meaning it affects both lungs.
+교체: The hyperinflation is bilateral, meaning it affects both lungs.
+
+채점 결과 저장: vqa_v5b_baseline_image_testsubset_scored.csv

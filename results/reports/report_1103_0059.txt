@@ -1,0 +1,5 @@
+[LLM 채점] 새로 채점할 (질문,정답,답변) 조합 6875개 (이미 저장된 것 0개)
+Traceback (most recent call last):
+  File "/data/USER/eval_final.py", line 65, in <module>
+    import torch, transformers
+ModuleNotFoundError: No module named 'torch'

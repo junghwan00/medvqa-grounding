@@ -8,12 +8,12 @@ from transformers import AutoProcessor
 
 USER = os.environ.get('USER', 'user')
 OUTDIR = os.environ.get('OUTDIR', f"/data/{USER}")
-LIMIT = int(sys.argv[1]) if len(sys.argv) > 1 else None          # 예: 40 -> 테스트용 40문제만
+LIMIT = int(sys.argv[1]) if len(sys.argv) > 1 else None
 MODEL_ID = os.environ.get("MODEL", "Qwen/Qwen3.5-4B")
 TAG = MODEL_ID.split("/")[-1].lower().replace(".", "")
 OUT = f"{OUTDIR}/vqa_v5b_{TAG}_test.csv" if LIMIT else f"{OUTDIR}/vqa_v5b_{TAG}_results.csv"
 CONF_MIN = float(os.environ.get('CONF_MIN', '0.5'))
-LABELS = f"{OUTDIR}/vqa_v5b_image_labels.csv"                     # LLaVA-Med 실험 때 CLIP으로 만든 이름표를 그대로 재사용
+LABELS = f"{OUTDIR}/vqa_v5b_image_labels.csv"
 
 print("데이터셋 로딩 중...")
 ds = load_dataset("flaviagiammarino/vqa-rad")
@@ -38,9 +38,8 @@ for split in ds.keys():
         first_pos.setdefault(h, (split, i))
 print(f"전체 문제 {len(items)}개 | 고유 이미지 {len(first_pos)}장")
 
-# ---------- 이름표와 대표 이미지: LLaVA-Med 실험과 똑같이 ----------
 if not os.path.exists(LABELS):
-    sys.exit(f"이름표 파일이 없습니다: {LABELS}  (먼저 run_pilot_v5b.py 를 한 번 돌려야 만들어져요)")
+    sys.exit(f"이름표 파일이 없습니다: {LABELS}")
 lab = pd.read_csv(LABELS)
 label_of = dict(zip(lab['hash'], lab['label']))
 conf_of = dict(zip(lab['hash'], lab['conf']))
@@ -58,7 +57,6 @@ for c, h in rep_of.items():
     print(f"  {c}: 확신도 {conf_of[h]:.2f}")
 print("  (대표를 못 정한 이름표 -> 교체 안 함:", [c for c in cls_names if c not in rep_of], ")")
 
-# ---------- 모델 (Qwen 계열) ----------
 print("\n모델 로딩 중:", MODEL_ID)
 processor = AutoProcessor.from_pretrained(MODEL_ID)
 cls = getattr(transformers, "AutoModelForMultimodalLM", None) or getattr(transformers, "AutoModelForImageTextToText")
@@ -85,7 +83,6 @@ def ask_model(image, question):
 def full_mask(img):
     return Image.new('RGB', img.size, (0, 0, 0))
 
-# ---------- 실험 (LLaVA-Med 때와 같은 무작위 순서, 중간 저장, 이어하기 가능) ----------
 order = list(range(len(items)))
 random.Random(0).shuffle(order)
 if LIMIT: order = order[:LIMIT]
