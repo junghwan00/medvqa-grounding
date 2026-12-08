@@ -60,9 +60,10 @@ src/
   eval/       평가 (파인튜닝 없는 모델): VQA-RAD, SLAKE, 영역 가림, 채점
   train/      LoRA 파인튜닝: 일반, 방법 1·2, 합친 학습, SLAKE 단독
   analysis/   결과 CSV 요약 (신뢰구간, 쌍체 부트스트랩, 질문만 분석)
+  tools/      보조 분석 스크립트
 slurm/        세라프(Slurm) 제출 스크립트
-results/      채점 검증 자료
-docs/         최종 보고서 초안, 발표자료, 마지막 실험 결과정리 (PDF)
+results/      문항별 결과 CSV, 실험 보고서(reports/), 채점 검증 자료
+docs/         최종 보고서 초안, 발표자료, 마지막 실험 결과정리 (PDF), 패키지 버전(environment_freeze.txt)
 ```
 
 | 파일 | 역할 |
@@ -77,18 +78,21 @@ docs/         최종 보고서 초안, 발표자료, 마지막 실험 결과정�
 | `src/eval/region_exp.py` | 영역 가림(정답 박스 / 같은 크기 무작위 박스 / 박스만 남김)과 중요도 지도(occlusion) 실험 |
 | `src/eval/region_eval.py` | 영역 실험 요약: 정확도, 포인팅·lift, 맞힌/틀린 문항 비교 |
 | `src/eval/inspect_slake.py` | SLAKE 폴더 구조와 박스 정보 확인 (읽기만 함) |
+| `src/eval/cd.py`, `cd_sum.py` | 디코딩 개선(contrastive decoding, α=0.5·1.0·2.0)과 결과 요약 (보고서 4.11절) |
 | `src/train/ft_llavamed.py` | 일반 LoRA 파인튜닝 (VQA-RAD) |
 | `src/train/ft_debias*.py` | 방법 1·2 (VQA-RAD 단독) |
 | `src/train/ft_merged.py` | 두 데이터 합친 학습 (초기 버전), `analysis/ft_merged_report.py`로 요약 |
+| `src/train/ft_reweight.py` | 방법 2(비중 조절) 관련 학습 스크립트 |
 | `src/train/ft_merged2.py` | 합친 학습, 방법 1(`DEBIAS=1`), 방법 2(`REWEIGHT=open`), SLAKE 단독(`USE_RAD=0`) |
 | `src/analysis/analyze_m2.py` | 마지막 실험 요약표와 일반 대비 차이 |
 | `src/analysis/analyze_blind_slake.py` | 질문만으로 맞히는 문항 분석 |
 | `src/analysis/audit_agree.py` | 채점 방식과 Claude 채점의 일치 |
+| `src/tools/` | 보조 분석: `pair.py`, `pair2.py`(같은 문항 쌍체 비교), `thr.py`(채점 기준 민감도, `results/reports/thr_report_*`), `filter_cat.py`(질문 유형별 필터) |
 
 ## 환경
 
 - 경희대학교 GPU 클러스터(세라프), Slurm, GPU 1장
-- Python 3, PyTorch, Hugging Face `transformers`, `datasets`, `pandas`, `numpy`, `Pillow` (`requirements.txt`)
+- Python 3, PyTorch, Hugging Face `transformers`, `datasets`, `pandas`, `numpy`, `Pillow` (`requirements.txt`). 실험 당시의 정확한 패키지 버전은 `docs/environment_freeze.txt`
 - 학습: LoRA (r=16, α=32, q/k/v/o), 학습률 1e-4, 그래디언트 누적 8, fp16, gradient checkpointing, 200샘플마다 체크포인트, 선형 학습률 감소
 
 ## 재현 방법
@@ -119,6 +123,21 @@ python analyze_m2.py                             # 결과 요약
 ```
 
 일반 학습(`DEBIAS=0`, `REWEIGHT` 없음, `USE_RAD=1`)은 이전의 합친 학습과 같은 설정이며, 같은 모델을 모든 조건에서 다시 평가했을 때 기존 수치가 그대로 재현되었습니다.
+
+## 결과 파일 (`results/`)
+
+| 파일 이름 | 내용 |
+|---|---|
+| `vqa_pilot_results*.csv`, `vqa_v5_results.csv`, `vqa_v5b_results*.csv`, `vqa_v5b_qwen35-4b_results*.csv` | 초기 파일럿과 VQA-RAD 파인튜닝 전 평가 (두 모델) |
+| `vqa_cf_extra_results.csv` | 조각 섞기·질문만 조건 추가 평가 |
+| `vqa_v5b_llavamed_ft_image_*` | VQA-RAD 단독 파인튜닝 (일반 시드 0·1·2·10~12, 방법 1 `debias`, 방법 2 `rw`·`rwopen`) |
+| `vqa_cd_a*_results.csv` | 디코딩 개선 (α = 0.5, 1.0, 2.0) |
+| `slake_llava_results.csv`, `slake_qwen_results.csv` | SLAKE 파인튜닝 없는 평가 |
+| `slake_blind_analysis.csv`, `slake_train_qonly.csv`, `qonly_p_image.csv` | 질문만 분석, 방법 2에 쓴 질문만 응답 |
+| `slake_region_*.csv`, `slake_summary.csv`, `slake_breakdown.csv` | 영역 가림, 중요도 지도, 요약 |
+| `*_ft_merged*`, `*_ft_slakeonly*` | 합친 학습, 마지막 실험(`debias` = 방법 1, `rwopen` = 방법 2, `slakeonly` = SLAKE 단독, `e2` = 2에폭) |
+| `reports/` | 각 실험의 요약 출력 텍스트 |
+| `open_audit_claude_grading.csv` | 주관식 채점 일치 검증 (200개) |
 
 ## 데이터와 모델 출처
 
