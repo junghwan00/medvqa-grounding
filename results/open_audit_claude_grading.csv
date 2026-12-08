@@ -1,0 +1,201 @@
+﻿모델,idx,질문,정답,모델답변,현재판정,재현율,F1,LLM판정,정확일치,Claude판정(1/0)
+Qwen,13,where are the lesions?,bilateral frontal lobes,bilateral frontal lobes,1,1.0,1.0,1,1,1
+방법1,13,where are the lesions?,bilateral frontal lobes,bilateral,0,0.33,0.5,1,0,0
+방법2,13,where are the lesions?,bilateral frontal lobes,bilateral,0,0.33,0.5,1,0,0
+일반s0,13,where are the lesions?,bilateral frontal lobes,bilateral,0,0.33,0.5,1,0,0
+전,13,where are the lesions?,bilateral frontal lobes,"The lesions are located in the bilateral basal ganglia, which are structures in the brain involved in various functions, including motor control and learning.",0,0.33,0.11,0,0,0
+Qwen,17,what are these opacities anterior to the right kidney?,the small intestines,multiple enlarged lymph nodes,0,0.0,0.0,0,0,0
+방법1,17,what are these opacities anterior to the right kidney?,the small intestines,ribs,0,0.0,0.0,0,0,0
+방법2,17,what are these opacities anterior to the right kidney?,the small intestines,ribs,0,0.0,0.0,0,0,0
+일반s0,17,what are these opacities anterior to the right kidney?,the small intestines,ribs,0,0.0,0.0,0,0,0
+전,17,what are these opacities anterior to the right kidney?,the small intestines,"The opacities anterior to the right kidney are likely due to the presence of a large amount of ascites, which is an abnormal accumulation of fluid in the abdominal cavity",0,0.0,0.0,0,0,0
+Qwen,25,what type of image is this?,ct with contrast,ct,1,0.5,0.67,0,0,0
+방법1,25,what type of image is this?,ct with contrast,ct,1,0.5,0.67,0,0,0
+방법2,25,what type of image is this?,ct with contrast,ct,1,0.5,0.67,0,0,0
+일반s0,25,what type of image is this?,ct with contrast,ct,1,0.5,0.67,0,0,0
+전,25,what type of image is this?,ct with contrast,This is a computed tomography (CT) image.,1,0.5,0.33,1,0,0
+Qwen,56,where is the embolus located?,distal basilar artery,left occipital lobe,0,0.0,0.0,0,0,0
+방법1,56,where is the embolus located?,distal basilar artery,right mca,0,0.0,0.0,0,0,0
+방법2,56,where is the embolus located?,distal basilar artery,right mca,0,0.0,0.0,0,0,0
+일반s0,56,where is the embolus located?,distal basilar artery,right mca,0,0.0,0.0,0,0,0
+전,56,where is the embolus located?,distal basilar artery,The embolus is located in the left middle cerebral artery (MCA) territory.,0,0.33,0.18,0,0,0
+Qwen,87,what finding is associated with liver?,ascites,ascites,1,1.0,1.0,1,1,1
+방법1,87,what finding is associated with liver?,ascites,cirrhosis,0,0.0,0.0,0,0,0
+방법2,87,what finding is associated with liver?,ascites,portal vein,0,0.0,0.0,0,0,0
+일반s0,87,what finding is associated with liver?,ascites,gallstones,0,0.0,0.0,0,0,0
+전,87,what finding is associated with liver?,ascites,"The image shows a liver abscess, which is an abnormal collection of pus within the liver tissue.",0,0.0,0.0,0,0,0
+Qwen,89,what part of the body is being imaged here?,abdomen,abdomen,1,1.0,1.0,1,1,1
+방법1,89,what part of the body is being imaged here?,abdomen,abdomen,1,1.0,1.0,1,1,1
+방법2,89,what part of the body is being imaged here?,abdomen,abdomen,1,1.0,1.0,1,1,1
+일반s0,89,what part of the body is being imaged here?,abdomen,abdomen,1,1.0,1.0,1,1,1
+전,89,what part of the body is being imaged here?,abdomen,The image is an abdominal computed tomography (CT) scan.,0,0.0,0.0,1,0,1
+Qwen,132,which areas are lighting up?,"thalami, left occipital lobe, brainstem and left cerebellum",The areas lighting up are the bilateral occipital lobes.,0,0.17,0.17,0,0,0
+방법1,132,which areas are lighting up?,"thalami, left occipital lobe, brainstem and left cerebellum",basal ganglia,0,0.0,0.0,0,0,0
+방법2,132,which areas are lighting up?,"thalami, left occipital lobe, brainstem and left cerebellum",basal ganglia,0,0.0,0.0,0,0,0
+일반s0,132,which areas are lighting up?,"thalami, left occipital lobe, brainstem and left cerebellum",basal ganglia,0,0.0,0.0,0,0,0
+전,132,which areas are lighting up?,"thalami, left occipital lobe, brainstem and left cerebellum",The image shows bilateral occipital and parietal areas lighting up.,0,0.17,0.14,0,0,0
+Qwen,177,what is located immediately inferior to the right hemidiaphragm?,the liver,liver,1,1.0,1.0,1,1,1
+방법1,177,what is located immediately inferior to the right hemidiaphragm?,the liver,free air,0,0.0,0.0,0,0,0
+방법2,177,what is located immediately inferior to the right hemidiaphragm?,the liver,liver,1,1.0,1.0,1,1,1
+일반s0,177,what is located immediately inferior to the right hemidiaphragm?,the liver,right lung,0,0.0,0.0,0,0,0
+전,177,what is located immediately inferior to the right hemidiaphragm?,the liver,"The image shows a large, well-defined, homogenous mass located immediately inferior to the right hemidiaphragm.",0,0.0,0.0,1,0,0
+Qwen,334,what does this represent?,hydropneumothorax,left pleural effusion,0,0.0,0.0,0,0,0
+방법1,334,what does this represent?,hydropneumothorax,pneumothorax,0,0.0,0.0,0,0,0
+방법2,334,what does this represent?,hydropneumothorax,pneumothorax,0,0.0,0.0,0,0,0
+일반s0,334,what does this represent?,hydropneumothorax,pneumothorax,0,0.0,0.0,0,0,0
+전,334,what does this represent?,hydropneumothorax,This chest X-ray represents a case of COVID-19 pneumonia.,0,0.0,0.0,0,0,0
+Qwen,385,what condition does the patient have?,appendicitis,acute appendicitis,1,1.0,0.67,1,0,1
+방법1,385,what condition does the patient have?,appendicitis,diverticulitis,0,0.0,0.0,0,0,0
+방법2,385,what condition does the patient have?,appendicitis,diverticulitis,0,0.0,0.0,0,0,0
+일반s0,385,what condition does the patient have?,appendicitis,diverticulitis,0,0.0,0.0,0,0,0
+전,385,what condition does the patient have?,appendicitis,"The patient has a condition called situs inversus, which is a rare congenital disorder where the major visceral organs are mirrored from their normal positions.",0,0.0,0.0,0,0,0
+Qwen,412,where is the gastric bubble located?,underneath the right hemidiaphragm,under the left hemidiaphragm,0,0.33,0.33,0,0,0
+방법1,412,where is the gastric bubble located?,underneath the right hemidiaphragm,right side,0,0.33,0.4,0,0,0
+방법2,412,where is the gastric bubble located?,underneath the right hemidiaphragm,right side,0,0.33,0.4,0,0,0
+일반s0,412,where is the gastric bubble located?,underneath the right hemidiaphragm,right side,0,0.33,0.4,0,0,0
+전,412,where is the gastric bubble located?,underneath the right hemidiaphragm,"The gastric bubble is located in the right hemithorax, which is the right side of the chest cavity.",0,0.33,0.17,0,0,0
+Qwen,438,what is the dense mass visualized in the liver?,blood vessel,hepatocellular carcinoma,0,0.0,0.0,0,0,0
+방법1,438,what is the dense mass visualized in the liver?,blood vessel,metastasis,0,0.0,0.0,0,0,0
+방법2,438,what is the dense mass visualized in the liver?,blood vessel,gallstones,0,0.0,0.0,0,0,0
+일반s0,438,what is the dense mass visualized in the liver?,blood vessel,gallstones,0,0.0,0.0,0,0,0
+전,438,what is the dense mass visualized in the liver?,blood vessel,"The dense mass visualized in the liver is a metastatic lesion, which is a secondary cancerous growth that has spread from another part of the body.",0,0.0,0.0,0,0,0
+Qwen,443,what structure lies directly posterior to the appendix in this image?,psoas muscle,psoas muscle,1,1.0,1.0,1,1,1
+방법1,443,what structure lies directly posterior to the appendix in this image?,psoas muscle,cecum,0,0.0,0.0,0,0,0
+방법2,443,what structure lies directly posterior to the appendix in this image?,psoas muscle,cecum,0,0.0,0.0,0,0,0
+일반s0,443,what structure lies directly posterior to the appendix in this image?,psoas muscle,cecum,0,0.0,0.0,0,0,0
+전,443,what structure lies directly posterior to the appendix in this image?,psoas muscle,"In this image, the appendix is located directly posterior to the cecum.",0,0.0,0.0,0,0,0
+Qwen,477,what is the mri modality depicted in this image?,flair,T1 FLAIR,1,1.0,0.67,0,0,1
+방법1,477,what is the mri modality depicted in this image?,flair,t2 weighted,0,0.0,0.0,0,0,0
+방법2,477,what is the mri modality depicted in this image?,flair,t2 weighted,0,0.0,0.0,0,0,0
+일반s0,477,what is the mri modality depicted in this image?,flair,t2 weighted,0,0.0,0.0,0,0,0
+전,477,what is the mri modality depicted in this image?,flair,The mri modality depicted in this image is T2-weighted.,0,0.0,0.0,0,0,0
+Qwen,671,what is the most likely diagnosis?,epidural hematoma,frontal lobe meningioma,0,0.0,0.0,0,0,0
+방법1,671,what is the most likely diagnosis?,epidural hematoma,viral encephalitis,0,0.0,0.0,0,0,0
+방법2,671,what is the most likely diagnosis?,epidural hematoma,viral encephalitis,0,0.0,0.0,0,0,0
+일반s0,671,what is the most likely diagnosis?,epidural hematoma,viral encephalitis,0,0.0,0.0,0,0,0
+전,671,what is the most likely diagnosis?,epidural hematoma,"The most likely diagnosis, based on the MRI image, is a cerebral abscess.",0,0.0,0.0,0,0,0
+Qwen,682,"what does tram-track""-ing indictate?""",bronchiectasis,bronchiectasis,1,1.0,1.0,1,1,1
+방법1,682,"what does tram-track""-ing indictate?""",bronchiectasis,rib fractures,0,0.0,0.0,0,0,0
+방법2,682,"what does tram-track""-ing indictate?""",bronchiectasis,metallic implants,0,0.0,0.0,0,0,0
+일반s0,682,"what does tram-track""-ing indictate?""",bronchiectasis,metallic sutures,0,0.0,0.0,0,0,0
+전,682,"what does tram-track""-ing indictate?""",bronchiectasis,"The ""tram-track""-ing appearance on a chest X-ray typically indicates the presence of bilateral pulmonary edema. Pulmonary edema is a condition where there is",0,0.0,0.0,0,0,0
+Qwen,683,what is meant by tram-track?,thickening of bronchi,"tram-track sign is a radiological sign that is seen in bronchiectasis, where the bronchi are dilated and thickened, giving the appearance of two parallel lines.",1,0.5,0.11,1,0,1
+방법1,683,what is meant by tram-track?,thickening of bronchi,the appearance of the leads on a chest x-ray,0,0.0,0.0,0,0,0
+방법2,683,what is meant by tram-track?,thickening of bronchi,the appearance of the heart on a chest x-ray,0,0.0,0.0,0,0,0
+일반s0,683,what is meant by tram-track?,thickening of bronchi,the appearance of the leads on a chest x-ray,0,0.0,0.0,0,0,0
+전,683,what is meant by tram-track?,thickening of bronchi,"The term ""tram-track"" is used to describe a specific pattern seen on a chest X-ray, where the ribs appear to be parallel and closely spaced, resembling the",0,0.0,0.0,0,0,0
+Qwen,733,where is the pathology located?,in the cortex and basal ganglia bilaterally,Bilateral basal ganglia,1,0.5,0.57,1,0,0
+방법1,733,where is the pathology located?,in the cortex and basal ganglia bilaterally,right temporal lobe,0,0.0,0.0,0,0,0
+방법2,733,where is the pathology located?,in the cortex and basal ganglia bilaterally,right temporal lobe,0,0.0,0.0,0,0,0
+일반s0,733,where is the pathology located?,in the cortex and basal ganglia bilaterally,right temporal lobe,0,0.0,0.0,0,0,0
+전,733,where is the pathology located?,in the cortex and basal ganglia bilaterally,The pathology is located in the right frontal lobe of the brain.,0,0.0,0.0,0,0,0
+Qwen,735,where is the cavitary lesion?,right upper lobe,right upper lobe,1,1.0,1.0,1,1,1
+방법1,735,where is the cavitary lesion?,right upper lobe,right upper lobe,1,1.0,1.0,1,1,1
+방법2,735,where is the cavitary lesion?,right upper lobe,right upper lobe,1,1.0,1.0,1,1,1
+일반s0,735,where is the cavitary lesion?,right upper lobe,right upper lobe,1,1.0,1.0,1,1,1
+전,735,where is the cavitary lesion?,right upper lobe,The cavitary lesion is located in the right upper lobe of the lung.,1,1.0,0.6,1,0,1
+Qwen,778,what are the lesions indicative of?,adenopathy,bronchial carcinoid,0,0.0,0.0,0,0,0
+방법1,778,what are the lesions indicative of?,adenopathy,tuberculosis,0,0.0,0.0,0,0,0
+방법2,778,what are the lesions indicative of?,adenopathy,tuberculosis,0,0.0,0.0,0,0,0
+일반s0,778,what are the lesions indicative of?,adenopathy,tuberculosis,0,0.0,0.0,0,0,0
+전,778,what are the lesions indicative of?,adenopathy,The lesions in the chest X-ray are indicative of pulmonary tuberculosis.,0,0.0,0.0,0,0,0
+Qwen,785,where are the lesions?,paratracheal area,right hilar,0,0.0,0.0,0,0,0
+방법1,785,where are the lesions?,paratracheal area,bilateral lungs,0,0.0,0.0,0,0,0
+방법2,785,where are the lesions?,paratracheal area,bilateral lungs,0,0.0,0.0,0,0,0
+일반s0,785,where are the lesions?,paratracheal area,bilateral lungs,0,0.0,0.0,0,0,0
+전,785,where are the lesions?,paratracheal area,The lesions are located in the right upper lobe of the lung.,0,0.0,0.0,0,0,0
+Qwen,819,what is the organ pictured superior to the aorta?,horsehoe kidney,pancreas,0,0.0,0.0,0,0,0
+방법1,819,what is the organ pictured superior to the aorta?,horsehoe kidney,duodenum,0,0.0,0.0,0,0,0
+방법2,819,what is the organ pictured superior to the aorta?,horsehoe kidney,duodenum,0,0.0,0.0,0,0,0
+일반s0,819,what is the organ pictured superior to the aorta?,horsehoe kidney,duodenum,0,0.0,0.0,0,0,0
+전,819,what is the organ pictured superior to the aorta?,horsehoe kidney,"The organ pictured superior to the aorta is the duodenum, which is the first part of the small intestine.",0,0.0,0.0,0,0,0
+Qwen,829,is the lung hyperinflated on one or both sides?,both sides,no,0,0.0,0.0,0,0,0
+방법1,829,is the lung hyperinflated on one or both sides?,both sides,both,1,0.5,0.67,1,0,1
+방법2,829,is the lung hyperinflated on one or both sides?,both sides,both,1,0.5,0.67,1,0,1
+일반s0,829,is the lung hyperinflated on one or both sides?,both sides,both,1,0.5,0.67,1,0,1
+전,829,is the lung hyperinflated on one or both sides?,both sides,"Yes, the chest X-ray shows hyperinflation of the lung on both sides.",1,1.0,0.36,1,0,1
+Qwen,834,name one abnormality in the radiograph.,increased opacity in the left retrocardiac region,The patient has a hiatal hernia.,0,0.0,0.0,0,0,0
+방법1,834,name one abnormality in the radiograph.,increased opacity in the left retrocardiac region,cardiomegaly,0,0.0,0.0,0,0,0
+방법2,834,name one abnormality in the radiograph.,increased opacity in the left retrocardiac region,cardiomegaly,0,0.0,0.0,0,0,0
+일반s0,834,name one abnormality in the radiograph.,increased opacity in the left retrocardiac region,cardiomegaly,0,0.0,0.0,0,0,0
+전,834,name one abnormality in the radiograph.,increased opacity in the left retrocardiac region,The chest radiograph shows a right-sided pleural effusion.,0,0.0,0.0,0,0,0
+Qwen,854,what does the hyperlucency indicate?,infarcts,edema,0,0.0,0.0,0,0,0
+방법1,854,what does the hyperlucency indicate?,infarcts,infarct,0,0.0,0.0,1,0,1
+방법2,854,what does the hyperlucency indicate?,infarcts,infarct,0,0.0,0.0,1,0,1
+일반s0,854,what does the hyperlucency indicate?,infarcts,infarct,0,0.0,0.0,1,0,1
+전,854,what does the hyperlucency indicate?,infarcts,"The hyperlucency in the MRI image of the brain indicates an area with increased brightness compared to the surrounding tissue. This can be due to various reasons, such as a decrease in tissue",0,0.0,0.0,0,0,0
+Qwen,867,how many ribs are superimposed on the lung fields?,12,12,1,1.0,1.0,1,1,1
+방법1,867,how many ribs are superimposed on the lung fields?,12,12,1,1.0,1.0,1,1,1
+방법2,867,how many ribs are superimposed on the lung fields?,12,12,1,1.0,1.0,1,1,1
+일반s0,867,how many ribs are superimposed on the lung fields?,12,12,1,1.0,1.0,1,1,1
+전,867,how many ribs are superimposed on the lung fields?,12,There are 12 ribs superimposed on the lung fields in the image.,1,1.0,0.29,1,0,1
+Qwen,921,what is seen in the right kidney?,cystic lesions,a large mass,0,0.0,0.0,0,0,0
+방법1,921,what is seen in the right kidney?,cystic lesions,hydronephrosis,0,0.0,0.0,0,0,0
+방법2,921,what is seen in the right kidney?,cystic lesions,a cyst,0,0.0,0.0,0,0,1
+일반s0,921,what is seen in the right kidney?,cystic lesions,right renal cyst,0,0.0,0.0,1,0,1
+전,921,what is seen in the right kidney?,cystic lesions,"In the right kidney, a large cyst is seen.",0,0.0,0.0,1,0,1
+Qwen,955,which plane is the image taken?,axial,axial,1,1.0,1.0,1,1,1
+방법1,955,which plane is the image taken?,axial,axial,1,1.0,1.0,1,1,1
+방법2,955,which plane is the image taken?,axial,axial,1,1.0,1.0,1,1,1
+일반s0,955,which plane is the image taken?,axial,axial,1,1.0,1.0,1,1,1
+전,955,which plane is the image taken?,axial,The image is taken in the coronal plane.,0,0.0,0.0,0,0,0
+Qwen,958,which ribs are located near the abnormality seen in this image?,4th and 5th,10,0,0.0,0.0,0,0,0
+방법1,958,which ribs are located near the abnormality seen in this image?,4th and 5th,4th and 5th ribs,1,1.0,0.8,1,0,1
+방법2,958,which ribs are located near the abnormality seen in this image?,4th and 5th,4th and 5th ribs,1,1.0,0.8,1,0,1
+일반s0,958,which ribs are located near the abnormality seen in this image?,4th and 5th,4th and 5th ribs,1,1.0,0.8,1,0,1
+전,958,which ribs are located near the abnormality seen in this image?,4th and 5th,The abnormality seen in this chest X-ray is located near the 4th and 5th ribs.,1,1.0,0.33,1,0,1
+Qwen,984,what indicates that appendicitis is present?,periappendiceal fluid and fat stranding,"thickened, edematous appendix",0,0.0,0.0,0,0,0
+방법1,984,what indicates that appendicitis is present?,periappendiceal fluid and fat stranding,inflamed appendix,0,0.0,0.0,0,0,0
+방법2,984,what indicates that appendicitis is present?,periappendiceal fluid and fat stranding,inflamed appendix,0,0.0,0.0,0,0,0
+일반s0,984,what indicates that appendicitis is present?,periappendiceal fluid and fat stranding,inflamed appendix,0,0.0,0.0,0,0,0
+전,984,what indicates that appendicitis is present?,periappendiceal fluid and fat stranding,The presence of appendicitis is indicated by the thickening of the appendix wall in the CT scan.,0,0.0,0.0,0,0,0
+Qwen,1032,where is the cardiac border more obscured?,right,left,0,0.0,0.0,0,0,0
+방법1,1032,where is the cardiac border more obscured?,right,right side,1,1.0,0.67,1,0,1
+방법2,1032,where is the cardiac border more obscured?,right,right side,1,1.0,0.67,1,0,1
+일반s0,1032,where is the cardiac border more obscured?,right,right side,1,1.0,0.67,1,0,1
+전,1032,where is the cardiac border more obscured?,right,The cardiac border appears to be more obscured in the right hemithorax.,1,1.0,0.22,1,0,1
+Qwen,1075,what are the opacities to the left?,contrast in the intestines,contrast,1,0.5,0.67,1,0,1
+방법1,1075,what are the opacities to the left?,contrast in the intestines,ribs,0,0.0,0.0,0,0,0
+방법2,1075,what are the opacities to the left?,contrast in the intestines,ribs,0,0.0,0.0,0,0,0
+일반s0,1075,what are the opacities to the left?,contrast in the intestines,ribs,0,0.0,0.0,0,0,0
+전,1075,what are the opacities to the left?,contrast in the intestines,"The opacities to the left in the image are likely due to the presence of a large amount of ascites, which is an abnormal accumulation of fluid in the abdominal cavity",0,0.0,0.0,0,0,0
+Qwen,1173,which ventricles are visible?,lateral ventricles,lateral ventricles,1,1.0,1.0,1,1,1
+방법1,1173,which ventricles are visible?,lateral ventricles,lateral ventricles,1,1.0,1.0,1,1,1
+방법2,1173,which ventricles are visible?,lateral ventricles,lateral ventricles,1,1.0,1.0,1,1,1
+일반s0,1173,which ventricles are visible?,lateral ventricles,lateral ventricles,1,1.0,1.0,1,1,1
+전,1173,which ventricles are visible?,lateral ventricles,The image shows the right lateral ventricle and the third ventricle.,1,0.5,0.25,0,0,0
+Qwen,1354,what signs of appendicitis are seen in this image?,"fat stranding around the appendix, thickened appendiceal walls, dilated appendix, and an appendicolith is seen as well",dilated appendix,0,0.17,0.29,0,0,0
+방법1,1354,what signs of appendicitis are seen in this image?,"fat stranding around the appendix, thickened appendiceal walls, dilated appendix, and an appendicolith is seen as well",right sided appendix,0,0.08,0.13,0,0,0
+방법2,1354,what signs of appendicitis are seen in this image?,"fat stranding around the appendix, thickened appendiceal walls, dilated appendix, and an appendicolith is seen as well",right sided appendix with periappendiceal fat stranding,0,0.25,0.33,0,0,0
+일반s0,1354,what signs of appendicitis are seen in this image?,"fat stranding around the appendix, thickened appendiceal walls, dilated appendix, and an appendicolith is seen as well","right sided appendix, periappendiceal fat stranding, and appendicolith",0,0.33,0.42,0,0,1
+전,1354,what signs of appendicitis are seen in this image?,"fat stranding around the appendix, thickened appendiceal walls, dilated appendix, and an appendicolith is seen as well","In this image, there are signs of appendicitis, including a dilated appendix, periappendiceal fat stranding, and periappendiceal fluid collection.",0,0.33,0.35,0,0,1
+Qwen,1469,how is the image oriented?,pa,ap,0,0.0,0.0,0,0,0
+방법1,1469,how is the image oriented?,pa,pa,1,1.0,1.0,1,1,1
+방법2,1469,how is the image oriented?,pa,pa,1,1.0,1.0,1,1,1
+일반s0,1469,how is the image oriented?,pa,pa,1,1.0,1.0,1,1,1
+전,1469,how is the image oriented?,pa,"The image is a chest X-ray, which is oriented with the patient's back to the X-ray detector.",0,0.0,0.0,0,0,0
+Qwen,1470,what plane is this x-ray in?,pa,ap,0,0.0,0.0,0,0,0
+방법1,1470,what plane is this x-ray in?,pa,pa,1,1.0,1.0,1,1,1
+방법2,1470,what plane is this x-ray in?,pa,pa,1,1.0,1.0,1,1,1
+일반s0,1470,what plane is this x-ray in?,pa,pa,1,1.0,1.0,1,1,1
+전,1470,what plane is this x-ray in?,pa,This chest x-ray is in the posteroanterior (PA) plane.,1,1.0,0.29,1,0,1
+Qwen,1646,why are the chostrochondral junctions not seen on this film?,cartilage is not well viewed by x rays,The patient is too young,0,0.0,0.0,0,0,0
+방법1,1646,why are the chostrochondral junctions not seen on this film?,cartilage is not well viewed by x rays,the patient is less than 1 year old,0,0.0,0.0,0,0,0
+방법2,1646,why are the chostrochondral junctions not seen on this film?,cartilage is not well viewed by x rays,the patient is less than 1 year old,0,0.0,0.0,0,0,0
+일반s0,1646,why are the chostrochondral junctions not seen on this film?,cartilage is not well viewed by x rays,the patient is less than 1 year old,0,0.0,0.0,0,0,0
+전,1646,why are the chostrochondral junctions not seen on this film?,cartilage is not well viewed by x rays,The chostrochondral junctions are not seen on this chest X-ray film because the patient is less than 1 year old.,0,0.33,0.19,0,0,0
+Qwen,1669,what are the anterior circular hyperdensities?,intestine,contrast material in the bowel,0,0.0,0.0,0,0,1
+방법1,1669,what are the anterior circular hyperdensities?,intestine,haustra,0,0.0,0.0,0,0,0
+방법2,1669,what are the anterior circular hyperdensities?,intestine,haustra,0,0.0,0.0,0,0,0
+일반s0,1669,what are the anterior circular hyperdensities?,intestine,ring appliances,0,0.0,0.0,0,0,0
+전,1669,what are the anterior circular hyperdensities?,intestine,The anterior circular hyperdensities in the CT scan are likely related to the presence of a gallstone.,0,0.0,0.0,0,0,0
+Qwen,1717,what is the the dark gray surrounding the periphery of the image?,fat,subcutaneous fat,1,1.0,0.67,1,0,1
+방법1,1717,what is the the dark gray surrounding the periphery of the image?,fat,fat,1,1.0,1.0,1,1,1
+방법2,1717,what is the the dark gray surrounding the periphery of the image?,fat,fat,1,1.0,1.0,1,1,1
+일반s0,1717,what is the the dark gray surrounding the periphery of the image?,fat,fat,1,1.0,1.0,1,1,1
+전,1717,what is the the dark gray surrounding the periphery of the image?,fat,The dark gray surrounding the periphery of the image represents the bowel wall.,0,0.0,0.0,0,0,0
+Qwen,1752,where is the mass?,left temporal horn,left temporal lobe,1,0.67,0.67,0,0,0
+방법1,1752,where is the mass?,left temporal horn,pineal region,0,0.0,0.0,0,0,0
+방법2,1752,where is the mass?,left temporal horn,pineal region,0,0.0,0.0,0,0,0
+일반s0,1752,where is the mass?,left temporal horn,pineal region,0,0.0,0.0,0,0,0
+전,1752,where is the mass?,left temporal horn,The mass is located in the left frontal region of the brain.,0,0.33,0.22,0,0,0
