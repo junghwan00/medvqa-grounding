@@ -72,8 +72,14 @@ docs/         최종 보고서 초안, 발표자료, 마지막 실험 결과정�
 | `src/eval/slake_prep.py`, `run_slake.py`, `eval_slake.py` | SLAKE 평가셋 준비, 4개 조건 평가, 요약 |
 | `src/eval/eval_final.py` | 채점 함수 (예/아니오 첫 토큰, 주관식 단어 규칙+반대말, LLM 채점 `JUDGE=1`) |
 | `src/eval/grounded.py` | 정답 중 영상 기반 비율 분석 |
+| `src/eval/slake_common.py` | 공용 함수: 채점 규칙(반대말 포함), 모델 불러오기, 답 생성과 로그확률 |
+| `src/eval/region_prep.py` | SLAKE 문항과 영상 속 박스 연결 (박스가 연결된 275문항 중 넓이 2~60%인 163문항 선정) |
+| `src/eval/region_exp.py` | 영역 가림(정답 박스 / 같은 크기 무작위 박스 / 박스만 남김)과 중요도 지도(occlusion) 실험 |
+| `src/eval/region_eval.py` | 영역 실험 요약: 정확도, 포인팅·lift, 맞힌/틀린 문항 비교 |
+| `src/eval/inspect_slake.py` | SLAKE 폴더 구조와 박스 정보 확인 (읽기만 함) |
 | `src/train/ft_llavamed.py` | 일반 LoRA 파인튜닝 (VQA-RAD) |
 | `src/train/ft_debias*.py` | 방법 1·2 (VQA-RAD 단독) |
+| `src/train/ft_merged.py` | 두 데이터 합친 학습 (초기 버전), `analysis/ft_merged_report.py`로 요약 |
 | `src/train/ft_merged2.py` | 합친 학습, 방법 1(`DEBIAS=1`), 방법 2(`REWEIGHT=open`), SLAKE 단독(`USE_RAD=0`) |
 | `src/analysis/analyze_m2.py` | 마지막 실험 요약표와 일반 대비 차이 |
 | `src/analysis/analyze_blind_slake.py` | 질문만으로 맞히는 문항 분석 |
@@ -97,6 +103,11 @@ python slake_prep.py
 # 2. 파인튜닝 없는 모델 평가 (SLAKE)
 python run_slake.py llava ; python run_slake.py qwen
 python eval_slake.py
+
+# 2-1. 영역 가림과 중요도 지도 (SLAKE 박스 163문항)
+python region_prep.py
+sbatch slurm/job_mask.sh ; sbatch slurm/job_attr.sh
+python region_eval.py
 
 # 3. 마지막 실험 (합친 데이터, 방법 1·2, SLAKE 단독)
 python ft_merged2.py qonly                       # 방법 2 준비 (한 번만)

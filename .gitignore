@@ -9,8 +9,7 @@ slake/
 imgs/
 logs/
 slurm-*.out
-# 결과 CSV (용량이 크면 제외)
-*_results.csv
+# 문항별 결과 CSV는 results/ 에 올립니다 (작은 파일만). LLM 채점 캐시는 제외
 judge_cache.csv
 # 환경, 비밀
 .env
