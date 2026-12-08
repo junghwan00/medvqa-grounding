@@ -145,3 +145,13 @@ python analyze_m2.py                             # 결과 요약
 - SLAKE: Liu et al., *SLAKE: A Semantically-Labeled Knowledge-Enhanced Dataset for Medical Visual Question Answering*, ISBI 2021
 - LLaVA-Med: Li et al., NeurIPS 2023 (HF 변환본 `chaoyinshe/llava-med-v1.5-mistral-7b-hf`)
 - 데이터 원본, 영상, 모델 가중치, LoRA 체크포인트는 이 저장소에 포함하지 않습니다.
+
+## 문서 (`docs/`)
+
+| 파일 | 내용 |
+|---|---|
+| `final_presentation.pdf` | 최종 발표자료 |
+| `final_report_draft.pdf` | 최종 보고서 초안 |
+| `last_experiment_summary.pdf` | 마지막 실험(합친 데이터에서 방법 1·2 재학습, SLAKE 단독 학습) 결과 요약 |
+| `weekly_reports/` | 2026.9.29 ~ 12.8 주차별 실험 결과 보고서 (`00_목차.pdf`에 주차별 목록) |
+| `environment_freeze.txt` | 실험 환경의 패키지 버전 목록 |
