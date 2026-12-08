@@ -1,0 +1,20 @@
+# 데이터, 모델, 체크포인트, 로그
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.ckpt
+hf_cache/
+slake/
+imgs/
+logs/
+slurm-*.out
+# 결과 CSV (용량이 크면 제외)
+*_results.csv
+judge_cache.csv
+# 환경, 비밀
+.env
+*.key
+__pycache__/
+*.pyc
+.DS_Store
